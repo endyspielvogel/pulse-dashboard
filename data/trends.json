@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-28T19:57:13.214664+00:00",
+  "fetched_at": "2026-11-29T01:02:00.585616+00:00",
   "countries": {
     "AT": [
       {
-        "title": "الريال ضد ألافيس",
+        "title": "wien",
         "volume": "200+"
       },
       {
-        "title": "psg – lorient",
-        "volume": "200+"
-      },
-      {
-        "title": "cyprien sarrazin",
-        "volume": "100+"
-      },
-      {
-        "title": "real madrid – alaves",
+        "title": "andrea berg",
         "volume": "1000+"
       },
       {
-        "title": "yanik spalt",
+        "title": "laliga",
         "volume": "200+"
       },
       {
-        "title": "single bells",
-        "volume": "200+"
-      },
-      {
-        "title": "agit kabayel kampf",
-        "volume": "100+"
-      },
-      {
-        "title": "schwertberg",
-        "volume": "100+"
-      },
-      {
-        "title": "elyas m'barek",
+        "title": "kabayel vs hysa",
         "volume": "1000+"
       },
       {
-        "title": "schiff",
+        "title": "nino de angelo",
+        "volume": "1000+"
+      },
+      {
+        "title": "semino rossi",
+        "volume": "200+"
+      },
+      {
+        "title": "suhl",
+        "volume": "5000+"
+      },
+      {
+        "title": "inter - genoa",
+        "volume": "100+"
+      },
+      {
+        "title": "thüringenkrimi heilung",
+        "volume": "200+"
+      },
+      {
+        "title": "marco odermatt",
         "volume": "200+"
       }
     ],
     "US": [
       {
-        "title": "smu vs stanford",
-        "volume": "1000+"
+        "title": "st. louis vs lafc",
+        "volume": "2000+"
       },
       {
-        "title": "tn state vs south carolina",
-        "volume": "1000+"
+        "title": "alabama vs auburn score",
+        "volume": "2000+"
       },
       {
-        "title": "tulane vs south florida",
+        "title": "byrum brown",
         "volume": "500+"
       },
       {
-        "title": "utep vs northern il",
-        "volume": "1000+"
-      },
-      {
-        "title": "fcs playoff bracket",
-        "volume": "500+"
-      },
-      {
-        "title": "jax state vs delaware",
-        "volume": "500+"
-      },
-      {
-        "title": "umass vs bowling green",
+        "title": "gage larvadain",
         "volume": "200+"
       },
       {
-        "title": "georgia tech vs georgia",
-        "volume": "10000+"
+        "title": "kalen deboer",
+        "volume": "200+"
       },
       {
-        "title": "penn state vs maryland",
-        "volume": "5000+"
+        "title": "76ers vs rockets",
+        "volume": "20000+"
       },
       {
-        "title": "cincinnati vs byu",
+        "title": "faizon brandon",
         "volume": "2000+"
+      },
+      {
+        "title": "cm punk",
+        "volume": "500+"
+      },
+      {
+        "title": "cody rhodes",
+        "volume": "500+"
+      },
+      {
+        "title": "seth rollins",
+        "volume": "500+"
       }
     ]
   }
