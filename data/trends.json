@@ -1,18 +1,34 @@
 {
-  "fetched_at": "2026-12-06T23:29:46.512927+00:00",
+  "fetched_at": "2026-12-07T04:28:04.347589+00:00",
   "countries": {
     "AT": [
+      {
+        "title": "pickerl",
+        "volume": "100+"
+      },
+      {
+        "title": "feuerwehr",
+        "volume": "200+"
+      },
+      {
+        "title": "laliga",
+        "volume": "100+"
+      },
       {
         "title": "martin brambach",
         "volume": "100+"
       },
       {
-        "title": "atletico madrid",
-        "volume": "500+"
+        "title": "أتلتيكو مدريد ضد ريال بتيس",
+        "volume": "100+"
       },
       {
         "title": "bitcoin kurs dollar",
-        "volume": "200+"
+        "volume": "500+"
+      },
+      {
+        "title": "atletico madrid",
+        "volume": "500+"
       },
       {
         "title": "lotto ziehung",
@@ -25,64 +41,48 @@
       {
         "title": "moritz wagner",
         "volume": "500+"
-      },
-      {
-        "title": "henrik kristoffersen",
-        "volume": "100+"
-      },
-      {
-        "title": "strafe",
-        "volume": "2000+"
-      },
-      {
-        "title": "atlético madrid – betis",
-        "volume": "2000+"
-      },
-      {
-        "title": "wiley maple",
-        "volume": "2000+"
       }
     ],
     "US": [
       {
-        "title": "lakers vs thunder",
+        "title": "chivas vs cruz azul final",
+        "volume": "2000+"
+      },
+      {
+        "title": "steelers standings",
+        "volume": "1000+"
+      },
+      {
+        "title": "jamal murray",
+        "volume": "500+"
+      },
+      {
+        "title": "de'andre hunter",
+        "volume": "200+"
+      },
+      {
+        "title": "cruz azul vs chivas final",
+        "volume": "1000+"
+      },
+      {
+        "title": "cupertino",
+        "volume": "500+"
+      },
+      {
+        "title": "demar derozan",
+        "volume": "200+"
+      },
+      {
+        "title": "steelers schedule",
         "volume": "10000+"
       },
       {
-        "title": "oilers vs blackhawks",
-        "volume": "1000+"
+        "title": "stock market",
+        "volume": "2000+"
       },
       {
-        "title": "kurt warner",
-        "volume": "500+"
-      },
-      {
-        "title": "clippers vs timberwolves",
+        "title": "jj watt",
         "volume": "5000+"
-      },
-      {
-        "title": "joaquin niemann dp world tour suspension",
-        "volume": "1000+"
-      },
-      {
-        "title": "aj dillon",
-        "volume": "1000+"
-      },
-      {
-        "title": "milwaukee bucks",
-        "volume": "500+"
-      },
-      {
-        "title": "kyle kuzma",
-        "volume": "500+"
-      },
-      {
-        "title": "josh mcdaniels",
-        "volume": "200+"
-      },
-      {
-        "title": "demario douglas",
-        "volume": "200+"
       }
     ]
   }
