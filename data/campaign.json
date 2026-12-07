@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T17:56:43.502972+00:00",
+  "fetched_at": "2026-12-07T00:19:42.593053+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -7,6 +7,14 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUnREdFpXYkcxVnA1QzFkcE9GeUdHa3RjalUwYmR1Qy1qVnBTNDI2WGJsQ0J3MmdtQmFOWno1Z0hBS2lKNWtoZS11eDNSb2NVUVpoZElybWM0dTBET0tFTi1Qekk1NzJYMWkwMG51Qk5ySlFwMW41X0xKSTNfYVJCakFyT0poMkFXOHZmemxoRk9LLXFpZ0lfa0Zfc1g3Q2l0NmpWQjJnS3NBamFrVGZWUk1PRlRlR2s?oc=5",
       "published": "06.12.2026",
       "published_iso": "2026-12-06T07:59:13+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Team-work is key to success - even for galácticos",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3BBLWlzaFJ3RjdHV3puckRfTUxVUzJQbDV1YVNEUEdQdi1PNUktTEt0MHB6X1d4b0hQcUNRRnBXc3ViWmU4SU5oVjhvZ2xNUDhXeXVuVXNJWUNIT3RCRElrQk9ORWZXb0ZQajFMU21MaVJGX0tqZlYyWW5xd0hlektqNGFjdHZIbnZLV3NGS0RtNlFzdUZMcUhJYll4aDROUFhZLTdaZmFsdWV1MzMxUGY2RQ?oc=5",
+      "published": "06.12.2026",
+      "published_iso": "2026-12-06T07:41:57+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -35,6 +43,14 @@
       "source": "Campaign UK"
     },
     {
+      "title": "The Lists 2026: Top five media ideas",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTG5fU3FWendiY2lMWHRndm9FcmFhbVRuUmhmNGgzVEZybktjakdERGlPZUpZZUNtaEZoSlFITGhZUnRocTkwXzNBX0RkaHJWNlN1a0RmWHl2dVNSZTFkb1VwcTAybldLckFMNFZld3E2c0lSZ1dacmxBcHFkX1k1eHh0U3l1cFNKNzJKb0NmWi1rRlRyUXJ4UjRmZ09tZ1BtMlZB?oc=5",
+      "published": "04.12.2026",
+      "published_iso": "2026-12-04T09:18:51+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "The Work: Private View",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNG5tVy1qMm50MWFyOTRkcGhwdnZON1JpNnRsMlhHY0N4dUtZUU1DZUd1YXdHSTNIOHoyX1UwUXJXMnBZOEszNTVOcWtuUEFhU3RZN1pMN0tlVHRiWF96RDhFRnBQVWItUzZpZ0lmTklYZHhHcWpUVFlieUhuLVhkTnV6a2NiTW5jS0ZBSHRzcVY?oc=5",
       "published": "03.12.2026",
@@ -51,6 +67,14 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Stagwell acquires Future’s B2B division for $74m",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTY1YlR1alFGVHlrTEJ1MnpobVZFaEZXVlBnckc5WkV3aFBla2RKbXhLNkcxdjIyV24wWVhuRjVJdEJaSWFlQThMXzY2YTVWM3VhWnVJVENUQm5XMC1CWHZQUlJTbUR4Yy1PaEVCdFZPVXMtZDJTQmUyVU5rcHFTM0NSNTJJcnhtWFk3am1wTmllM2oxSzFTN3ZzdzVNSmhuc0hRVU5xNlo4LXlhVGtmMUMxMA?oc=5",
+      "published": "03.12.2026",
+      "published_iso": "2026-12-03T11:48:28+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "Editor's comment: On balance, bonuses work",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0laMDd4T2ZieGFVTGs3aU1fRVZBWUNieUhVRjBQYWhEbmpEMmhBd1hvRHdodmFRV21xbUtSU3VpS2UxR1hqUWRhQm9fVnVHaVptZ1ZBYmNRWlF6aXdYQzBYOEtrNzdlMlRjRnczQUUtRENCOFp0OXBIbGFmV2NoazdfQ285ZXlOQ0R1Yjk2VlRsU2pqdzZLdDNvQXdaSzJIaE51XzNhbXo4UQ?oc=5",
       "published": "03.12.2026",
@@ -59,42 +83,18 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Stannah appoints VCCP to global creative account",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTFoY29iRHhyZ0pzLXVQN2tUc2ZORHpfaGVVQm1FVFJOOEJFQmNCanZ6MGpFMm5JNFVVdUx2anlLU0JzQWlBZlVyaFV2WG96b2VLa1V3MWJTRzhZY1hFN3JrS1BzUmt3TWVjenpiWjQ4emJHWjVpOHh2NjNLRjZiVzVSOFhaMmtZTDctWGwxaE9COWdKZzlaUG1NUl91SkZyVlN1ZEFmZWhLZ0xfTDQxZktEbTU?oc=5",
+      "published": "03.12.2026",
+      "published_iso": "2026-12-03T10:56:15+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "The Week: The best of campaignlive.co.uk",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSl9rVnR1ZmYtQlRsc2UtWjk0SVlIaEY2QzRKT1FMVVJJbW1FbTg4OUMtbVRrUkRKSWFmU2swQTU0ck1OLTRhYTFYR2lvOGF3MmVWalpWeDBwT0pIQ20xQnNlQV9HSVhNRW1zUzF1UUxwODRtTE9RdGZvcE1hZklCRVA3RV83N3lSd3BQdmJKeEE3UlZLOFcwS21nOU44bjBWcWJHZGFueXY?oc=5",
       "published": "03.12.2026",
       "published_iso": "2026-12-03T10:29:44+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Government tasks Leo Burnett with selling the benefits of work to the unemployed",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNWZ5QnY1cVIzMXVEUGpSYzkxYnJTcWV0cG1nRTBGWEtkWEJMeDBuZGUtcnhIU0hjVU9aVjFlaGw3QjctamItZ1BiVS1SUzl4N0syMVo1UXN1Y0hHNEdyTHdzNkZvRS1LaWRWeU85RlllN1h4WmM4bVdNRjdOYURQMkFEeEV4ZFdfOTdCbEkybEFKWXlsNjgyNUlNZXkyRGRyTUx0ZmJmSUROQi1uempTNHNOMkNLTmVZbkFHRmo3T3dkRlVyNjI0d21WMEJ3WUhnc3pmbFA5bFF3YndBMzYw?oc=5",
-      "published": "03.12.2026",
-      "published_iso": "2026-12-03T10:17:10+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Ogilvy & Mather takes £50m pan-European EasyJet work",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlRRSEt4OUlrTUoyYW9MVEZhUDFDbGs0SE1weHRadS1sdm5GUktGX0EtOVdCakxFX2lodGNUOXpkbFU4dGFLQnVqVEZpdUw2R2lpbWtoWW1FNW5yX2RiMUFNQkNETnNTQWpzeUhqY1I1dHVfRGdUdm1NVFZXUU9QRzIwSmZYcUtJMnJLUXdtZEcxT1Bjc01QT0l2ZGhIc0ttSmtyTTFXLU9MQmVZd2JpM1JkMEROdw?oc=5",
-      "published": "02.12.2026",
-      "published_iso": "2026-12-02T23:01:58+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Takeshi Sano on Dentsu vs ‘big three’ and the global pitch wars",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMTBJYjVOSU1Id1Q4TmhQUkRyM2lDMThSNnNfbnR6akNCUDVJN3JXZE14VTRuZEJzanNIazZUcWtyS3k0b3ExVnhrU2ZZNEVZSUpLRkJ4X1dkdkZHNFR5cGtiM3haZ202eWhLS1hCX1FpbFVFVS15Qkd3ZEd0N0N0TWljWm5nQ0N6d1hMQTJ1MHZwaXR4V1JxZF9Ia0xGUWxtMEtpem5NT3R5bXhEa0FEQmlRbnFEMWoxLTh3Qk9CdGhCRTV1Zmc?oc=5",
-      "published": "01.12.2026",
-      "published_iso": "2026-12-01T17:02:36+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "New Commercial Arts",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96cjZSY3J2WXdsWHo3VDhHN2xuQzVmVi1pa1NQa212TWdmWDlnX0tyZU9uTkZ0LUN3LUFZekE5N3I4SWdPVmpkanhYcXFrS2NNaXBpMlJNTzFyOEhHMUgzSzRSUGNnVEpz?oc=5",
-      "published": "12.11.2026",
-      "published_iso": "2026-11-12T12:48:27+00:00",
       "description": "",
       "source": "Campaign UK"
     }
