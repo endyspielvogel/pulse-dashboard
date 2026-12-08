@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T13:39:54.313140+00:00",
+  "fetched_at": "2026-12-08T04:26:47.857672+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -7,6 +7,14 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcE9UOXUwMFlMUTVpYXFYSkJoSUVFQTVoNnNtTXpTRFJjc05oWVZ1cWxfZnBZZTVIajE0RzJmV2tzNFlTc1gzdy1PdXJhVTM3ZGpKbEp5cmwzcEtwTmYyQ3Z1SFlKXzN6VEhVOFRuYmlVV3pZcmg4c04zSkVoS1phVXpfdnNHVHR5TjdpOUUwclpnWTMyVjVRalFWU1FyOUp6Wkd3ZTYwVUU4UmRNLXdVdi1VTQ?oc=5",
       "published": "07.12.2026",
       "published_iso": "2026-12-07T13:19:36+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Unilever names CMO for beauty and personal care",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2lvbDVobVB1Wl9sQ0dJYy15RTdXY3JHZ3R6Mk1hQjdTdkVHbjQwTTFIOS01emxwUWhla0k3azI0RGtDcXQ5RWFySm5sRWt2cTZpV0o4bjJDdk5wMWZPdllURGZzQzdaSERlOHY2b2NjN0xzZVhIeWJFRTNnTW5hMHRtd0dpNUxIWFZERXpJd1hvRzh1dV9aYV9INE1MVVBVQmdkQmpkSlpwZ3RUOUxUUmZfaw?oc=5",
+      "published": "07.12.2026",
+      "published_iso": "2026-12-07T13:17:41+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -35,14 +43,6 @@
       "source": "Campaign UK"
     },
     {
-      "title": "Team-work is key to success - even for galácticos",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNd3BBLWlzaFJ3RjdHV3puckRfTUxVUzJQbDV1YVNEUEdQdi1PNUktTEt0MHB6X1d4b0hQcUNRRnBXc3ViWmU4SU5oVjhvZ2xNUDhXeXVuVXNJWUNIT3RCRElrQk9ORWZXb0ZQajFMU21MaVJGX0tqZlYyWW5xd0hlektqNGFjdHZIbnZLV3NGS0RtNlFzdUZMcUhJYll4aDROUFhZLTdaZmFsdWV1MzMxUGY2RQ?oc=5",
-      "published": "06.12.2026",
-      "published_iso": "2026-12-06T07:41:57+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "The Week: Media reviews - Arena BLM wins Pipex work",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFprLW5YUUh3MS1ncURMdy1pUl9TdUI5UVlwX193TWpHTzdWZlhNSDV1bUNXcjZERjJfMjNZTmcxNUxscmh2WF9vbmJKcGVyWUZVZUtBUDByUm5BdWpaRTR2T0lhNFFGRmV0NVltb2FDMGlmcmpTUWZkb2tlMW1ZR19PbUFpWHhjcExYX0s2akVnZ0N2ZUkyUjJXZElxcms3SzVaRjQ4d1ZPRkJUXzBLLW9Ha3E?oc=5",
       "published": "06.12.2026",
@@ -67,6 +67,14 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Jet2 showcases the 'little things' that make holidays special",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2hvRjFKRDRZdlV6UE9wdmVvcE1ycldidi1xaWRPQllKUlVQdy13a0drY2hnT25nOFBzcWVNdTJPUzc2M0JYS2F0alVsRm5wRkFqUXNUTE9McGZlTTdjTGpDYlBqSUJfSjFkWXNjdW80dDRseVEwOEl3YzFUZzdteUdQN3YyQVVjeUV1OWhJc1JxYkxOTjFKNTdmWEM3OG5ENVhsdG9kM01lYlprdUF2NXVydVJ2aTNZOEI2aklKT0lhTVE?oc=5",
+      "published": "04.12.2026",
+      "published_iso": "2026-12-04T14:36:30+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "The Work: Private View",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNG5tVy1qMm50MWFyOTRkcGhwdnZON1JpNnRsMlhHY0N4dUtZUU1DZUd1YXdHSTNIOHoyX1UwUXJXMnBZOEszNTVOcWtuUEFhU3RZN1pMN0tlVHRiWF96RDhFRnBQVWItUzZpZ0lmTklYZHhHcWpUVFlieUhuLVhkTnV6a2NiTW5jS0ZBSHRzcVY?oc=5",
       "published": "03.12.2026",
@@ -75,26 +83,18 @@
       "source": "Campaign UK"
     },
     {
-      "title": "The Week: Advertising reviews - Work Club lands Plum Baby",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0w4eEdlR0RQdnJGTjN2S2k5MmQwa0htLWtNQ1JCbjY5UlFHcHZnTnhpaDExTExMZ0I4cTFzbW5qaDVMSHJuSVlUWTBlbnhITnlkZjh0WWNNUWREVnJ0b0NMeVNyZW5jMWVDVG9XZ0JoTWhveDNVQTRjMVc1elVUSjA4Vy11UWQwOXZBQWFjcjlfTnVhcFp4UDN1RW5IV2x2YmoyWXJrcEpfd1FoMlljazNqYnQxNVl6bUU2bA?oc=5",
-      "published": "03.12.2026",
-      "published_iso": "2026-12-03T13:50:04+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Stagwell acquires Future’s B2B division for $74m",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTY1YlR1alFGVHlrTEJ1MnpobVZFaEZXVlBnckc5WkV3aFBla2RKbXhLNkcxdjIyV24wWVhuRjVJdEJaSWFlQThMXzY2YTVWM3VhWnVJVENUQm5XMC1CWHZQUlJTbUR4Yy1PaEVCdFZPVXMtZDJTQmUyVU5rcHFTM0NSNTJJcnhtWFk3am1wTmllM2oxSzFTN3ZzdzVNSmhuc0hRVU5xNlo4LXlhVGtmMUMxMA?oc=5",
-      "published": "03.12.2026",
-      "published_iso": "2026-12-03T11:48:28+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "Editor's comment: On balance, bonuses work",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0laMDd4T2ZieGFVTGs3aU1fRVZBWUNieUhVRjBQYWhEbmpEMmhBd1hvRHdodmFRV21xbUtSU3VpS2UxR1hqUWRhQm9fVnVHaVptZ1ZBYmNRWlF6aXdYQzBYOEtrNzdlMlRjRnczQUUtRENCOFp0OXBIbGFmV2NoazdfQ285ZXlOQ0R1Yjk2VlRsU2pqdzZLdDNvQXdaSzJIaE51XzNhbXo4UQ?oc=5",
       "published": "03.12.2026",
       "published_iso": "2026-12-03T11:40:33+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Government tasks Leo Burnett with selling the benefits of work to the unemployed",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNWZ5QnY1cVIzMXVEUGpSYzkxYnJTcWV0cG1nRTBGWEtkWEJMeDBuZGUtcnhIU0hjVU9aVjFlaGw3QjctamItZ1BiVS1SUzl4N0syMVo1UXN1Y0hHNEdyTHdzNkZvRS1LaWRWeU85RlllN1h4WmM4bVdNRjdOYURQMkFEeEV4ZFdfOTdCbEkybEFKWXlsNjgyNUlNZXkyRGRyTUx0ZmJmSUROQi1uempTNHNOMkNLTmVZbkFHRmo3T3dkRlVyNjI0d21WMEJ3WUhnc3pmbFA5bFF3YndBMzYw?oc=5",
+      "published": "03.12.2026",
+      "published_iso": "2026-12-03T10:17:10+00:00",
       "description": "",
       "source": "Campaign UK"
     }
