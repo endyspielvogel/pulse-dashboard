@@ -1,28 +1,28 @@
 {
-  "fetched_at": "2026-12-08T16:37:02.566461+00:00",
-  "date": "2026-12-08",
+  "fetched_at": "2026-12-09T18:53:07.230888+00:00",
+  "date": "2026-12-09",
   "social": [
     {
       "platform": "YOUTUBE SHORTS",
       "title": "YouTube Short",
-      "url": "https://www.youtube.com/shorts/X-jaUxYuOXU",
-      "image": "https://i.ytimg.com/vi/X-jaUxYuOXU/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/kMAoBGDzAG8",
+      "image": "https://i.ytimg.com/vi/kMAoBGDzAG8/hqdefault.jpg",
+      "link_type": "original",
+      "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
+    },
+    {
+      "platform": "YOUTUBE SHORTS",
+      "title": "Seoul Sueños",
+      "url": "https://www.youtube.com/shorts/s7ipJnji2hg",
+      "image": "https://i.ytimg.com/vi/s7ipJnji2hg/hqdefault.jpg",
       "link_type": "original",
       "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
     },
     {
       "platform": "YOUTUBE SHORTS",
       "title": "YouTube Short",
-      "url": "https://www.youtube.com/shorts/96bT2Sksvs8",
-      "image": "https://i.ytimg.com/vi/96bT2Sksvs8/hqdefault.jpg",
-      "link_type": "original",
-      "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
-    },
-    {
-      "platform": "YOUTUBE SHORTS",
-      "title": "YouTube Short",
-      "url": "https://www.youtube.com/shorts/QwvAlvlPLPQ",
-      "image": "https://i.ytimg.com/vi/QwvAlvlPLPQ/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/TZXxTtRS_wU",
+      "image": "https://i.ytimg.com/vi/TZXxTtRS_wU/hqdefault.jpg",
       "link_type": "original",
       "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
     }
