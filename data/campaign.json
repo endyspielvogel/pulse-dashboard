@@ -1,23 +1,7 @@
 {
-  "fetched_at": "2026-12-08T18:39:15.097046+00:00",
+  "fetched_at": "2026-12-09T05:52:37.247385+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
-    {
-      "title": "Ex-M&C Saatchi boss Zaid Al-Qassab lands new role",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNV9uZFhwaV80cTJqVV9vSTdjQlA4NUg2ajNjMHlWczJhMGJDZnVFM0dpT1JQNC1xYlRuamphMF82QV82SXJtbkZPbzJ2bDBTVTJlVzZzSzN3bFRHUGlSTEJDc1dudHVkTzctMDFyWllzMTdtcVR6UndtSExWYUN1QnBFbnJXQ2tGT1BpS1Fyd3NYemdRelJCLTV1ZUxZdjZmTWdzU3hHeWVFdk5yclJnREh5MFlpQQ?oc=5",
-      "published": "08.12.2026",
-      "published_iso": "2026-12-08T11:23:29+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Paddy Power owner launches review of £98m media account",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaXpDWEtxdW4tbjNvY1N5Tk44ekJpNkZIbjA3bTRBQ0NlT254S0NYREZSNWZ3RFJwVEJKdEpDVW5oRGVEUGl3eVNsdi1zQVpmeXFuMWt1cEZJdUgxNW9Dc2c4VzBmM21EZWFKZXVmdnVZaU9YNGVWQk9rd1RyUDc0RzhldkRiV1RSSFQ0c0xaY1QzQTY4eG5KejV6RER5Q29Ka0tzeWluVEh2ZFl6MS0xLVltWXN4SmxXVE51NA?oc=5",
-      "published": "08.12.2026",
-      "published_iso": "2026-12-08T11:16:07+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
     {
       "title": "The Lists 2026: Top 10 ad planners",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
@@ -35,14 +19,6 @@
       "source": "Campaign UK"
     },
     {
-      "title": "Hadley Butler",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM1oxckllVGpYejFqeTlGM3N6X29wZlMyN01QNVREdHVMdFNZYWpEY3VsQTZiMXdPdmVVZlVQNWRLWWhxeEFuRXZCZ2RhT2p5dXNEMnRSLUJ0dlB2UEpXbEMzbHNVRkVBbl9zZmRoeVF6b2NIbGdHWklBczNfVXBHUUZIR21wZw?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T17:53:52+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "Hinge captures the overthinking stage of dating",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcE9UOXUwMFlMUTVpYXFYSkJoSUVFQTVoNnNtTXpTRFJjc05oWVZ1cWxfZnBZZTVIajE0RzJmV2tzNFlTc1gzdy1PdXJhVTM3ZGpKbEp5cmwzcEtwTmYyQ3Z1SFlKXzN6VEhVOFRuYmlVV3pZcmg4c04zSkVoS1phVXpfdnNHVHR5TjdpOUUwclpnWTMyVjVRalFWU1FyOUp6Wkd3ZTYwVUU4UmRNLXdVdi1VTQ?oc=5",
       "published": "07.12.2026",
@@ -55,14 +31,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2lvbDVobVB1Wl9sQ0dJYy15RTdXY3JHZ3R6Mk1hQjdTdkVHbjQwTTFIOS01emxwUWhla0k3azI0RGtDcXQ5RWFySm5sRWt2cTZpV0o4bjJDdk5wMWZPdllURGZzQzdaSERlOHY2b2NjN0xzZVhIeWJFRTNnTW5hMHRtd0dpNUxIWFZERXpJd1hvRzh1dV9aYV9INE1MVVBVQmdkQmpkSlpwZ3RUOUxUUmZfaw?oc=5",
       "published": "07.12.2026",
       "published_iso": "2026-12-07T13:17:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Jet2 \"The little things\" by Havas Play UK",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDJBUUlnd2FWSzRZb196V1A3OWVQM3lGQmF0eWtibC15WjVscnlSZzFWTV9uVXl0dHkzTWdnQTRHd3ZEYUdFcWhSa0ZIREtFczRiNTVKMXRHZ2hhT08zT1U1UjhKSURuNzhpb3FQTm1JamdMdTU0eWFXR2pKSWJBZ3JoeEtGbkFpYjRTZk9zVURWeS0wNVV5ZFFPSUNkZy1RSW5EQm5QV1I?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T12:47:26+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -95,6 +63,38 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFprLW5YUUh3MS1ncURMdy1pUl9TdUI5UVlwX193TWpHTzdWZlhNSDV1bUNXcjZERjJfMjNZTmcxNUxscmh2WF9vbmJKcGVyWUZVZUtBUDByUm5BdWpaRTR2T0lhNFFGRmV0NVltb2FDMGlmcmpTUWZkb2tlMW1ZR19PbUFpWHhjcExYX0s2akVnZ0N2ZUkyUjJXZElxcms3SzVaRjQ4d1ZPRkJUXzBLLW9Ha3E?oc=5",
       "published": "06.12.2026",
       "published_iso": "2026-12-06T04:49:07+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Week: The best of campaignlive.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWZNbm1IZEtIcjRVand3VS00dG5DUHFzdDUtYnJTbzZ5Rl9BWmpGNmhKNTNWLTZQZlpQOG11bDR0UXFWb1RrVDF3U1pmdnpkNHl5d3RPa2ZENTdRY0tGYTdnTzA5YlhPa2tMeVFYclYyRXdvdEY5dDlKZTNRQU9vLVVTVThQUndwbDBHLTRUZ2xYMnV0eTViWFgzWHd2ODhBdmRFTk0yQUg?oc=5",
+      "published": "06.12.2026",
+      "published_iso": "2026-12-06T04:01:47+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Editor's comment: On balance, bonuses work",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS0laMDd4T2ZieGFVTGs3aU1fRVZBWUNieUhVRjBQYWhEbmpEMmhBd1hvRHdodmFRV21xbUtSU3VpS2UxR1hqUWRhQm9fVnVHaVptZ1ZBYmNRWlF6aXdYQzBYOEtrNzdlMlRjRnczQUUtRENCOFp0OXBIbGFmV2NoazdfQ285ZXlOQ0R1Yjk2VlRsU2pqdzZLdDNvQXdaSzJIaE51XzNhbXo4UQ?oc=5",
+      "published": "03.12.2026",
+      "published_iso": "2026-12-03T11:40:33+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Government tasks Leo Burnett with selling the benefits of work to the unemployed",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNWZ5QnY1cVIzMXVEUGpSYzkxYnJTcWV0cG1nRTBGWEtkWEJMeDBuZGUtcnhIU0hjVU9aVjFlaGw3QjctamItZ1BiVS1SUzl4N0syMVo1UXN1Y0hHNEdyTHdzNkZvRS1LaWRWeU85RlllN1h4WmM4bVdNRjdOYURQMkFEeEV4ZFdfOTdCbEkybEFKWXlsNjgyNUlNZXkyRGRyTUx0ZmJmSUROQi1uempTNHNOMkNLTmVZbkFHRmo3T3dkRlVyNjI0d21WMEJ3WUhnc3pmbFA5bFF3YndBMzYw?oc=5",
+      "published": "03.12.2026",
+      "published_iso": "2026-12-03T10:17:10+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Ogilvy & Mather takes £50m pan-European EasyJet work",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlRRSEt4OUlrTUoyYW9MVEZhUDFDbGs0SE1weHRadS1sdm5GUktGX0EtOVdCakxFX2lodGNUOXpkbFU4dGFLQnVqVEZpdUw2R2lpbWtoWW1FNW5yX2RiMUFNQkNETnNTQWpzeUhqY1I1dHVfRGdUdm1NVFZXUU9QRzIwSmZYcUtJMnJLUXdtZEcxT1Bjc01QT0l2ZGhIc0ttSmtyTTFXLU9MQmVZd2JpM1JkMEROdw?oc=5",
+      "published": "02.12.2026",
+      "published_iso": "2026-12-02T23:01:58+00:00",
       "description": "",
       "source": "Campaign UK"
     }
