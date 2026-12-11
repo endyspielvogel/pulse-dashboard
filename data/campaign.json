@@ -1,7 +1,47 @@
 {
-  "fetched_at": "2026-12-10T09:44:57.883340+00:00",
+  "fetched_at": "2026-12-11T05:55:54.171874+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
+    {
+      "title": "Breitling appoints agency to £25m global media account",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNakJjLWt3QUNMdFc2dDd3MGZ0MjBoTHYxLVpDTWVpcXlpS0dFVFptWlowTy1aRjVxeXVwMGJySF9LLXV1T0p4Q21WOUd1RTRaNnVaLVc0S2J5elRwb2JiTjl2b192dWJ1SVMzVktfSHA1M2NBbkpUS0dSZEFfV1ZBbkhQU09vdmlacDF3OWF3WEl3VG1rUzV2aGg3V1g3ekRjOTN5c2tCNjJrU3VsLVU2T2Z3TzM3eEVMMVhn?oc=5",
+      "published": "10.12.2026",
+      "published_iso": "2026-12-10T14:25:48+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Pitch Update: BMW, Lidl, Paddy Power, Mounjaro, Dr Martens, Sage, Harman Kardon and more",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaG1zQ0NZamF1UGdzeHN1R3RyS0t4MEJTSTdISHgydnFLUi1pTGwxX3laYUJUUTd0TWI2bDkwSFVKZnFfczB1VGpZQWI5aXpVRVNXM0VXUUhvNHJQUVdaMUJIQVZMMV8tQmR5b29wRTFMRkU3c3pwZmtDX1pDZTJWLXFXekdBVkNiTVp1OHFVVHg4M3ZodndxYkxOVGxIczY2UVB5Rlg2NV9jVzR2eUFLRmdfVkkxa29NaWstclV4ZUhOQ0tScjRITTAyMGhCMV9BY0VIcGNPRW9hUDVYMEVxUw?oc=5",
+      "published": "10.12.2026",
+      "published_iso": "2026-12-10T12:53:35+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The prompt before the prompt: why AI is showing a human face",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMF9mZEp4LWdkTXE2MkY4anE4SlMxaGx5SzRyXzlNMFZUSm82NW9ZVjBHOVIteUNqOUZWUzYwZU5xbk5zc05KNkI5eTVCQnVRNTE0b1Voa2V0Q2J0X0xKSVJRcHJMNG9xR1ZmTnJOUVZZUHZUcl9sWHpycnpVeFhtcXR5eEdhc0E2M2dNUVhVbmU0TTBYTGNKVVI0ZWlPSFFORHV2WlNuakhETnFDUkFTZWRFYXI1X3E3ZzFXT0NOY3RsOVE?oc=5",
+      "published": "10.12.2026",
+      "published_iso": "2026-12-10T11:18:43+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Ogilvy hires social leadership team under Jai Kotecha",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMTFhaFRkenNXZ1hlRDVkTElnWThaR0dPMGwzUmtLeEZsUTNJM09jNmNhQlBlaENNWG1SQ1RKYXlub0c2aFhfUnFsN2VBamhJN0N1Tk16Qzl6SjNOR3RhYndSNTNMMUZKQlNiMUVNOHh6SW9QTm5MZGdUcW9mUmJ3d3NCMkYyMFgxUlo1OWk4LWJOdUc5Rkg2ZW5oNlZGZkkzOURTMjdWWVl0RWEtY29XajM2a3lVckxIMWJZ?oc=5",
+      "published": "10.12.2026",
+      "published_iso": "2026-12-10T10:57:06+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Campaign Best Places to Work 2027: entry deadline approaches",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYy1nM05ud0g3cWo4UndiM2dtNGQ1WE1NRTFOZ0dqY0pyNTY2RXlLMW9SdV91aWFUMG9wQnFZV1hhV2ZPdzBVTGlORG5IVkxHV2dYMVpCS1F2NFlrMWlBU0tQa2VhRUpGamFwNFZ0ajQzajdHWjdKaW1NRVhtemRtNVpsdjQyQ3ZVb1dDc1ctZ0FRRXNtUmtPdXR3ODN0aDdfR09MdlNQMzkyZ05wcVg3TkpwenViVjcyamcySTNsY0VTSG8?oc=5",
+      "published": "10.12.2026",
+      "published_iso": "2026-12-10T10:22:39+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
     {
       "title": "The Lists 2026: Top 10 outdoor ads",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
@@ -11,18 +51,10 @@
       "source": "Campaign UK"
     },
     {
-      "title": "Publicis Groupe encourages staff to 'rest up' in annual Wishes film",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNTh2ODZGanYyZ3pWeXdBM2lxQzNNSkw4TVl5d3Q2bjFSYlJSNXdHMEZBVHpfQ3FlTlMxMGhXWm5PQlV0NmQwcG93NEJyVTdTVEswVF9qT3ZoTG15bFFZWUItYnRtcE1IS0JwbXJCdF82bUxiRFB0bEZON29JUVRvZmN6T0dmdVE3cWtZaVdBR09jZVc4cFdidGFfYlVNUzEyTUV4a2NlallmakRxUmxPUTJ3R3VhUEtRTFlYOGd2c09zT2lDTGJSRW40dw?oc=5",
+      "title": "Arthur Sadoun on Annual Wishes, ‘very busy’ 2027 and ‘CEO handshake deals’ row",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSlQ4elZ6OFJwVndJWnByLU40UVhVeHRTemlIdzZpazJMdTFCUDFZX3hpUm00R0Jkalc0cF9ZSEFpd05aX24wc3htS1BlYVI1aTJUV29ZVUpSNmE5M2dXdHRieXBscWxCdWtTZTQ0ZDNNal91UF9OSnpYcGw5bDJBSGk0WlF3eElra1M1ZmVRSHFGWFpyYkNLN1pJVVNZZ3J6RERQZDZfMUx6c2h1RG1BTVRrQ1JWX1lPYjFJTl9tQ2FMYm5wTW85UjZING9JYmhEUzVBOThB?oc=5",
       "published": "09.12.2026",
       "published_iso": "2026-12-09T13:04:39+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Ex-WPP exec Richard Foster's lawsuit to proceed in US",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFR0LUk0MUNoZUlQcnpIVXBrcE5EZnFMMzNXb0pRYVpxa2J5RV84d1VtU0U3Rm5DeXlVWE5JMDRCZHdTSTZFeXRjMGxoeTQ3emIzeURya2YzRDhQRE95YzRrX0lrUURHMG16WkZyN01tMFV0a3FrNFI1OGN3cDlGY2tZSkRjWjVpaktJVVE3elBXMkRIcTVwOWs5WHJjanNjV1FHd2dhcUN0SzV1ZVVDeGV2UTNVdUJqdjJv?oc=5",
-      "published": "09.12.2026",
-      "published_iso": "2026-12-09T11:40:47+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -63,38 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeFZZS1FQMVkydjRzYXdqZ05yMlhsQTBacXZNSTRKQTNqbWN1R0o1akR3YUhDY3hvdmFLSVZ2R3hTalIyRjRKTUFGQ1FrVmxqRWFyTGxhY0IzckRyajQ0ZmhnNHB4U2o5SGZSRklaTVBCNVA0d1dQMnFxdTM1WHg0Z0UtYTQyY2lETWRST2JVeGZwWG5CY1FueVpwczA4TUw4VGpZS2pteVJJeUdB?oc=5",
       "published": "08.12.2026",
       "published_iso": "2026-12-08T11:58:23+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 ad planners",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
-      "published": "08.12.2026",
-      "published_iso": "2026-12-08T09:53:17+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Hinge captures the overthinking stage of dating",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcE9UOXUwMFlMUTVpYXFYSkJoSUVFQTVoNnNtTXpTRFJjc05oWVZ1cWxfZnBZZTVIajE0RzJmV2tzNFlTc1gzdy1PdXJhVTM3ZGpKbEp5cmwzcEtwTmYyQ3Z1SFlKXzN6VEhVOFRuYmlVV3pZcmg4c04zSkVoS1phVXpfdnNHVHR5TjdpOUUwclpnWTMyVjVRalFWU1FyOUp6Wkd3ZTYwVUU4UmRNLXdVdi1VTQ?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T13:19:36+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Unilever names CMO for beauty and personal care",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2lvbDVobVB1Wl9sQ0dJYy15RTdXY3JHZ3R6Mk1hQjdTdkVHbjQwTTFIOS01emxwUWhla0k3azI0RGtDcXQ5RWFySm5sRWt2cTZpV0o4bjJDdk5wMWZPdllURGZzQzdaSERlOHY2b2NjN0xzZVhIeWJFRTNnTW5hMHRtd0dpNUxIWFZERXpJd1hvRzh1dV9aYV9INE1MVVBVQmdkQmpkSlpwZ3RUOUxUUmZfaw?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T13:17:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top five collaborations",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanpSLW9xdXBwenpETUEyQndMSDRlTHJIWmduY2F3a1ZjVmVNRkhpcGJlS05EUU5tM1B0X3FKSlM4N1JGMTVhY292LXh0Qi16X2ZfaVhBOFEzLVhqVnRmZGlSd2lfcVlLV3RiWjdMQjNKV1VmSWRadWVyN1dJTC0tMnFZa3dNbnd5clpYWnNZWkRfNTMzbkE3cmxRZzItRlhhSHZ4VlhFaw?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T09:47:48+00:00",
       "description": "",
       "source": "Campaign UK"
     }
