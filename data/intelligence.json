@@ -1,63 +1,73 @@
 {
-  "fetched_at": "2026-12-14T05:31:45.412366+00:00",
+  "fetched_at": "2026-12-14T23:12:58.973691+00:00",
   "brands": {
     "McDonald’s": [
+      {
+        "title": "Am 15. Dezember geht's los: McDonald's eröffnet erstmals Standort in Gratkorn - MeinBezirk.at",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWhKdzNvWU05emNueXp4cXRBQnpZYUtqTU5NUnZNNzZ1TDlaMGEwMFk4dDAzVUlDcnBCakxZWkw5VmR6NHlPVF9QbUhvWG5aVFdpeEtldm5xYk5PQTNqUXctaDBtLUF0ekJ5MjJURW1LVFI0VERZRnMtQjlUSzNJSXV6Q2RiV1NVeHdJS1pLejBWdUpXVTBhcFNMTzQzaWxGVGJ2THZJZ255dVk0?oc=5",
+        "published": "Mon, 14 Dec 2026 15:15:24 GMT"
+      },
+      {
+        "title": "McDonald’s-Filiale in Rosental: 1,6 Millionen investiert - Kleine Zeitung",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ0JTLVo5WEtPY0I1MlZ0ZzV4R1AwYVc5QVIwRnJwdXRDNXhzRlNiNXBMUF9GY0Znd3c2MzgwaFMtSU9mMVU0ZW1yX3JjY2Z4SGQ0elpoZTN5NDg4RUpOclVHZzk5M2dtaW9xY2ZSV29pQkVKNTkyeHNGUzNsdDlFSzZSVVNKVm9OSGlpMlh2N0Vva05tYWFTZjlpWW5mSi00c1VQSTJaRTlWeTg?oc=5",
+        "published": "Mon, 14 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "title": "McDonald’s kündigt exklusive »Demon Slayer«-Figuren an + Bilder - Anime2You",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSUhqOFFlS0h5VTdDNjBWTnNYMVY2WkVhb0pQTkJUMmRxUGc5cGNac1JGQUtLZ2oydy1fZFktZ01wSklDSWdUX1dFSFdHTFhrSlNrOEhSekEtMURXS3ZrZUJQMEJxY21VY3pDZXdPc2hZTzdNZHRqVkxVTEYtNHQ2MlVIVkY0QQ?oc=5",
+        "published": "Mon, 14 Dec 2026 20:00:22 GMT"
+      },
+      {
+        "title": "Basketball Landesliga: Amstetten Falcons - BBC McDonald’s Iron Scorps Steyr - 62:69 - e-steyr.com",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWkwSlFYeWVOTmtDTTJ6RzFseHh5MGx6Uk9QRTZMRkliZWVnR3VpdlplNUNDVTVrWjYxRGZCay1RQkNSZkt3LWhBa1JTd2Ruak5xdXM5MFhHbEgtQno5WTVQNGVJczg2MVVHTnNpVUQ0NWJJU0g0MVo0TU5EYVRQa282LVJpRE1rRHh1RXIxVTlsYk9Pd2h0dVU4eXVCYldRNjBPcjB1SHo?oc=5",
+        "published": "Mon, 14 Dec 2026 09:00:13 GMT"
+      },
       {
         "title": "Simon Nagy wird Development Manager bei McDonald’s Österreich – mnews - medianet.at",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXBFaFd2MHg1SlF2a2RWYnVBWm9UMW5CNFVWQUlvaVNwU1JxN2FyemkyN21rdVEyMDZPWWdBdk82MzhHV3hIMTZyVWUyWDRmM0R6MDRFcUZJTnpHLUVNdDF0LUdHbVJ2ckFMZUh5RjJDbXF3TkxDSUxQNzFDb3JyZXo2QTBrLTZmVlNjV0NDUFJuTU54OTZsVnhPaUFzd0JGb1JCUFVVNA?oc=5",
         "published": "Sun, 13 Dec 2026 23:00:00 GMT"
       },
       {
-        "title": "McDonald's Aktie: Ausschüttung klettert zum 50. Mal in Folge - Börse Express",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQckJWRW5qMmpYajRJdzMwRXl4anprZXRQVnpCakVvQ3BBcHpuQ1RpTWdjZ21jc2tLNnFyNjU5eVJ5RHFYaWxKOVJ3VGlESDhpb1MxeWU2SmtFNTJOcHpjMkpfOXExcHpkUTZ2bEI1VUVzazcwV09lSzN2ekU3dkRBdkhOZHFacWpZM2hpLUQ5RXdnZDFUR29rX1ZfVU9LVWpTZmVtcnVVQmpHOHdsT1Fr?oc=5",
-        "published": "Mon, 14 Dec 2026 04:58:06 GMT"
+        "title": "Neues McDonald’s-Restaurant am Indesee in Langerwehe öffnet am 15. Dezember - L’Express Franchise",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeF95eEdaRnd4dHVRUURHZmd2QXNReW9pWWJWbGxfYXVFczF4eUdrRWlwUkpKT1VFWVNBNkg5WGRMck4yWjZOUVhyckl0ZTRKSEUwa2FjSVQtcExyeE9UVUxOd0dXQUdEZ2UxZDNyazhIMkVtVVFfTGl4dGNDNExpU1hvVGp2ZGJVX2s3M1ZKVVRMUQ?oc=5",
+        "published": "Mon, 14 Dec 2026 11:07:15 GMT"
       },
       {
-        "title": "Welcher Code gilt heute bei der McDonald’s Eis Mission 2026? Codes, Gutscheine und Gratis-Produkte im Überblick - wientoday.at",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SSmx5b2c4YjN5R05yOVNZQTh3cG5DN0Q2dnNHd3ZpYl9ULUFwRVhWWEZKemJlNGtjVEQwZ09OQkpWclAwQW5GZVFuNXYtcFdHeG9reEx0MTNOMDMyVlJIMjZkamR6aV8tUHJiT3F2SU9PakJ2UTVYYW9R?oc=5",
-        "published": "Sun, 13 Dec 2026 14:52:00 GMT"
+        "title": "Dow Jones Check zum Handelsschluss: McDonald's, Cisco und Nike stemmen sich gegen den Abverkauf – Boeing, Nvidia und JPMorgan drücken den Dow fast 500 Punkte tiefer - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2JUODNWeDJiaTNDeWtaM181Y05kNlNBNlRtbTVXYUU1S1Y1Z00wNjRQOVJXQzNfdFhUVXRyUl9BX1IxcTlqYXdKYjYyZ09BcHJJZXAwZnpfSDlKYjdPZnIxOFF2WVozRDlsQ0JzbGhIYkNnNEQtRG5lRjhTa1RPNnNzX1hQaEJlMVF1NWwtSEt6MFhIUXhhbU1Ga2dWS202NEpPd24zU0x2bFBEYVE?oc=5",
+        "published": "Mon, 14 Dec 2026 21:30:51 GMT"
       },
       {
-        "title": "Wer bei McDonald’s Cheeseburger bestellt, sollte unbedingt diesen Sonderwunsch äußern - Yahoo Nachrichten",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNk1VbXFqcW90amVoMjRiMlFqanFfSjVuc2lwTUJnR3I4eE1fU1NfNDZjNTRfV3ZCd2tqalI3VG9Oc1VLYkQzT0RCRGd0MmRQZkZUR0pkQ0Zfb0hUX2drX1VmLW5teWw3dHJ3a2dJWGhZUFJ1TkttVmUwS2pBN2t1NzlVRGhmcnRTcVkzVXFQM2h6TFE?oc=5",
-        "published": "Sun, 13 Dec 2026 13:00:00 GMT"
-      },
-      {
-        "title": "Der Cheeseburger, den die Massen verstehen: Fressen und von Siegmund gefressen werden - WELT",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOeDRYN08yVG9oT29oT0psMWtKSHhjVXBLT2FGWU5MczY5ZjhWYVRhRkNzb3dXX0ltdTJMRi0wYjFmbnRRLXJlZkFmS1VUZ1RydFRaRG1YcHMzOWNacVJLWUxsRjM4cGFCNVJQRWY5NGRpZUJaV0RlOHRrazVRb1hNRUdWdVVmNnJyVzhtRzdjM2V0TllYLVhVSU5IWkdjQVZNaUtmU0o2STRhZHNmN3EtME8tbTh6bzd5bFNxd1JJNTduVWlkZTc1dXZHQTVBLTJGWVI3b1JqMFRMNUxUeVpNaXRXMS1yX0ZNcTJRWGJxbFF5bVhVQTdPOXotekNSaDA?oc=5",
-        "published": "Mon, 14 Dec 2026 04:19:29 GMT"
-      },
-      {
-        "title": "McDonald's Aktie: Kleinere Portionen gegen Abnehmspritzen - AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0c0dGhwMTZ4WWJjNE5kUEQ2bmFabm0wUzUzMjV1OW5zU29SZ0hxSVFPek1UdWNCZlRabHJzeEtZblA1SnBndi04bEFuS1pMSU9QM0w1R19ZQ3Z2T0VJamxDUWtHZUVqWnUxNGJnRXI3UV85Y0Nia09EeV9zNmRMOVNFOUN6dHNnQnVfV2FzVQ?oc=5",
-        "published": "Sun, 13 Dec 2026 02:03:07 GMT"
-      },
-      {
-        "title": "Burger-Versprechen, aber keine Baustelle: Wann zieht Burgermeister in die alte McDonald‘s-Filiale? - Südkurier",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTdSWEJRN0tuN0RQWUF2X3M2NWxkVURmbHdVYnFJdEJQZExBOVo0UHNCY0lkYnFaZWRnMmc0N0xUbXJfZWZxN2dRS0V4NklXRElBQmN3OHdEZmVWQ0szWjI3eTFNZEtvTHZMc0U4cUl0cW8tVVJ3dnc4Q0c5WmVOdFh3S3NpR3VSbm43Y2VzOFNkUUExUTFJQllycXc1UzJnNHdGN19maGlKeGVMV2tzOUs2NXdpWjNHa1JjWFktQzloU1RIbjd0LQ?oc=5",
-        "published": "Mon, 14 Dec 2026 02:58:08 GMT"
-      },
-      {
-        "title": "BOTSI®-Advisor Abstufung McDonald's von Rang 206 auf ... - boerse.de",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWFrMFpVOWt3M1VIVmcxQkRiVWpjb25fOFo4dFVKeWF3QjN6WGhVa2t1aEZMZFlGVWJkTXFERko3YlhtdWdYcnpsZUVoV2xsMFA0TXJZVnFsZUpFdUhQamctRUw2NDJkbnN4MEtNWE1zSjBNZ0pHY053ZV83WWxLMkNFdXhGRXMzY0lnSmk3bTFLSUJWQ2JjVnpB0gGfAUFVX3lxTE5vS1JKZlpXMkpLazNtSmhNMzlNUzdsUk0xRmVZWnZUck0wYkEwcGlqSnlVR19vXzJJZnBERVpyRW9MU3c0Nm1rQ3RLM3NiSzdweTctbTV3aEE5MWY1ZVhtZEU4MFBCWm41Z1MtSURZWVJSaXdzMXkwVGl3WkdhVjBhSTBHWDdrYy1yUzRnNXpBSDJjOWtYUHVDb1cwS3FtTQ?oc=5",
-        "published": "Sat, 12 Dec 2026 09:05:26 GMT"
+        "title": "Einfacher McDonald’s-Trick: So wird Ihr Cheeseburger aromatischer - CHIP",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVNFaFd6a2ZEWTBNaG9LZnBsc00wdVNJR1QxT0JsdE9lTkRKNGpPZVJ1bFd3a0hWOEFnS1d0YkMteWRqemF0Tk5wbWM4RFN3Ylh4UDNURk9BNUJaU1BpWlJRRzVXdGttU2hsdU14cUtHOVNocXJacXp5cDcxeHZJRFptVTJLYjJ5ZkZrSWVocHk4dXpmVHg5SmlpUnZJMW5sQXZSNW9lS092UTZsOWxEX216dXFXTHZsam1fN2dCRnR5QkxiNC00TzF4U1FaRjY5VzVUdjlVREoxMEdiYUtqUzdhbEl6ZHlqUXc?oc=5",
+        "published": "Mon, 14 Dec 2026 05:01:12 GMT"
       }
     ],
     "Burger King": [
       {
-        "title": "„Burger King“ eröffnet neues Restaurant in der Gladbacher Innenstadt - RP Online",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHJZMloxWXNLOTBNa3cyT29vZzh1RFJQWnlOaUYwMmtjbmVocDhGSS1aZXp2NlkzU3hWTDhGbWpKaUpjV0czQUpoa2tPdTdneVZsdERmalFmY1M5WWFvd1lHYllrcE4zTFg3akhqZUlCQ0hOZU1Zei1VbklHSlFXQW54dXJjeXgtTnpmODVtZGJBSE5XSE1la1pybk1WZVJfWnJYeUJaUUR4Vlo2UmhjTlFQTTRwOTJXSVQ2YTlnandxVTNEM2oyMXFJZkRYc0dsVkc5YWlWTQ?oc=5",
-        "published": "Sat, 12 Dec 2026 05:37:00 GMT"
+        "title": "Burger King-Franchisenehmer reichen Klage ein: 60 Betreiber und 45 Prozent der Filialen beteiligt - 재경일보",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5dnhvUWZfYi1NNXZzc1NxMmlDWDlLb1pMWURod3dJamxmWFdhVVRGY3BWaGR1UEZpTXREQlVhODlEeTF2dzlKcy1kcGU4dS05NEJWdXQtS0Z2OGl6cnRoNg?oc=5",
+        "published": "Mon, 14 Dec 2026 23:00:00 GMT"
       },
       {
-        "title": "Europäische Weihnachtshauptstadt: Weihnachtswelt lockt deutlich mehr Besucher nach Wels - MeinBezirk.at",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRlhlNDg0dC1pZ2NJU0FpZnhXYXpybnZIMUVkY09HU2VNNWhPekY2cGRhQ1FNUFdKVU42TUY1X2pmempBUUVuR2s2N0R3eWNPMGZqYkFaMm1ibHN4NmZsck14NUhaS1d5bFI2YlVTaWdHOGdKVHBsSmQ3NXFKN0hOU081ZW9TMHhMbXFha2RiVVF3clF2RDRZY0Rfa1J5RGhBNmF1dGEzSFoyUzY5N2NaSlB3ZjB5czAxUW1rZUJwb3FUU0QtYVE?oc=5",
-        "published": "Fri, 11 Dec 2026 15:05:26 GMT"
+        "title": "Burger King eröffnet sein erstes Restaurant in Tondela. - Grande Consumo",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPb2t3WnVQc0FLYUNoZ0R4c2ZieEs4TEtnbFpnWVJDeDhRUkhrWDN2SGNEeGpQd3FlS2swT1ZmaFl0dFlnNlcxek5IMmc3b0xOOU5HWHJqb3FhRWROcTBNWHlBSTM2QS1VRjNWOHpSaTltdFlMWGp6bHdBUDJfVkVMTEttWDhVNURDdzRIRS1JekF2MDNY?oc=5",
+        "published": "Mon, 14 Dec 2026 10:20:00 GMT"
       },
       {
-        "title": "SA Asks: Is now a good time to buy McDonald's stock? - TradingView",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObGpuX1p1d1NYRUttNlZsbTEwX19kc2JZaktHNGVNeC1tSTZKVWpMWFBDSlc1ZjYyZUI1akdCZGJKckl3RUR4cW9EUlRMdjdIcEpsVlpQWEdLTFJUU3pOcmdpRjJfV2ZudElwdFZXTy1IbzE2NUZtWGo2ejhZRWRZbThkUUF6OHl4UUpqeTFnLWprVkNJa1BXcVRvYlphYzlSd3RRNkhiMTFkX0JfWkJxdk5B?oc=5",
-        "published": "Fri, 11 Dec 2026 18:40:51 GMT"
+        "title": "Rätselhafte Laden-Schließung in Salzgitter: Was da bei Burger King los ist - News38",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXJCb3RnZWhlOGdwYWRGaHlLYldHMVRZTVNZUWc5TFlYbFdPbWxLSGJrVG0xblhqaW5OQVhhWXVWT1lXa0Z0Z2x2LWRsalJQYmo3c093aGhDT21JTnhjUXlPa2owd3NCMkFGWDJ4bEc1VkNPaWFzQkNpam1udHYwWm81akZPSEM4VUh1YmFiMVo5VmNpNjhSUzlBbW5UWDE2VFE?oc=5",
+        "published": "Mon, 14 Dec 2026 12:19:28 GMT"
+      },
+      {
+        "title": "„Ich liebe ein kleines McDonald‘s“: Wie Abnehmspritzen Fast Food verändern - Merkur",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmlZZ3VVSUZyZ0pJSk9mUEFuU3BXb0lhSnZ1Vk9MaFRrNUk2Q0M2bVIyQVAzNkN2dUF1OEpTT0czc1pkUmpmMGJKR3c5bFhoOElkTVptU1UwaWIyU01COGxfSzNBNFp1ODZPSlAyOVFjTV80VkJKdDRBMXItc3gtdjRYZXFNSFg1ZGQwTE51dFBlWXlpWWNPbDJ0a2RKaWhIek56V3BZNzlkbE0?oc=5",
+        "published": "Sun, 13 Dec 2026 15:18:32 GMT"
+      },
+      {
+        "title": "Volkswagen: Dieses SUV verschärft den Tarifstreit bei VW - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY09ZeUMzaFhoMVNINEd2ZXdYdUowVjdqb09lTXZIWng5MVR1T1RaTHgzN1B1S1FNRWdZc3NMU0tXLXFfVm1rV1E2Ny1kdkpDWTZ0Ukg4d19iZGhoWUVDUWtUOHR4S0dwTnJrVGpzMFB5V05oMmU3aFZVQkVQdzB4dk9IWEMxejBLUURreGtmWGJXbmxiSk1GLS1RY3ZRWU00ZXhlUDFpc2ZtRWhTQWRUR092Wnd1S2E0TjU3RFk0VQ?oc=5",
+        "published": "Mon, 14 Dec 2026 14:40:43 GMT"
       },
       {
         "title": "McDonald's Aktie: Kleinere Portionen gegen Abnehmspritzen - AktienCheck.de",
@@ -65,24 +75,9 @@
         "published": "Sun, 13 Dec 2026 02:03:07 GMT"
       },
       {
-        "title": "LeBron James inspiriert Street-Art in Philadelphia: Murals in Chinatown und Fishtown - 懂球帝",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iMUVEdERnekU5cFA4YzJobGhIcS1hemZ5X281NUExd050aHItU1dwYVBmMUZQRGVnV0s5enkzbkFxZlZzUlpMTGlVbU5qRUk?oc=5",
-        "published": "Sat, 12 Dec 2026 02:32:00 GMT"
-      },
-      {
-        "title": "Burger-Versprechen, aber keine Baustelle: Wann zieht Burgermeister in die alte McDonald‘s-Filiale? - Südkurier",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR0J5Z0hIR0VmNHhyT0xQM1ZrMnEweGstRG43UGFrYTBmTnJkQ3NmUm42Q0s2VHdpVTRid3FPRHNqY1JxLVlwbTRZRmlJM25CdDZxQnU5dnlvc1lVUy05bUlDUHpXR3BIRzdXR28tOGcxYkY4UV85QTRqZnZYZDVqZk5wNjlWUjBsLUh2c2FFZGtwM0tpM3pxZ1l3VzJmcUxCYlZaa3lkTEJSaHJfT3R5Ql90LWVfd2prQ3ZqSzgzUXBJaWFVeTVLSw?oc=5",
-        "published": "Sat, 12 Dec 2026 02:58:16 GMT"
-      },
-      {
-        "title": "Europaschule Königstraße radelt aufs NRW-Treppchen - Radio Herne",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmZOY3VWSGd4NzJJT091YUpja3hJcHdxOVlBY05HSGEwdXFILUpXX25NeUh3ZnRnNW1HeVlqX1ZzalhZUFBlZFRiZnVrSHhEeEJGV052WHNOTW0yZk44VUUxRzJrcGlqVE9lSjVwbTZUaGRHLXBaTVBIeFA2OGxXdlotd3NwWXFndWpDdm9YU1M2MURxSUZTSk9R?oc=5",
-        "published": "Sat, 12 Dec 2026 08:10:00 GMT"
-      },
-      {
-        "title": "Dunkin' ist zurück in Kanada. Der Partner betreibt ebenfalls eine konkurrierende Kaffeekette - Business Model Analyst",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRS1wSDhvQ3FiRDlNYXRSS0FXRHowc0k1X25KbjVDaU9ZZkRVUVNIVGY3Y2lnYjY4VTdtSGx1b1VaQzBTWDhjMFZ3RlJLdENxOUkyT09DZHZZdUNYZkhobVJRVXFacnA4NTRaRFkxZUpzQXdtTm1fNXFZTGxVc0pxUVUxTTZwQjNzUF9LVGR3?oc=5",
-        "published": "Sat, 12 Dec 2026 14:00:00 GMT"
+        "title": "Vom Bordell und Bestattungsunternehmen bis zu Burger King und Angry Birds: Die kuriosesten Sponsoring-Deals im Fußball - Tribuna.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXZodGYtcGh4RmNkaGVZOXBBVWZzVENGaDExZi0wOFp2M182XzYzbHRWOWpvRjFJNDIzTDRuOG1Pd0NjZEF0NEVOdHViOTduTGQ5cTBrSm5YbnRFQV9zMi1ydjdZbmRlUndPdEZOdE9PZzlmT0M4LXNsTVBfd2hpWGR0V190am4wM05WLU03QXBfdnFB0gGaAUFVX3lxTE54bURtdGV2RnppcW9KVjV6ZEk5Tzc2QVVzQ2ttVGQ4ZC1CSzBIQWlfVy1aRWFxREp6MWxfTm55Tm5WZ3lwYUd0RWRjY0xsZFBxQkIxRmY3V2puNHpEdmxyUHFsOXNzT2YxNlh6eXBYS005RWhmeVNpaHhFLXBrMXk1MEtWRFVwaks1QktOWERDVUhKOUZ4MjZEV0E?oc=5",
+        "published": "Mon, 14 Dec 2026 19:00:00 GMT"
       }
     ],
     "Omnicom": [
@@ -92,132 +87,157 @@
         "published": "Sun, 13 Dec 2026 05:00:51 GMT"
       },
       {
+        "title": "Antoni steigt bei Omnicom aus - Healthcare Marketing",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOGN2T1N4amEtZUdlQjJpbjJFUEpaM1djR0NhR2QxRXc1NE9oY3RKbERBMkJFSEVOd1A0ZjFjcTctM0g2Tk81VDVGS2h1eFhwRmkwQWRXd3dwZkZ4ZVZnVFZsbzRmR2NCR0tuSTZCQ1pIMVU3LW9iYUoxY2ViWE0tWDVnRkVqZ2Z6OTRfaA?oc=5",
+        "published": "Mon, 14 Dec 2026 15:48:03 GMT"
+      },
+      {
+        "title": "Omnicom-Umbau: Antoni wird wieder unabhängig - iBusiness.de",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ob3ZaUmRjOTN3c0ZRckwxZWlFZGtwREkxU1NYTXhHT0laVWV4bkZZZ3ladTBjWTR2QlFIdVZVSjJWU3BaWTAzOHNQS1JOSFZQZlJyUG50aHk2R1FnOUZjNEFxN2Q1b2c?oc=5",
+        "published": "Mon, 14 Dec 2026 08:54:09 GMT"
+      },
+      {
+        "title": "Stephan Pretorius: Die Technik steht, die Herausforderungen liegen beim Business - Meedia.de",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV1hTUmF5YkxuZ0NRMHN2MkZqZTktNTEwWURfd3hPbENWV0N4YlJRMmJmZVlWTHAwZ19DYlcwQXpXMHhlaDhwazZ0OWRoMUk0Y1lHRjYyWXM2TTJxQTJCN0dZYmVJSlFRUUhMUGdBMnBidWoyYmZZcnRHeExtbFpsd1R5NzNhdDFQUThGRkF2Qm9sZTl6X0NrYnJoSm9oZ1AzZktacU9idUstc1cxRC0xYWZ3NkZxTTgwdDdqbg?oc=5",
+        "published": "Mon, 14 Dec 2026 10:55:00 GMT"
+      },
+      {
+        "title": "Matthias Kiess und Manuel Wenzel sind neu amigos\\TBWA - Klein Report",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYkc5aUpVQjUyS0JpdmJpNUtZU0hOSDNQNF9WMWNKTnFFdnZYTUd3T3dqOUhtTUFnYlE2OC0xdS1SVmFGQ0s5VW1Tc1MySEwyUTJmTjJ0blpSSXJPS2VpQzhOa3BTX0JXRy1lSkdYZGh1X0tKVzZzdTNUaTZ0TEFWS05vQkNEQlJ0alQtY0QwdlE0cFlRcW5B?oc=5",
+        "published": "Mon, 14 Dec 2026 20:04:48 GMT"
+      },
+      {
         "title": "Unilever läutet globalen Media-Pitch 2027 ein - new-business.de",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFFxY1RJTkEzaElrVVJ3Znl4aFNXaGFUV2UtWS1UcFZDb29LUFNzVmFTNW1OcFFzQnBCVU1Mdnh3YkxXVGE4Q2loWlZBUnV1M1FNRm9UN1JWRXY2VTNHb09razZ5Rk8tSVVfaDIzV0F3X1g1X3AwZl9HQ0J0VHdsZXVaWQ?oc=5",
         "published": "Sun, 13 Dec 2026 23:08:18 GMT"
       },
       {
-        "title": "Internet Report - AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WZWFnRFhncDk2bm1VOTNWN3Y5WTgwQlRTQjdHOVBoVmVDeHBJd0cyOUpMcFZkRGxUcERMMWRtbEhTU1FYTmNJSFBjX1J5VEYzR1FNSkRHNVVDakFpOW1ZUU9Wc2tINms0WGNULUZIWQ?oc=5",
-        "published": "Sat, 12 Dec 2026 15:16:53 GMT"
+        "title": "Unilever ruft schon wieder zum globalen Mediapitch - Meedia.de",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY24zSzZGTWZCTXMwbXZfREJJRV9ESHExUjFYNjRDQ3B6UGFyVDhwLWt0eFBSRTNPUVdjZEtLRjhsTTl4SFlhbE0xTUgxdEhhNktKbDBPd1QySGs2N3FJZTJmWXBFT01KTENTdC04b2pjVGF5bmgyY2pFVkhsWGYwVktTYktpZW1XWWdUZk4zQnhlZF9rdWNr?oc=5",
+        "published": "Mon, 14 Dec 2026 10:15:00 GMT"
+      },
+      {
+        "title": "Management übernimmt Mehrheit an TBWA\\Zürich - new-business.de",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWpNTEI0UC05MktuX0dwSWV2VmxYZVVWbHBYMGQ0VjNPOGl6N1JmREcxQVp0R1Z0a3FhY2Q4ZTl0UWptQ21WSmRUNUt4aVJRc2NTOUxnOHlQaTdHNGg4WUlfUHVYdGd1bDNyRXhjd1Zud1VxTElvVF9YcnYyZDVaWHY3OA?oc=5",
+        "published": "Mon, 14 Dec 2026 09:58:06 GMT"
       }
     ],
     "Mercedes-Benz": [
       {
-        "title": "Mercedes-Benz Group Aktie (MBG) • DE0007100000 - BörsenNEWS.de",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1USGFCNGRkemNKcFZ4V0lGSjVSY0FLQlVJTlczMjNvY2M2QmF1WU1BMVZYSHpzU3FNY05pMFhrWlk1Z1FKQjVGU3lsUEN3R0I4ZVlaWlFRcUlrOG9zcENKNlVMX3RkNURCZmt4QQ?oc=5",
-        "published": "Sun, 13 Dec 2026 10:55:29 GMT"
+        "title": "Mercedes-Benz Group (ex Daimler)-Aktie: Equal Weight-Bewertung durch Barclays Capital - finanzen.at",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUm9tWkZRck5HTXNuY3pSMWZNQ2NXVjNkOEFzeHFoc3Vmd1AwRnZMSzZtV2ZzUnhuMXJXaFRIT2NBX201VTVTZU1rbFBPWmVrV1JjYVVhdHJ0clZPY2tZRnVNNlV0Q0I5ZU5VRm5pek5VZExhLW85bzh3RmMwQWRiaWMxd3NEY2lKek14dzIyeEF6N0FoRE51VVVqRktaMUdFV1FGWWV1TVVCWnFqOXFqdHVRUXVQbTYyeFdXMVJHTk9MSklBTG1nWllmQjNvVExtdFE?oc=5",
+        "published": "Mon, 14 Dec 2026 12:49:47 GMT"
       },
       {
-        "title": "Mercedes GLC 400 elektrisch (2026) im Test: Reicht's für den iX3? - Motor1.com Deutschland",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX1pFeS1hTGFhdFl1VmtvRWQ0U2xiVjlLWGN5cEtIVmdJajVfTFk3SnR5enlTeVFGZ1lESzBEQVBpN2otUnFhR2RRR3FxX2hGS2ZzYXllWU51NlJ3SXFzY0puTDRLNG5ZQUg0N1V4Qzh2TlYxbGEyN2NFWE1aMHdDTnBROVg4enZmM0ZCTjA0bw?oc=5",
-        "published": "Sun, 13 Dec 2026 11:55:00 GMT"
+        "title": "Mercedes-Benz-Aktie zieht an: Was plant der Autobauer mit Meta? - BörsenNEWS.de",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXI0SzdYdkFvNTBuXzhBNDhUQUtiR0d0Nld4X2hZa2RpMWlZLWx1emotY0doTmlxUHlZWTdpMDNRUF80Vnh4NmJLeDZnY0NsMjVnRWU0RnRqeGdJZGhvSG1UOUhmWkwxU3QxTTdKOXJiNmxJUXdDVnNxaGFNREF4bGpOVm9SaUZKMlFVR01qd1lQbk9sNHZzSDZOWmE1MEtYV2RFVnVLYThQR2F3eGQ5eUVnTHRReHRnTDgwMkItRFdRa1ZvcTBqbA?oc=5",
+        "published": "Mon, 14 Dec 2026 15:54:00 GMT"
       },
       {
-        "title": "Dauertest: Mercedes A-Klasse knackt 500.000-Kilometer-Marke! - Autobild.de",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVRvZXNkVWhFQW43cU93U3Y2SFMtZHA1THpPV3FYLVpEd3VwMHVHak1keFpkalhRekNYTmZMM2NxQzFCSWFYM2c5Um1xT09oekVLWHY2YkpfMjZEZ0E5aXpfOTV1cjM2aUdwek03Wmo5VW44dTdtRGswaGx0SzFmN2Z6X2FUMHZWcUxCVQ?oc=5",
-        "published": "Sun, 13 Dec 2026 05:21:00 GMT"
+        "title": "Autowerte Erholung: Warum BMW, Mercedes-Benz und Volkswagen steigen und was gegen eine Trendwende spricht - Finanzen.net",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHNvaWpral9QclEzckVFUW5Pc0I2SjJDT3k2UG0zYUYtN1luakdJZ3hRc1FHMHNTNUlUWV9UTWtqQTlLUThGZDJ6TXVEUHp1VlR6LVlSMmpFWE1Rby1jbTc4Mzd3OWtUaTJ3MFhsVE9WVHg3RUhxUFBuRTNEaDY5UTc0YjFrZXZuMUFmX1BkenplQ3B5TlEtb1BMTm5iQlJPSnIwYXE3bTBmT1E3eUl3QnpvTGtjYWoyS2ZBdFNsS2RQamZJYjdrY2hrUDFIQmcxZWVrcGJSVzViSnpQaUxUSWRpQk1MMEU?oc=5",
+        "published": "Mon, 14 Dec 2026 20:03:00 GMT"
       },
       {
-        "title": "Wer bremst, gewinnt: Das kann dieser Stromer jetzt besser - Kleine Zeitung",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFlfV1oxNEgxQjhrYURpUTBfbWZDYjJtSkVwUURTaFU4SGFDZWFSUmFmYmNvS2tmWUJZajdqWkZxa3oyTFN6dVNpcFQ5dEhXYWEyS1JQSW0wSllKVmN0ZkdyTExabHBrbEdLbUl6ZE1mdFY3RlZ0Ymh6SE5yX2RMNWQ3eFpYc2NJSkZENXRQWHA0VVFnRm1VWEhibzNNN0ctU3Jr?oc=5",
-        "published": "Sun, 13 Dec 2026 10:00:00 GMT"
+        "title": "Satte Ersparnis bei diesem jungen Mercedes GLC - Autobild.de",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVFIdnpzT0pxeGtldnBUemp0cTcwSkJoQXdSVWdFd01YdjQtNkhXUUtrdDVNSmVuUFFOLUcyMDYyZGxRMWZlcEp5NGF6VUdqZ2tUWFNPeHJDQjVTdjQtVGMwcXIwaGo0SkRJaG93VDhoaDk3MVJ4ekVfQ2p5UVY4ZzZOT29kcnpqZ3FjdVF5Njl0ODJNYVNaUQ?oc=5",
+        "published": "Mon, 14 Dec 2026 09:04:00 GMT"
       },
       {
-        "title": "Mercedes-Benz Group (ex Daimler) Realtimekurs und Realtimechart - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tYVpNaFRWbGZSSDV6Y3JrMkIzWWlrSmtuY3IxV0llbmwwWUpfZS04OVgxRzdxZzZOSDd4NDNxWTBTS25OV1MxVGhOcExzQ3l4X2NQMTFWbFMwb0dHRGJKTA?oc=5",
-        "published": "Fri, 11 Dec 2026 21:57:22 GMT"
+        "title": "Mercedes-Benz Aktie: Rückkauf läuft weiter, 970.000 Aktien - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZVBSR3AtaXdJb2ZYWTR5RGtkaGxqZ282NzFlU3JFdVRJOGZ6N0t4Y1JIc3ZERHZ0UDhKcnVwNmxTMUFnZVdWQmxXZlpiOXVaU2xwUVh5Mkl2N284Q01hdXg1LTR4SWhvVzBJN1hqNXZrTk16QmZtNGRlSDhhNy1xeGMxbzB3MURDbkJoUVJYMnRfWmhGdW5CdWtpR0tLMnZKc3JEUTNvYlZnTW1Bcnc?oc=5",
+        "published": "Mon, 14 Dec 2026 18:15:08 GMT"
       },
       {
-        "title": "Mercedes-Benz-Aktie: Endlich günstig genug? - sharedeals.de",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jNXJqSE1nbEZzTkhray1Ka1lSR1NTNEEzUmVfTEpYU29lVHRlMEVwY1JDaDFuNFlxNFlTeEpoMXh6RFBMZWlrTmpBWWtTUVJVSGtCWDJmeVlic3NXeVdtYzRiVHJjOTVrc2VNUENTSE1ramZnVGZDOQ?oc=5",
-        "published": "Sun, 13 Dec 2026 11:51:20 GMT"
+        "title": "Paul Bracq verstorben: Seine Sterne leuchten weiter - Mercedes-Fans",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX3dpT05SWjhyemhlQ0Q2dzh5WURtcmt1ZzB6cWR5RnVocEh3U3dRRGFjX0FoNEF3eXdYT1c1NjJKeF9tcThkSkx3MTk5YTI4alBzQkNlV1RRM2hwWFBrT29mTVRjaklHNG5mM1IzdkRGNHUySGZHOTRBcWx2bEN5NWx3anktTUJKd2ZNYjN2UnNPV1d0eUZUR2p1MkZudTBYd1Q3VFpiXzlVMnhqeWVhVkMzRUY1bGZ3YTdHR3lhOFBqQzNlZ0dlZFdNVERicjE1eGdBVXhUd0c3MDROT1VHamNqUWpyYkdwNWc?oc=5",
+        "published": "Mon, 14 Dec 2026 17:19:12 GMT"
       },
       {
-        "title": "Mercedes-Benz G 550 von Carlex: Retro-Umbau in Chicago zu verkaufen - Tuningblog",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjQ0Rmw1WXhRZEFIOEFDM1JlV0hOa0x2MGdRQlpvWlNHUTlOVlBTZ2NfNkE4TjBXTkFfMGhoOWl4dlFsQnYzYXBaNzI1d1N5dlVZRHJfNHRqSFdCVy1ZaDBlUGxHUEZXZ3g5RkF2VGt2Z1ZYLUg2dnk1SXdOX29XNHlmMUI?oc=5",
-        "published": "Sun, 13 Dec 2026 13:59:45 GMT"
+        "title": "Mercedes-Benz Aktie: Bernstein setzt Kursziel auf 30 Euro - Goldesel.de",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDcxcGNsQXMzVXZEdFhoWnZMTEJXUnlDV3R3SEFveW94ZTd6YXJpcXNkQ3NzVXFqOHk0Q0R0eEE1bUtvUG1qdHcxaGtuSnN2RFZyX29MMVhBTUlsMURBcHZpQlNURldPOUlVejVIdzkxTVhYcTVCVjhHU2NwMkdaNUFNY2lGcXdBbWg3ZDBsU0VyQQ?oc=5",
+        "published": "Mon, 14 Dec 2026 18:32:41 GMT"
       },
       {
-        "title": "Mercedes GLC 400 elektrisch im Test: Neue Klasse in Untertürkheim? - InsideEVs.de",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWndscms3R0FiZEE4V2ViZW1RaHE5MFJ1SC1XRy1YOVFaRTNvRTV2OEphX0lCQWNjLWxncXpQNXlSUVhQazJrWjVrQnFEbV9jOE5fc0pOVFJMNkQtM2pPUnZLcmYyUjNvazZxQWhvZGVWS3FOMnNNc293T2V1NjFINmFobUdGX3VuUkVXUkhB?oc=5",
-        "published": "Sun, 13 Dec 2026 11:03:00 GMT"
+        "title": "BERNSTEIN RESEARCH: Mercedes-Benz Group (ex Daimler) \"sell\" - boerse.de",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPekk0RHpyS0I3Ykg4ckl4c2M2NWluMThlWHZyN1ptRmpoa0NDVjlUc1ZkaUoyM3RNdkVHZGxvWUxyUzI3Q3gxVjlsVTl5d1BPcEdIRHplT3hGekc0dnNuYU9RdEtIZXo1RS1hSEkyWk9rRE04WnNJVUV3UXNUVHhPcU44bkI5al94eDEwX0EyYVB6ZzdPUi1VYWJIUkQ1d9IBowFBVV95cUxQQTI0TndJMTJmRFVwa1ZKZFNUVjZOalp6eXV4VWVmbFJoVE5raDZMalo4VTlzeVprUjhjVVREN196MWJveWx3Q1doMEJNZnlzNmlJVVdyOEZtajJFWVI5eTZYQ3lIWG81VVdiV3VScDBpdE1LbzJ1clNzVzhjeGdWdldaa05Ddnl0MER2U0haVzNubVBjSzRPdldwQXJmMkswRzhV?oc=5",
+        "published": "Mon, 14 Dec 2026 18:30:23 GMT"
       }
     ],
     "Nvidia": [
       {
-        "title": "Nvidia Aktie • 918422 • US67066G1040 - Onvista",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIc0Z2ZFo3a1htNHE0WmdUWF91WHlON0tkT3JnaVA1THAzQ1JwTnZ5VEd6MFd0MkM1Y1EyQUZBanhnUEd0dGNGNEdzYU84WnhxZ3ZxNHFMb25POEd4WHd1UnkwVXJ1dw?oc=5",
-        "published": "Sat, 12 Dec 2026 22:54:17 GMT"
+        "title": "Milliardenverluste beim KI-Giganten: Nvidia droht der nächste Rückschlag - BörsenNEWS.de",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRUNlYk51anQ2WEdCbTViQjZKUFIzSGVjYldqMVQ3UEtaWUpKSlU3UkEzalVQZVIyR3VNV0xYQWhiMUFDRnpIWE82NzZlM3JvdkU3bURONm5PUncxUjJReFFWOU1UTmY0b3U2Nm0waFIxN3RCU2N4Vm91dTN5RGYwOTZRZ0MyYUc0NU1wRVFpQkJxTHNVODB3OF9XenFWbFlOY3pRQXVTV3p1YVZDUTY4Y3F4U0JEdWpGdlNvN2VUa3k2OGpNTmtBblBDU0o2TnA1eXBqTDUyMWY?oc=5",
+        "published": "Mon, 14 Dec 2026 14:00:00 GMT"
       },
       {
-        "title": "Nvidia-Aktie: Eine Partei irrt sich gewaltig! - Börse Express",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0EzSWhqa0drOU5TY2RsVGZ2cG1NcW9vSWRMYWhfN09pZWY5aW80dk55Qm9Nb0VudVJYUVA2dkt5U05iek1CcTVsN0FtT1ZRMzZNMWxLRmNKNkYtZjlsci1DSFc3WEJHbC14YlB6cF9JaHdJb3NGODcxTTdJNHJUWkI4aXBQb202ZldFSDJqdkVLZE9mdmVlTTRXZw?oc=5",
-        "published": "Sun, 13 Dec 2026 16:55:58 GMT"
+        "title": "Nvidia: Prognosesenkung könnte Chipbranche retten - Ariva",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFNiN0tUZzJSUExUNzRON0RObW9OMzRrN3hsWnNnRXl6MGNYRVdJY2tGbU9TQ2Q4WmZjV1N0c28zSzEyMWo5cHV4ZVh2N190U0I1M1JWdTZoZDhkd3pkWnRlNks0NGk0UVo2TmxWRVNIM0lfYTFIZThzVXFfRHF1M0NaNEpIcENiaFRIb2paNFY1UQ?oc=5",
+        "published": "Mon, 14 Dec 2026 16:01:00 GMT"
       },
       {
-        "title": "Cathie Wood verkauft weiter Nvidia, Aktie verliert 31%-Huang-Rallye - BeInCrypto",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yQ0tXUVlFZzVvMk8yTGdHQnRfcy15Z2VFLXl3QVU2dUhGVDhMaXIzY19HR1hpbGRtQkRhSmo4cGU4Y0FSQ1BpNUxFdEpoNHRMbmoxWlNITFJWci13bG9vNjRRNHVpajExXzU5bkdJcWk2NktFMmc?oc=5",
-        "published": "Sun, 13 Dec 2026 21:29:00 GMT"
+        "title": "Nvidia: So brutal ist der Crash wirklich - Der Aktionär",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSER5clJmal9GemdxbFpNWDlsRHJ6MGZvTzhmNXBaeC11YTJjM1RFVGRkdWVhTDRiR3luaXpqdUV0dG1iVmZnbFlKTzhvQ2tiZ2xlNG95Z0p1LUJDVW11Y0piakxPTktuczBfTHM0TTNYYXVtTjBlTjZYYVBQcUhmVy01R3F3UHN0eXJMME5uRWRSWTNXbDJidkhyaXlHNnFEVFdScjczMWJnZw?oc=5",
+        "published": "Mon, 14 Dec 2026 15:19:05 GMT"
       },
       {
-        "title": "Warum Nvidia und Jensen Huang für Trump zur Gefahr werden - FAZ",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkE0MllsTDJvVXRsdGMzNkxISGluWTdXZDlidll5eVNLMDdZME9JaUExMFJGREYwNmJ3dHBzWWRMOWRUNHBfZzR0V0lPT1pabW9lRUdVdW4tZnJNbmJHOHJFU0pGWk9qamtTZkZsRVhfTkxibkZabUFwdlotNmVGLXFLTGk2VUFLbkRMeEE4Y1J5VTZIRlV3dFhaNlRGYTN4LWtyYWZTbEp5UG53cWpuTkVkUG9fLW9EZkhDU1VkdldsUE0?oc=5",
-        "published": "Sat, 12 Dec 2026 14:50:42 GMT"
+        "title": "Nvidia Aktie: Lutnick-Anhörung als Prüfstein - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjktZk1OUTlZNElpZ3YwU2VfZ0ctRHZic2wweUlNSF9fNzQ3UFpwQnJ6SEZMSWxWVFNad2VEUi02eE1sNVJQaXctUkxkWWZZWWU1dnRiVFA4LWRfTGFaNGJpVGNnSEtJTHBnbHFmOWgtV2tRTEVSVWZheGVXazRyNmdibm9nbVpmR0VlbEZUMWhILVN1YlUxRC00VWhoZw?oc=5",
+        "published": "Mon, 14 Dec 2026 20:47:07 GMT"
       },
       {
-        "title": "Gastkommentar: Was der Fall Nvidia über Chinas ausuferndes Spionagenetz verrät - Handelsblatt",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTlo4dDg1ZW8xV29TbDZCZHpVc1ZFMzJYRTJVYlpVV3Ztd2VlNzgxYXprdzF4VHR3LUpRa0FhOGN0c29CMUVqWnZ3SFZPT3VVQWU4dmgyYzNaNUJHT3ZEVzlzc1Q2MUZSYkdfeFhyYWk2bmljQzlJM19mSngtR2xtODZIVWRjM094SThTQTdlYUpTU1YxNjBGeWJGWHpPSW1MbENZUU1kTWtzRkJTUW1oM282LW9JSUFibk5VOE4tbnNncy1ya0FyR3ludFNPak5rWGNWZTRLVFVmRGUwV0E?oc=5",
-        "published": "Sun, 13 Dec 2026 13:23:46 GMT"
+        "title": "Nvidia-Aktie bricht Jahrestief: Wo liegt jetzt der Boden? - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GbFQ2N1phZGpHSDYxMnNHcnZJMTdqWHhpOHI0WkpWZXBmRDdNS1dsdE9iWnlrNjZIMXkydHBuLU1JSm9ZUHRWZElzRHZ2WVRPUk5uSzBTRE1SaEVQNnRRZ2Y0UzJFd00?oc=5",
+        "published": "Mon, 14 Dec 2026 21:45:23 GMT"
       },
       {
-        "title": "NVIDIA Aktie (NVDA) - BörsenNEWS.de",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WdDhTZFN0ZFF0bDBvQ1BzVHNrYlpTdkQ2SThOaEV0QUpqZTRUbTNkaTgyQU44cW1DU3JKeW90OERlRXZxOF9WVXFjNnNadW9kSTE0bUE4WlBjbGdLV3lqUkpEajZ3cWFI?oc=5",
-        "published": "Sun, 13 Dec 2026 03:32:42 GMT"
+        "title": "Nvidia: Quartalsbericht eingereicht - damit ist einer von vielen Schritten zur Bewältigung der Turbulenzen geschafft - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVpaUFhaUXNneWQ3Y2s4MGRieTB3cXVhOEhIVGEyUlNCeWF5SnJmcVJrZXZ5dDZxenhFWnhHQkxhT1NyMTBhTnJndEdTRjZta2FqX0J1S25ORE5ZT281N0pBaDd4NGljQUJuaG5SOHdSNnpvT2tlTVhObkRoeFRCY2w3WkhLY05HdFQ0Z1ZYdU5ENno4QXlEakxXTUl5dDZxQktyX0kwV2tibWlyQTJINjB2Rlo3SnNfeXNLRENtWUJaTm45c2lmY3VtT1B5bXJrbjM4NGowMEdyNC1CSU5oOEdRQUNMT3Nl?oc=5",
+        "published": "Mon, 14 Dec 2026 10:34:26 GMT"
       },
       {
-        "title": "Nvidia-Linux-Treiber in Rust: KI-Neufassung überholt Original auf V100 - Netzwelt",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFp4ZFo1T2ZDeF9FbFRxaVFkb0s1MkZrVW5ZRHAtdlExaDJtWDY0alV0VEVjZkpXdFYzZnZVVWFIbzZMbVNzV2lRRVRHdFptUm1kQ18yMFl4QkRzbDlJN1RBaFBNaDVna1JqOXBRQzZmanBSMWpNeW5aMWtpaWNxT3U3SWlIeWhRZnBBdTNwanRFVUo1d1lYd1FzS2h2R0hFUTZOVU5Ecw?oc=5",
-        "published": "Mon, 14 Dec 2026 04:00:00 GMT"
+        "title": "Nvidia: Interne Kontrollmängel rücken Wirtschaftsprüfer PwC in den Fokus - Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOGU5akt0aFg4Z3BqZlJqckxpQXlQYzdDVnVaU1NnV0RNdzlPZzlYbTBUMUU3d2VsSmN4aFZ5VHlRU1loWVZwQ21iLTIya25QTWdjZElUVi1DemZzX3gzSWhURGNVS1REeExzSUx5WnVCd3VaeEFsSGQtNmh3VjNNcXZfUVl4THRWTnZIbngzM1d5VjNlcWdtdUNiVmtxVmF4WXROazAyY3dIZGZlbkt2RGdnSVMwc0x0S2F1Q2EyNjVuNE1LTkY4LTUzeHRIRGNuSjdZOW5xWUhOR1dYaFdvLUk0NVd1WGpVSkZXa0hiWWk?oc=5",
+        "published": "Mon, 14 Dec 2026 17:23:00 GMT"
       },
       {
-        "title": "China kämpft um Nvidia-Chips – deutsche Gamer zahlen jetzt den Preis - WELT",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWdtQzdaNko2OXMxVldZNWIxZTk2ZkJzWF9Qa0hqWHRiajZfS0RmekU0NFZHMkRaZE51WXFOUDFIUFhfM2VrRl9rMGtRN2xHSFlEcXM4Z1Zxc3VXcTNLancyNU9vNV92RFRGaWROUU44NEYxRXVzdDJLcUE0bFQyZnV5WUEwTDdwdVA5YVdFQzlUQVdrY3BwZkdZV2hOMGV3ZUlDemlUUUJrbERxYUl3VE1DY1dGWXR1MlJGenhLZHRxWnZQREJhOGl6cnQ?oc=5",
-        "published": "Sun, 13 Dec 2026 16:38:28 GMT"
+        "title": "KI-Hardware: Nvidia plant Mietmodell für einige Cloud-Betreiber - heise online",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVVhaFVuSU5Pd0VDc2tBSkFLNUNIOW9zTENhY3JteERxeWJzVDJYZEFCVXBra0ZHVjZneHFrTW14MjJmbGVNS3BKNG5VbUUwQ2hOUFotbkZpbUJfb0lpQzc2VXQzbXpNSzZjdkpLZGdlLS1JOWVrekMtLW1ZWGphd1doU0w5aWFRWWgxZDBtRVVJNWxSWlZpSTJxR0hhaGc?oc=5",
+        "published": "Mon, 14 Dec 2026 16:36:00 GMT"
       }
     ]
   },
   "topics": {
     "Wirtschaft": [
       {
-        "title": "Termine | Wirtschaftstermine | Börsentermine - Finanzen.net",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDQ1JmTTFmWV9nb2hBdEVRbGJ4VmROUnd1MjNKYVZjc3lKZFhUcFV5QkhZYndfdERKTDZlUU1NVjVjdlRVWUhSQw?oc=5",
-        "published": "Sun, 13 Dec 2026 23:00:04 GMT"
+        "title": "Börsengänge: Die große Enttäuschung auf dem Parkett. - FAZ",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1daMjVCQmZSNjhuX0NpY2VzY1U4TVljcGM0Ynk2V0xSZjlFbm9UNzBUQnc4ajZaMmNEcHNRbnNaZmR5VTFTWmhYM3JBYWx0NV9GN0hjOEdZeUE5RXRwNnpfRzRET3pLem5tMHYtTDJsVy11Z3RneHEzRWNnVHNaV2VOM3RNVWRQRHppUlpSVGR6Y1FvczgxOUFfckJMa0xjbzIxODdxbkNoQQ?oc=5",
+        "published": "Mon, 14 Dec 2026 18:59:01 GMT"
       },
       {
-        "title": "onvista Börsenportal • Aktuelle Börsenkurse, News, Tools & deine Depots an einem Ort - Onvista",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JOW9Fa2lxV3ItVFQ1N2NvSnVPRkpDeUt5b01VbnVldmp1UlJTdzlwSDg3UW1sRkpmVmtR?oc=5",
-        "published": "Sun, 13 Dec 2026 04:32:57 GMT"
+        "title": "Börsengänge 2026: Weniger IPOs weltweit – aber deutlich größere Emissionen - Wirtschaft - SZ.de - SZ.de",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUlWLV93RVRSWVRqMWllMXBrc0pwVi15MVRMS09PbTZhbXkyTEFpWHE0ZFJyZjBGbjVqekg5WUVaVmM1Zm5jZzF4bXB3NlN0cmZRWXNvUExLLWxEd3hCZ2xzam14VC0xaFROV0tpRHJPdTlzVGwxQVNMQW9QMHdOU3BtaExWR1ktbmxFYk5HUllKRnZIWXYtVlRzWjc0U0ZK?oc=5",
+        "published": "Mon, 14 Dec 2026 11:43:18 GMT"
       },
       {
-        "title": "Jahresendrally 2026: Kommt sie noch – oder fällt sie aus? - Wirtschaft - SZ.de - SZ.de",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3hWaDhIQ0p3UmhLT3RXclZCUFVlZmFjZlppMmEzZkZwOThJSzM2dzFmOF9mZ01sTWFWVXJ3dUk5eXBlZjlUMlFVREhTQWtLbG9TLThIcFVVV19lMTktYzlBWFRBVjFMMFdjUFQwN3JRcW1SX2h5WVo1eEhyWHpEQUZPYjFOV3lDeDlUcUI5Vjk5ZG1KVWIxc25zT2NQQmlKaG4yOFRqMA?oc=5",
-        "published": "Sun, 13 Dec 2026 13:49:24 GMT"
+        "title": "ChatGPT-Unternehmen OpenAI plant Börsengang für Anfang 2027 - Business Insider Deutschland",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYkcyeGtPNFNCU3doSVZsTW5aWVlCZHd4NjduQTB6aGhJZ29KUW9XM1pZQlA5QVh5ZmlBeVhtUUJjUDdNM2FKRENfYWRmQlBhZ3FIWFR1UTNiNDNlazNZcmFRYjRweU9jSUhFVzJoR05RaXN2N0JkWWZmNy1URW85YVBSai1hanlVQXJsWnJNSkhjeVA3aUZ4T0lYbW1KYjk3VHhTeTJ3RVUtZVB3TU1idHJn?oc=5",
+        "published": "Sun, 13 Dec 2026 07:36:00 GMT"
       },
       {
-        "title": "Was wird nun aus Berentzen Apfelkorn und Doornkaat? - FAZ",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYlZLVFhrNVRXbS1tUm5MVEpWclR0cHYyNkp1NVF0eWd1UER3NUxjWF9MMHYtZkZUa2lKOUNuS1lDbkt1MUt6R2xwTkdadjQxdWhvRjNVcVRsLTR2T0Z5T0ItMTUyRkU4cWptUjU1U3BZcU56LVlqX3dzYTV1aGZZT09oY2Nhc1Y1Q3QwZ1BKdEpfZ19xRUNWemFIQTdRdm1QYmxfVGZFeElXUy1xMHk3TkRfbFJsdDFscVItbnRR?oc=5",
-        "published": "Sun, 13 Dec 2026 13:08:04 GMT"
+        "title": "Schweizer Börse: Die wichtigsten Termine für diese Woche - Finanz und Wirtschaft",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjZmS0hOMzRZb0J4NFhTLTRwMlVleUNIOG1FZVlZSWlxek9mRk9RNVFIOF95Y3c0S01WWFJLNmYxOW5STFlZUmpBZDRBUE1IMDdmTkoxejhkQjNtdVdMTVUwY0tFcXJDYUVweUtPOVNwMG9MMXVZYUJMZ05CcnpUNGhlUUJpZEVuSF9yQnBZdk0ycXc?oc=5",
+        "published": "Mon, 14 Dec 2026 04:00:00 GMT"
       },
       {
-        "title": "Anthropic und vier weitere Werte rücken in Aktienindex Nasdaq 100 auf - Der Standard",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDFZSjhWU2VmbTNtX0hySjF5cy1EekFQejF5NXVfSHY1TVMtRkFIMW9TTFlEUzYtbmYyWnZiVWdtM0NVeHFFbkx6ZEJ6S2FpbXBnTnM0eW1jSHFldU9hNXdWeE1jbXV0dGFUNVVEdVEyNHJ5YjZGWVZ4STgtN1RmclZBVVBITE5YbHFBRmhKSlpEcmptNi1wZTlUajdSTzhtVHhMbUhQNXhMeU9aRHlB?oc=5",
-        "published": "Sat, 12 Dec 2026 07:59:00 GMT"
+        "title": "ROUNDUP/ Ifo: Schlechtere Aussichten für Wirtschaft und Inflation - boerse.de",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUk94WDVhNEg4elpIejJyakN2SXpPaHJ4a2h6c0xidjhVc0Ntb2NhR2p2Zm5rSTBkYjdPZ2hVeTVkOHVCSzhlMkhNVC02QlZQbnJuNVdDMW9FRlBmbVQ1ZFBXZlNFUklZLUp0b0p1ejFXU0tqWGZUa08zWHF2SDF3OXkzc1JZOXlUalBIZDZxaW9ibWFPSkZlR3RVRE9KMWJqS1FuME1JOGRNRzTSAbABQVVfeXFMTnVzcWZFYlRJQm40eHZRWU1QOTM1UG5JODFiNDJiX2xFd1QxSlFiWm01LTZmWkIxcVZJVHR0SG5yVVItNjdfVUk2ZGh4NnFiUUhRQnQtTVhmc0ZkSDEzNDVtRXFDODV0MVJWR1ZrUzNuMUU3YUdYejhDdHEtNTczMExYOWdIOFFQRzVfSklLSFN6NXZCVkpCRXNSLWZzQTU1blJ2UlpmM0FxQzlBQjNjNmU?oc=5",
+        "published": "Mon, 14 Dec 2026 12:05:48 GMT"
       },
       {
-        "title": "US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse - heise online",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZmlZZTlVMmk5TG5aOG5xbDRDY01IQ1otOWhOR1JLUk5temt0V1VpU1Biblp2WktJa25xck1DQ0dyMEwzbHMtUERkaE9udXR1Y1A1NlpubHpwaXFYUk9zN0lHYVVBaDgxQmhpUWRENlhkbnhPSnhPZFFZaFdOZjk4UGZEeGwtWkQtc1M0SXd1NEktNi1wejZ4N0JPeHhyR2dTVU5zTjZWMlppSVFwNG1V?oc=5",
-        "published": "Sun, 13 Dec 2026 16:39:00 GMT"
+        "title": "IPO-Bilanz 2026: Da muss mehr gehen als ein knappes Dutzend - FAZ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEw4dDBqUFkwVlVJdUlOc1RRbnhMQVhRZXdUc3JZb0VSdlhCbFVjem1FbmhLZFNEV3VjNDEzeTdtSVUwNDdncEZaeTZ1c1dNWEZxbWl5bVUydHI0RGNWYU1ITmtwRHRYWjFkLTVBYjFpaUh6YmE0R0o1UmV2WDZ1b21wcFFqTWt5WUtvVmJvYUtsMkRtMEVrbWlSdndNYk1xSzJXZnBPY0o0MVRhaUR3?oc=5",
+        "published": "Mon, 14 Dec 2026 19:17:28 GMT"
       },
       {
         "title": "KI-Zweifel & Fed-Zinsent­scheidung: Börsensturm voraus? - InvestmentWeek",
@@ -225,21 +245,46 @@
         "published": "Sun, 13 Dec 2026 19:00:00 GMT"
       },
       {
-        "title": "Sale im Tech-Crash - Börse München - 4investors.de",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvTlotZVdEWGFUMUZwT1FHeDNaTFhUb1dxWGZVTXpYV1UyWWpBUzZVb3Rnci12WUpKeGRmMnJjVGFRWTNfOTdocjhGaG42SFRKQXJZcVU4Rml3eGJoRjVYeEFwR0pJalI0Vm5qdEMxUVFsLW9DRVA2dFE5aVQ?oc=5",
-        "published": "Sun, 13 Dec 2026 07:33:54 GMT"
+        "title": "EY-Analyse: Deutschland bleibt bei Börsengängen unter seinem Potenzial - Tagesspiegel",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3h6UGNwZnFZZEt1NVUwZG1Mc1pqN3A4R0FoOWlsYXNrUndaTVlTS1BncHVDMUlySEt1VG1tVFhaZHZnM2dia1N6d29KTWxwVklBTDluQVFlb19qeFZ6bVE0NUZrX2FzZzNuNUJ4OHdRUlkwOFNvXzRqVzVLWTFwX1JjNmgtNzdicG5WY0JPU2hzUTRQOFNwT01JRWZGcDh1WlMwbWcwdTZ1NUNDZGFhX1llRTUyOU9XMjhONFNobGFpUndh?oc=5",
+        "published": "Mon, 14 Dec 2026 09:18:27 GMT"
       }
     ],
     "Werbung & Marketing": [
       {
+        "title": "upart Werbung und Kommunikation GmbH – Die Suche nach dem gemeinsamen klaren Ziel - medianet.at",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONml3ZEgxeHhETXJxemloREhMdTl5QmpNZm93X29UOUxNNFZCcmlhUjNIYXlCOG9pR0ZCME9TbmQzTG9YbFg3cHdXZWxxR09heEdHYndlNkw1cjdnUGxuOW1vUzJtMDAtV3ZsWHJsUTZaQVR2M2N4a0twcEFLODlZeUloS2RLTXlZbnFtVERtQTMzTDBTMm5XZzI3VkJLeURSVElEaEt5ZEl6N3J6?oc=5",
+        "published": "Mon, 14 Dec 2026 20:12:29 GMT"
+      },
+      {
+        "title": "Abmahnungen: Wörgler Agentur bietet kostenlosen Musik-Check für Social Media an - MeinBezirk.at",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTmMyLTNndmpOeU56bUNWdTJuYkxpSGFha25URjZkOXN3SHNZbXNmXzZlaFBlN3dzSmFlWFA1MTJYTkg1bzlGaFdhb1dQeV9GS3E2MzN5WWVyRjlQTHItVFVCWGZOMl9QbHR2R3EteUtYaU9WSDhDUXBLZFBDN2R4bGtQYldVZHl6Sm1RMldOLXJ3SUFGcVkzR3Fhc0IzTXBHVWdTV0REeUlCanhvRU5udmFTa0p5NEE0b1NJbjRMZFpQZWM?oc=5",
+        "published": "Mon, 14 Dec 2026 10:56:23 GMT"
+      },
+      {
+        "title": "«Qualität wird bei Media zu wenig berücksichtigt» - persoenlich.com",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWVzTmIzQ0IwSGE5ZzRDdDBmR2VmU3M4em81Q1pZZ2t0NEUwczMyMFlwV1J3V25hSkJsdVhVNy1mdFFFeEpScWpBd241ZmhrTVoyY2kxY1l6V3N2ODdrck03aUl2bXBKcHJQSktkSkpVMXBUVGN5MkNidHpRSGZYcnA2Z1p4UVpncF8zdE1R?oc=5",
+        "published": "Mon, 14 Dec 2026 12:52:06 GMT"
+      },
+      {
+        "title": "Einheitliches KI-Kennzeichen für Radiowerbung – mnews - medianet.at",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUllMejg0MmQ5blN1N2ZRLVBhUzRmLTNDbFhsN09ZWXNrb1JUWThLQzkyNmdBZ1BqSHdPb3B0cTJVSkxVYnpDT0xFLTFJNm5HX1pCZjRrZ1ZPdVZYc2FRSkl3NUhLV3VZTmp4dVlwOUFwVVFXTFc3Q2FtRGgtMWRPTmo5Q3R6V1R0RE5FY0xXMWVTX3l4TG5Dejc3cUJ5bHZ3TDE5bg?oc=5",
+        "published": "Mon, 14 Dec 2026 09:20:00 GMT"
+      },
+      {
+        "title": "Immobilien-PR: PR-Agentur PR4YOU übernimmt Pressearbeit für HOBA AG: Hotel Family Office - PressNetwork",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ3BQTk9JblRZU1Q1aFA5aVJlejlLNWdJYjF0NVVycWVsOXBVRC1lU2o3OXVfTzN0eFVxeWV3cUwtY2E2VGZrajM4cVJuWGtFN0x0VW5sZFFDWkh5TlZMbHhmZlY4bmltSV9obmloRVhxX2FuR2FzR3NoZndXS1lPUTY2R1Zwenh6YnZOWEc2Z2FTOE9oSVZFdkVtemNLLVVNZVN6Z3hDTTlMNmxpYmtLekxMNA?oc=5",
+        "published": "Mon, 14 Dec 2026 16:42:24 GMT"
+      },
+      {
+        "title": "Sportwerbung: Ascend startet an Schweizer Börse - persoenlich.com",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VR19tUEFGZ3g4TGU0MDd2cFhfZHM3QnRHRmE1aG1DbU9neVdUajBaS2RWYkhGeDZYNFRQYjNvVnA0YzNxUXNkSnNPQUdQSDhOZk9NVnU1MnlKR2FGX3J0UmxBdWdySUpRNkdZVGJSWGQtMDNTQ3ZYZUFvRQ?oc=5",
+        "published": "Mon, 14 Dec 2026 17:21:55 GMT"
+      },
+      {
         "title": "«Mittelalterlicher Pranger»: Schoggi- und Guetslifirmen reagieren wütend auf Liste des Bundes - Tages-Anzeiger",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjN4R3NBQ3I4NDI5TzI0NFI0SG96RHJjWGNzZURSdnA2TEFraGJYZHdjeDhONFU0RW9KRTNxRTBGY2dTZFhHcVdDS3lrT2J5ZXRyRTd0WUFHUFV5Smk1VnJqeVRweVVuWHNEZndaMTNURUtLeW5IZGtBb1BnRTdpX2tCZUZYTTduU0EzbGtzN0pwWVoyUnFhYzNjNXRVc3c?oc=5",
         "published": "Sun, 13 Dec 2026 11:05:57 GMT"
-      },
-      {
-        "title": "ESE Agency: Auf den Grittibänz folgt Grittina - persoenlich.com",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdEdtX3pCRDJaZ3FJU2xKTkh3ZkItaEhiWXB3dWVVV1NYMlcxY2dITDdfdlNkXy16czYydU9jdFg4cnhJQUFYRldleDdpbXE2UEhuZndXUFNobHFRRmNjcHh0VTNuT2xyanBJc2lMRTNycHh0bWtoMlNTZlZRd2JBekdOc1hnUQ?oc=5",
-        "published": "Sat, 12 Dec 2026 16:23:17 GMT"
       }
     ],
     "Technologie & KI": [
@@ -249,81 +294,81 @@
         "published": "Mon, 14 Dec 2026 05:00:00 GMT"
       },
       {
-        "title": "Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate - Handelsblatt",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbDVTbUNDbmE0empOVklNY29kM1hyUlptUGt4Vk5aaXNaVWRnSEJoRDFfMXhBZlc0RDBlVk9TM3R5bDRKSjJ5cVF2T2xuUm00RjNlSWRNWFd4RDJJa2lxdzllRmZZR0xHUEVGMGVtTTBfY1M3MnBZTG43VlZDLWJweTd1R2VGWXJRYzd1ZE1ZenBLb29rT2MtUGlGRWhlcmV0LTZaUGJSdW9JNkJMOGttTVVrQU9hcE5KSDRvdllxRWxERVM4bTk2SDJQTXF6NGdhVXFOaVRBa00?oc=5",
-        "published": "Mon, 14 Dec 2026 04:05:05 GMT"
+        "title": "„Niemand weiß genau, welche Jobs es in zehn Jahren gibt“ - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0xfSW1HYWpYOFNScHYzZnhraThPQW80dlhhV3RvNjMwWjhieEVwY3haNWVwdjMtUDhQSy1xLTBaRGh5c195SU9oZHhkZnk0bndvZlFZb3l3SEFyakdESmt3TFZyQWZJMURrREtjbk1qSFBkSm1zQktYZjZRR3Y2TFY0ckJySmN4S1dqN3FLQXExUGhEaDFTUE1hdXU1REt3aHIzWmQ3QWFKV1lIQkhMRnJn?oc=5",
+        "published": "Mon, 14 Dec 2026 14:55:00 GMT"
       },
       {
-        "title": "Dario Amodei warnt vor unberechenbarer KI und ihren Risiken - Kleine Zeitung",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWEpReE85ZVk3VDJ3Y0RZeDVCc1c5R29SRXpVS1A1Mmc1V29BLTNBdHM2YWdZOTJhMzBNb1g5UEFSMnd4RXBPaGw3SzB2T1pwc2luWGxLTnIwOEtEMU9PWmVIb1QyX1J3OW14eUJJU3MzWDBnSHV5ZVhDN3VlR205SERqYjZyd0pJU1BGZjRrRk1SNUdnQ1BpRFlORmRRd3JFTFNZcQ?oc=5",
-        "published": "Sun, 13 Dec 2026 20:15:00 GMT"
+        "title": "AI for All: Südkoreas kostenloser KI-Dienst startet - KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmo3YXViSEZrSENrWVVib1BULWNTU0JwX3JEUzhGV1NHTFVkcjF2d0hnTVJETjlZZklKNnBSaHdzOWpXNFJMLXJGX2tDd1F0RlBhT3BsOE1scGZiOXpKREQzdUdLTzVJRTgtczJyMXVWTWZ6WnNReWpzR1Y5dFE5Vm5rZENObGUzaUtOcU1pQ2VUd0lzU25MeU16eUlCekpadHkweGt1aw?oc=5",
+        "published": "Mon, 14 Dec 2026 14:14:39 GMT"
       },
       {
-        "title": "Nordkoreas KI-Chatbot: Was die \"Quelle der Weisheit\" kann - KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRXBpMTVrVDZIMF9vUldXUF9nb0pDdGVpSEdkSF96U1A3VDZaSkU3Yk1jYmE4Z1VRWGZuckZoTUtBZHphSkhydjF4RTl6Y1FvTjdxMTAxaDhpOWM0NS1pZTRvUmtvYlRlYVdaYnVZVWpqUHpCcGp4ZFIzWHh3ZUdWSl9wbEF5VjJMT3pCdW5hblRlcnNrQU9EbERVb1B0SHMyTFZrZ28wdENXNVdIamNHMHFSVmZ0bFhBdXc?oc=5",
-        "published": "Sun, 13 Dec 2026 18:12:55 GMT"
+        "title": "Initiative von InnValley: 40 junge Köpfe tüftelten bei KI-Hackathon in Innsbruck - MeinBezirk.at",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRUNoU1VNUXZhampxRnJSaGpJUmVtc1ZGUDZTejZzdm1kSmRPckt3em5RZXU5NG1OM2l0UElPT1I0TmxLYWRPcWRKOGIzeWVPdXZxNm9Nd0R4RHhZaWNDbmxvY3phTGZ4LTdHQklkU3VzMjlVVnJuWUlTV3pJanlIUmdPeHdsS09jM3k1cVlXTk9VV2FnTmFQVlBYUEJQY04yZzRxYUpaa1hEUXhFYjRtZg?oc=5",
+        "published": "Mon, 14 Dec 2026 08:42:19 GMT"
       },
       {
-        "title": "Gartner: Die strategisch wichtigsten Technologie-Trends für 2027 - CIO DE",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXNZbjVZREt5Uklkd3hndjgzeUV5a2dlX2VsRk5WN2czYTVlT1hyU3dBN3NzSXRCa2tQbnpMY3NkRmxRaDdUODY3RW9maEQzdS1kS05Ra1pUXzF2bnFkM0F5M1BGWlgxQU5jcWZQeFYzRUxrYndXbUpyYkFMQTJVemMyTTNHT2xyUnUwdjd6R2xVc1RkREVtdEtBOXE1OGlFcEplVlg5NA?oc=5",
-        "published": "Mon, 14 Dec 2026 04:31:53 GMT"
+        "title": "Auswertung zeigt Verdreifachung der Hotelbuchungen per Telefon-KI - TAGESKARTE",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT0FtNm9rUEd3c3JLeVNDRURpdk9EQVcyVndtVFlSSkVjbXVOaXFaQ3ZXdVBYRnRzY1hiNjFaTHo4V0M1OVZrRDkyWGwtRFotTDRvSUpEU281bmE2bFUzUmlXdjJQYWJMVkNTd1MtaFVPaVl0aVByOXlDUGk1SHJZelVoQjljdEtLS2J6SzRQR0ZCamlsdWVOU0dad18yZlZ5MFhfVVkwVTdpWW9QRENrdFNFWEwzdw?oc=5",
+        "published": "Mon, 14 Dec 2026 13:25:28 GMT"
       },
       {
-        "title": "Wie wählt man eine zukunftsfähige Karriere im Zeitalter der KI? - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDh6ZEpvLXB5bXBBZWJwcV9iaE8xcHNTN213TGFSNEdwUFp3UGJ3VkNTR0RhQVdMYWVjODQ3TFJMczFtNElWbU81SlFHa0puWXIxOGxTUzByejVDdlRpLUhhaG94YXVnSWZJTjdXTEVIaWJUTzVvV2lFc2NWbEUxMVF3ejJyMTgtTG1rUmplVjU0Zw?oc=5",
-        "published": "Mon, 14 Dec 2026 01:54:16 GMT"
+        "title": "Technologie: Wie ein katholischer Pfarrer der KI Claude Moral beibringt - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3pURHZkRnpnSV95WnhSNGpfUHZHYlpDWU94UnNhSzRCUmpDc3o1TTJfQ1N6RTJOS1RKQWl5b2IzMmxYcW83UVpzdWp1Yl9mZWhoTmZZV1JaLVN4c29ZSFpmeXFNY25xd2diR1g3VUZvZW1RRGN0U2FaN3M0WkNBRUNXUXV2UkI4Rm9wbXpIX0gtRU94SHVQeFFUMEkyOUpGVEpsOThZYkNkSFVpY29jb1plZ2hDMi02LTh4RXVJcXdFaHM?oc=5",
+        "published": "Mon, 14 Dec 2026 07:24:00 GMT"
       },
       {
-        "title": "Kommentar: Aufseher im Labor – so verhindern die G20 die KI-Katastrophe - Handelsblatt",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS2ZldUhvOXNoNXJTMjl5QmZYRVR2RjNsdS1valhRLWNrQnF4OVNEcjVxalpBZ2tMc0tpTjd1eFVTTDJSaUd5NXBuaGprNGdKZS04X3lVeUVqdG15VzBqbmVFLThWMkozS3c0bGI0MDRkMWhMRFNOeXktSjEwaFJUZjlHeGVMdU1MRU0wamw4N3NhZ2otYlJlaHEtcS1oSGxfUWhONHVvcDlhaW9ieklPbHRDV3p4MGpyeWFHczVaRjBXTFl1QjJ2RFZXaw?oc=5",
-        "published": "Mon, 14 Dec 2026 03:04:34 GMT"
+        "title": "Die Einführung von KI beschleunigt sich – aber verändern sich Unternehmen tatsächlich? - Unite.AI",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZQmlSN1Q3RlJWbXh3WmJMeVRwdy1lcXdzWTJINHYyWU1Rb2EtY3BjMDFJNGRSMzdVQVdpM3pCSEZzLU5OeF9NVERrZWVYNXc4QWpoWU5keGVkV1E?oc=5",
+        "published": "Mon, 14 Dec 2026 18:10:34 GMT"
       },
       {
-        "title": "LG Electronics erhält UL-Sicherheitszertifizierung für KI in Industrierobotern - Unite.AI",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGNYMFhEUldNZU5uOVRKVTJNd3p0TkNzYjBROXRHUVZDYnk5Q3hPN254M1BLZzBiMVpXX3pBU0tkTmdiUnJXWVF4RWZRd1hEZUU0emVMYmwzZ05fdXpxSzljTlB5RlZldktrbnVGYUNVb0xTbTJHd25FQldiYUM2d0ZyajAyM0lpb1ZPTTFZTl9WVl9kNEZnRQ?oc=5",
-        "published": "Mon, 14 Dec 2026 01:35:03 GMT"
+        "title": "KI-Gespräche zwischen USA und China vor G20-Gipfel offenbar ins Stocken geraten - remio",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN3lfbXV4NUU3WHFlVmh3MXNjMUtyOE1sNE1vcUs2V2dwd2hVRG5VSjMtTmRpUjJqVm9obUdhTzNFcHFsc3owQ0liX3JEQmlXNUFieWNVZTNkc08yaTEzYVA1Sk83VWV5aml2cDdJU1prWnNNV3luaEVxeDVzWUpFSXdOWks?oc=5",
+        "published": "Mon, 14 Dec 2026 15:55:07 GMT"
       }
     ],
     "Meine Aktien": [
       {
-        "title": "Warum Nvidia und Jensen Huang für Trump zur Gefahr werden - FAZ",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkE0MllsTDJvVXRsdGMzNkxISGluWTdXZDlidll5eVNLMDdZME9JaUExMFJGREYwNmJ3dHBzWWRMOWRUNHBfZzR0V0lPT1pabW9lRUdVdW4tZnJNbmJHOHJFU0pGWk9qamtTZkZsRVhfTkxibkZabUFwdlotNmVGLXFLTGk2VUFLbkRMeEE4Y1J5VTZIRlV3dFhaNlRGYTN4LWtyYWZTbEp5UG53cWpuTkVkUG9fLW9EZkhDU1VkdldsUE0?oc=5",
-        "published": "Sat, 12 Dec 2026 14:50:42 GMT"
+        "title": "Am 15. Dezember geht's los: McDonald's eröffnet erstmals Standort in Gratkorn - MeinBezirk.at",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWhKdzNvWU05emNueXp4cXRBQnpZYUtqTU5NUnZNNzZ1TDlaMGEwMFk4dDAzVUlDcnBCakxZWkw5VmR6NHlPVF9QbUhvWG5aVFdpeEtldm5xYk5PQTNqUXctaDBtLUF0ekJ5MjJURW1LVFI0VERZRnMtQjlUSzNJSXV6Q2RiV1NVeHdJS1pLejBWdUpXVTBhcFNMTzQzaWxGVGJ2THZJZ255dVk0?oc=5",
+        "published": "Mon, 14 Dec 2026 15:15:24 GMT"
       },
       {
-        "title": "Wettlauf um KI-Chips: Südkoreanisches Startup will Nvidia konkurrenzieren - SRF",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRDBJSDdYekZxbUhxRUhjcllYOElfclVwNW1XeHZoNnFhd1czZDNER3NCQlN4WTVrcGdHdllyQS1qNi1aVldfMFdyUHpXLXRUdFZaLUplbFlwQUF4clFsU3BnQ1dnM1YtdEh4bkFUWndrT0p0RGxQaWozbWhaMkN1R1RPQ3NpVmprd0xRT0hvNk9nT0piaS01SVNLRk44V3c0RktucnhNalNIUHM?oc=5",
-        "published": "Sat, 12 Dec 2026 15:40:44 GMT"
+        "title": "Milliardenverluste beim KI-Giganten: Nvidia droht der nächste Rückschlag - BörsenNEWS.de",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRUNlYk51anQ2WEdCbTViQjZKUFIzSGVjYldqMVQ3UEtaWUpKSlU3UkEzalVQZVIyR3VNV0xYQWhiMUFDRnpIWE82NzZlM3JvdkU3bURONm5PUncxUjJReFFWOU1UTmY0b3U2Nm0waFIxN3RCU2N4Vm91dTN5RGYwOTZRZ0MyYUc0NU1wRVFpQkJxTHNVODB3OF9XenFWbFlOY3pRQXVTV3p1YVZDUTY4Y3F4U0JEdWpGdlNvN2VUa3k2OGpNTmtBblBDU0o2TnA1eXBqTDUyMWY?oc=5",
+        "published": "Mon, 14 Dec 2026 14:00:00 GMT"
       },
       {
-        "title": "NVIDIA Aktie: Anthropic stuft KI-Risiko hoch und verzögert Modelltraining - Goldesel",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcHM1NGpMVXhjaFVLcW1OZzE1eUpVUllNZFFINElLclc2Mk9sZDFpTWZyUHA2N3ZEb3ZwVUI3eE5IX0xVYTI2aDIwN1RkMmtIREtmcWlVQzNiRURxMEFuaU9saXZlUFdyTlhpWVRsYmJZRlVSWEZQTndfTHlhaFcwS0swLWctUHBKdHlVVDBqbTlMT3ZicEV3aUw2amEzTmJGY1ExRlRuYw?oc=5",
-        "published": "Sat, 12 Dec 2026 22:01:53 GMT"
+        "title": "Nvidia Aktie: Lutnick-Anhörung als Prüfstein - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjktZk1OUTlZNElpZ3YwU2VfZ0ctRHZic2wweUlNSF9fNzQ3UFpwQnJ6SEZMSWxWVFNad2VEUi02eE1sNVJQaXctUkxkWWZZWWU1dnRiVFA4LWRfTGFaNGJpVGNnSEtJTHBnbHFmOWgtV2tRTEVSVWZheGVXazRyNmdibm9nbVpmR0VlbEZUMWhILVN1YlUxRC00VWhoZw?oc=5",
+        "published": "Mon, 14 Dec 2026 20:47:07 GMT"
       },
       {
-        "title": "Nvidia Aktie: Schwarzmarkt zeigt Chipknappheit - Börse Express",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamRwMjBHN1h3bzA5a29YaFdLWjVpSFNBbWRNY2ZtbExJNk1Ba3RQU2h3NEJFRVI5NnJtQlBBelY3OHJmQnZvQWxKdDZVc2xoaFh2WTNMUk5ZbFJWVHd0ZWdZUUJZT0JxX3lTN3hlWlNqNm0xeHFyNzhuYm5vc3hES1llbGhSR3hZa0hvX09VeU1qaExnQjFTRTZJbjF1dw?oc=5",
-        "published": "Sat, 12 Dec 2026 23:11:05 GMT"
+        "title": "Megatrend Folger: Amazon und Nvidia – zwei Millionen KI-Chips senden ein starkes Signal - Der Aktionär",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZVMyN2cwWjc4Qk5GWnhWMk5hNFZXZmtKZS1RU1VCdkJrYTdRMmZwZFlscFdHcDdmRlFKYVJCam96RFdzbkNMNUVBWUEzeXVGNEYwSEVOaFJjbnA3Vy04V0RKUlg5Ym5hWWYtNHB3TFo1bC1FSHRYS0RQM2hsZDB0NndLRVptci1kenRtaS1JWm1Hay11bi1URGhOT25pTDBXVUM5d2VneVlLamVFQnFIYWNoRS1lR2JUX0VvemN4NWNGc1R5MGl0WXlQMWNTc3dzX3N2YzdZMVI?oc=5",
+        "published": "Mon, 14 Dec 2026 11:27:07 GMT"
       },
       {
-        "title": "GeForce RTX 3070 Ti: Nvidia erwägt Rückkehr wegen knapper RTX-50-Karten - BornCity",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJSZHFvX3djNGh6bnYxVjl6RUl1enBQdkIySFRIaFNfek9ISTF0bUI1SlR3ZzZiWEZrX3VpS1U2SmI4UlB4QWRNbUk5dGtYTDhTR01MRWZQc2hBWDNRcnFTaUM5SUZPNG56ZDdURGxxV2I2UmZXRUdNTE43WUdIRDZvd0p3aXRSeEJjQ3hUakhnOEJoZ1dnZEZ0R1pWUzE0?oc=5",
-        "published": "Sat, 12 Dec 2026 22:55:09 GMT"
+        "title": "Nvidia: Prognosesenkung könnte Chipbranche retten - Ariva",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFNiN0tUZzJSUExUNzRON0RObW9OMzRrN3hsWnNnRXl6MGNYRVdJY2tGbU9TQ2Q4WmZjV1N0c28zSzEyMWo5cHV4ZVh2N190U0I1M1JWdTZoZDhkd3pkWnRlNks0NGk0UVo2TmxWRVNIM0lfYTFIZThzVXFfRHF1M0NaNEpIcENiaFRIb2paNFY1UQ?oc=5",
+        "published": "Mon, 14 Dec 2026 16:01:00 GMT"
       },
       {
-        "title": "BOTSI®-Advisor Abstufung Nvidia von Rang 164 auf ... - boerse.de",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFNVc0FqM0gtXzN5emd4YTZGUnZlSnpfNUxJZ0hkTGNXdVpaVG5hS25ZcGZ1V19IYThUbTFXMWRoQ2lmMFBPc1htVkZ0d0poU0VMeTVyZVQ4aVE0S1lVZC1DYU5GRm04ZzZ1Z2hodmZLYV9SLVRHaS12WUJza3ZMTDJOcWVMb18waFpVbHZsYVVkQ0lM0gGaAUFVX3lxTE1QY3BKQ055azhtdDFvakliZFJLUGg1MUV3c001Rm1ERlhNLXZpcExyb21aWmlkdlFxekZtdnNQVVNHbjNRd3Z3T1ZXcUlzdDBIdlVHa21yUzZzZkRHQzJMc19hUlB0enl0X2JCaVlZUFE2czRuTllKY3pnQVF0VFhXOHVMUVpwOGcwX2ZSLTRVNV83N1FPeUtxZUE?oc=5",
-        "published": "Sat, 12 Dec 2026 09:52:06 GMT"
+        "title": "Mercedes-Benz Group (ex Daimler)-Aktie: Equal Weight-Bewertung durch Barclays Capital - finanzen.at",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUm9tWkZRck5HTXNuY3pSMWZNQ2NXVjNkOEFzeHFoc3Vmd1AwRnZMSzZtV2ZzUnhuMXJXaFRIT2NBX201VTVTZU1rbFBPWmVrV1JjYVVhdHJ0clZPY2tZRnVNNlV0Q0I5ZU5VRm5pek5VZExhLW85bzh3RmMwQWRiaWMxd3NEY2lKek14dzIyeEF6N0FoRE51VVVqRktaMUdFV1FGWWV1TVVCWnFqOXFqdHVRUXVQbTYyeFdXMVJHTk9MSklBTG1nWllmQjNvVExtdFE?oc=5",
+        "published": "Mon, 14 Dec 2026 12:49:47 GMT"
       },
       {
-        "title": "Vergleich: Mercedes-Benz C vs Toyota Camry - Autohled.cz",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tYjBuY0JXajZIb0tGRlMxdXJIelZEb1d2cFFHOUU0QkRsRHFRa1haaktPTEMwemRVaEgtUlRpSXc2N2NTUEF1Y0tiUVVzUlNRYVVua2tJM004dVpjMDNOVEVsSmNjZ245S0wtRDNfbE9UMVY3SjBrSA?oc=5",
-        "published": "Sat, 12 Dec 2026 19:41:51 GMT"
+        "title": "Nvidia: Interne Kontrollmängel rücken Wirtschaftsprüfer PwC in den Fokus - Spiegel",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOGU5akt0aFg4Z3BqZlJqckxpQXlQYzdDVnVaU1NnV0RNdzlPZzlYbTBUMUU3d2VsSmN4aFZ5VHlRU1loWVZwQ21iLTIya25QTWdjZElUVi1DemZzX3gzSWhURGNVS1REeExzSUx5WnVCd3VaeEFsSGQtNmh3VjNNcXZfUVl4THRWTnZIbngzM1d5VjNlcWdtdUNiVmtxVmF4WXROazAyY3dIZGZlbkt2RGdnSVMwc0x0S2F1Q2EyNjVuNE1LTkY4LTUzeHRIRGNuSjdZOW5xWUhOR1dYaFdvLUk0NVd1WGpVSkZXa0hiWWk?oc=5",
+        "published": "Mon, 14 Dec 2026 17:23:00 GMT"
       },
       {
-        "title": "Nvidia Aktie: Standort der Chips soll geprüft werden - Finanztrends",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU0dnWTU5OVVxc1g0RXFieHVzd1NyTm9zYnVSMndnOGhUWEhDN3BQWENCWTE2TnVyaWZ2c2ZGR2VjQmFmaExpcWRTUzRFOHYyeXREaVZ6MGdrZFp6VHRXbng2Ym1MaVBsbThfNldkNGFoM19Pekp4NVByRTRTY0hTWmVlcE9MbEFDbHc?oc=5",
-        "published": "Sat, 12 Dec 2026 19:25:17 GMT"
+        "title": "Nvidia: Quartalsbericht eingereicht - damit ist einer von vielen Schritten zur Bewältigung der Turbulenzen geschafft - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcVpaUFhaUXNneWQ3Y2s4MGRieTB3cXVhOEhIVGEyUlNCeWF5SnJmcVJrZXZ5dDZxenhFWnhHQkxhT1NyMTBhTnJndEdTRjZta2FqX0J1S25ORE5ZT281N0pBaDd4NGljQUJuaG5SOHdSNnpvT2tlTVhObkRoeFRCY2w3WkhLY05HdFQ0Z1ZYdU5ENno4QXlEakxXTUl5dDZxQktyX0kwV2tibWlyQTJINjB2Rlo3SnNfeXNLRENtWUJaTm45c2lmY3VtT1B5bXJrbjM4NGowMEdyNC1CSU5oOEdRQUNMT3Nl?oc=5",
+        "published": "Mon, 14 Dec 2026 10:34:26 GMT"
       }
     ]
   }
