@@ -1,7 +1,55 @@
 {
-  "fetched_at": "2026-12-14T14:19:46.810516+00:00",
+  "fetched_at": "2026-12-15T12:02:22.257734+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
+    {
+      "title": "Skittles “Wedding” voted 2026 Audio Ad of the Year",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3NHUWVycmhMSjNWdHc0T1JQQ01jY1JHaXZjWFJHT2gxUTJVeUl2N29fRmZDYm56bGlpZjBydGhwSTV0LWxzVnhMbmFSeVdYb2NMZ1N5dTlXQmVnd0pldEhWcHpxNzVnbzJKVGNFVGp5Zlh1OVhHZUU1a2J5c25UWmwyaE5jOFhoTEpzRjhpeHBFUEktMVFaX2NFNzhReU50NkV1WDYtbGMxQS1aTmZYQ3JhMUE?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T11:38:51+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Center Parcs helps a boy connect with nature in latest campaign",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbTBySmhab1VvMTVNNlR3RkFNUmRtdkZzVEM4OG5VVkhRczNZdkZuT2taWGZoelhhUm5HRTlEOGp5U2FHd0ExODF5cWVFNVBoWGZhd3BHbWlSYUk4RDFFTEpzSGRIdjZSZkpOVmdpdGpQUVpfZk1oOXIydHBudjlPQjI1NDJwcEdQSmNjcUdNSG4xZGhqejhVN1BYQWUycml1YVg3bnpFTDVDYWg0Mnc2WVROUW45TzNPNGxDMFdrZW1meUVFZ3BRMQ?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T10:52:30+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Everyone bought AI. Almost nobody changed the company.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzJQSlc2aUF5WW45aDhuRkVaWmJKYnRTck5oX090dENrRTJBd1g2bzZOQmZhd2Z6MlpjZGx2dFVtSFlvVkZtNTNqVFJZMk9UM1NPOWpzbGozd045VkJubUNYS0g4T0FUQ182VlptczV6dHdzU1NnYmdoRnB2VjJ5bldSM1VYelZjMUs4dm5CenVWX3Fnc1pJM1oyTnUtdGhlU2NaZXg5MVQ4VVhXRFRCMTJ3UHl6RV9SUlE?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T08:38:04+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Flagstone appoints Anomaly as creative agency",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVNCQlFLa0ZoNDZ5SllEWjRJQ2ZkQmZaQ2RKRktUcUhYQkJTbnp5NTNqSTNTdWlUOWZkWU9wSkhLdFpzZXlMOHE1OVhjS0pjNmVod2hVM28xTG1BRlZwX0d3TnY2TmV4MlA1ckVxT0pWS2tFWnlQSEVpcjB4a1JIT0UwekE1VGg0c0hVN3Y4SUZwZVY4R2xsWi10dHdRcFlfU2piSWNTRjV1QnRKUGZLeg?oc=5",
+      "published": "14.12.2026",
+      "published_iso": "2026-12-14T17:40:05+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Edelman appoints global chief creative officer to replace Judy John",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjRJQ0lTekE3VWlsZjA3T21DVlI1ZWdkLXVuRXhPa3pUS2ZNZnB0NVBUekpqZi1RalB3SXp3Ujh6UFVQOUZtbUVyVWVidVJlVTZrUkRTc0tVOGpPcjNONTFmLXdHT2FHeUdnX1VjaXVBd0tnbkpodndxMkpnbkV5QmIxbUFleG9lbEJnczFreGdQRndHcVNhNXdtc09VN1I3Q1ZBcGJJRTJZM1dLbk44VlRFV2kzUkFpXzZqdV9sdHpRbTY3WkhrS0VfVTh1Zw?oc=5",
+      "published": "14.12.2026",
+      "published_iso": "2026-12-14T11:19:19+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "WPP Media global president of markets and business operations to retire",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUzhoTjdZSWZpWUdia3ctUHFKb1lzUE03T2R5VFlxZEIwYU9wVmk3ZEtMWExOSV9ISTdPbTFaVFotWkFsM0VybE1jU01pUWRBYmVFWFhrNHJHSk9LZEpPNi1mNEJzTVQyQ1pfYWdNREE4RnlOU0Z3dlVNRVJ3eEplRW93UU1EUTVlWHdOYW05M3RIcjQ5Y1dUbHBFa01TWFlScF9HR0YzSlBZLXFoU281QXc0d0dCYU1WVzI3TVRmNl9rNkFBS3g2YzJiQ2s3Mk9qWWlv?oc=5",
+      "published": "14.12.2026",
+      "published_iso": "2026-12-14T11:17:10+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
     {
       "title": "Pret A Manger appoints the7stars to UK media account",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm9Ud1pGOFZuUnhfQWdVU1IwYXB6dm1mUFRuU2Jqb1hUSmN4U2NSQXRWYXZDZHdsM2VvazNCdzY0ZS04a1k2dFdwMk9fajJHVWNnWXJMTVNPUGZsTlAydldxUUtOelRTNmZIUDhMUTctMzRMU2xsdHNZZHFhSkZDeTZWVmJTM0ZkUWxkUjktWTltSk9HcUxRYy1zUUZfRi1CR0RSb09JYm9GdFJfd0FzcFpyVkVSaWp2THc?oc=5",
@@ -19,10 +67,10 @@
       "source": "Campaign UK"
     },
     {
-      "title": "EV car brand iCaur appoints Havas London to UK creative account",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQmNzRll4cEI5aFNIRmZEYTh4QXZYWnFXVE44dGItR2w1bDJfVE1jaktmUHEwXzZTSDNFVUlNMHlEYThoYkZnTWNDUk16UExnODd2b2VnSkFTWF8zakI4eEJHU0pPSFJ4QlZqTzkxRkdMemszY09YV3UzNHQ4R1pfXzg2YXhCUWhEMTFTRnhsZ0tiQ1lNcEoxdzlDSWdFcjdOa0RMYkk4X3RJMHhuUGcwdlAzWGdRV2lwWmQwTE1RWmh3ck53VWxKLQ?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T11:56:54+00:00",
+      "title": "Turkish Airlines embarks on creative agency review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1A0U0dOVW1wdUY5d3lHUmw1UmNmYWF4YWZfSE11VGNCYWtwVTNwY3llS1BfX3hXbjdFbi1RSExQLWdkNHRsaDNHamh3SXhoYW5pUWZydFdsU2lqeXdURkEzQUZBTXdFSDQ2LV9iR25DZFo4TjY4R1o1cENtU181bUlqYXgzNzlJaUpzZEZoWlhmcUJ2UFdwcVJXVjJrWWJrelh3b2plY0xwdWxnZWtyY2ZITWJLVEU?oc=5",
+      "published": "14.12.2026",
+      "published_iso": "2026-12-14T06:18:42+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -31,22 +79,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUNiUHFjVngxVjBOMzFxSjN3TWgxNWFsbXA5VW1SUF9VWjk1Vi1KakJIZXNnVXc0WFBXTVBBNnZqcFFveXZkMFd0RTNXc2lNc3d1SWxhVDJkZk5wUDdLZ0Y2RXhmNERMcWJYNmZRVjNwTDZWNmIxX3d2bFVfblhCNHRHVVpoVlg3MjRzVDNsSXl5bjFmLWNQeURLOG5KQQ?oc=5",
       "published": "11.12.2026",
       "published_iso": "2026-12-11T10:59:24+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 social campaigns",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalQ3QzBidDBFSUFoYVEzV1dmX0R0TnlEZ0FPNk9ZR3c4M0FDdmN2akxaanlmQlNRSHdyNXNDMVJwRUQwQi1Cd0dGTjMxRnhwZHNjME1IVXBSOVhmeHRjMGdVZDNCUk95blUyRHA5dkp0U3p3cUNFSklfQjByalJFRXdnSkl3SWFfc3V5UU1sU2VVWU9ET21mclYwQ3RvNER5bUlzVzFLOA?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T10:59:20+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The prompt before the prompt: why AI is showing a human face",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMF9mZEp4LWdkTXE2MkY4anE4SlMxaGx5SzRyXzlNMFZUSm82NW9ZVjBHOVIteUNqOUZWUzYwZU5xbk5zc05KNkI5eTVCQnVRNTE0b1Voa2V0Q2J0X0xKSVJRcHJMNG9xR1ZmTnJOUVZZUHZUcl9sWHpycnpVeFhtcXR5eEdhc0E2M2dNUVhVbmU0TTBYTGNKVVI0ZWlPSFFORHV2WlNuakhETnFDUkFTZWRFYXI1X3E3ZzFXT0NOY3RsOVE?oc=5",
-      "published": "10.12.2026",
-      "published_iso": "2026-12-10T11:18:43+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -63,38 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
       "published": "09.12.2026",
       "published_iso": "2026-12-09T15:40:32+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 media suits",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ1hKTFJwVGwxU2ZUZl9RbGxXMEJEaFVGZjBZMk5qaWJvb3BBV1pvX2lrcGp3Q1Vvblk3Rmd1cGU5ODBJSWNEd0pET0FqVU9hRzJZeDRhcHZVMmJoZkFxcWpPb2x0TDZqUXE0TjE1eVZHYzJvc2FJc2ZwLUdWcFNWczRKQmtpRVJObldNRE1SMXFVdldxSEJmeEdQY1VQRU9r?oc=5",
-      "published": "09.12.2026",
-      "published_iso": "2026-12-09T11:04:09+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Twix offers Christmas-holiday birthday 'compensation' in campaign starring Louis Tomlinson",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZE95NGJFSDBSRUVBUk9iMmRhNTBiR0tzZXJaUm4ycU5nbV9SdHphblBPSjByRGhhRVZVS29NTUFKWEprbThCMXVUUFFDX1dVLXBWbzdxUkxHcE10aWlCbFJKVTRJTVJQVkUtVTl3c2tocUxVaGRMc1EzMUFUdmQzSTRIeE9tUjNSdzlObzlhVnMyYXVISXoyTndoR3pkUm81QjVmS0JMSTU2T0ZNaHVZNzNHYTc0SVB5SGhfSHZfVUZnVFpKV0h6M0dQTG10Z0tRMkM1V0QtTzM5dVF2M3R4UVF3ZE9qTzY4SkE?oc=5",
-      "published": "08.12.2026",
-      "published_iso": "2026-12-08T17:32:07+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Unilever names CMO for beauty and personal care",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2lvbDVobVB1Wl9sQ0dJYy15RTdXY3JHZ3R6Mk1hQjdTdkVHbjQwTTFIOS01emxwUWhla0k3azI0RGtDcXQ5RWFySm5sRWt2cTZpV0o4bjJDdk5wMWZPdllURGZzQzdaSERlOHY2b2NjN0xzZVhIeWJFRTNnTW5hMHRtd0dpNUxIWFZERXpJd1hvRzh1dV9aYV9INE1MVVBVQmdkQmpkSlpwZ3RUOUxUUmZfaw?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T13:17:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top five collaborations",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPanpSLW9xdXBwenpETUEyQndMSDRlTHJIWmduY2F3a1ZjVmVNRkhpcGJlS05EUU5tM1B0X3FKSlM4N1JGMTVhY292LXh0Qi16X2ZfaVhBOFEzLVhqVnRmZGlSd2lfcVlLV3RiWjdMQjNKV1VmSWRadWVyN1dJTC0tMnFZa3dNbnd5clpYWnNZWkRfNTMzbkE3cmxRZzItRlhhSHZ4VlhFaw?oc=5",
-      "published": "07.12.2026",
-      "published_iso": "2026-12-07T09:47:48+00:00",
       "description": "",
       "source": "Campaign UK"
     }
