@@ -1,12 +1,44 @@
 {
-  "fetched_at": "2026-12-16T05:58:55.006419+00:00",
+  "fetched_at": "2026-12-16T17:20:17.044923+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
+    {
+      "title": "Philippe Krakowsky, architect of IPG sale, retires as Omnicom co-COO",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUZZMEJYN0U5QS12OVNfZmo5ZG9zMGpPMkxSbzZGejNmYnZwVUQ2V25XVHF6dWRobUtkUXhvZUFOby00NlVWcDR5SzBCUkYtcTlNV2FYc3lHUlRtYVNNcFdKQVlMN3FIUWZlMnZsQmozVjJ2NWdNRFJ4YVFfaldTYmY3OVJ2RDVvX0s4c3ptcm1NV3NOZkVfWXdxenpNakF3NFFrLUk5M0FaZ2djSUtfWVIzNTU3YkRfcDc4V0dUUUl6V1FGZVVhYy1mTHo?oc=5",
+      "published": "16.12.2026",
+      "published_iso": "2026-12-16T14:37:30+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Omnicom Advertising expands country model to US and UK",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlhPa2dxQ0V3RmhheGp5UnV1dnR1aU9VMEVmcWhTS2h5N3ZzRkp0MzZfVlZBVHFpVmdTWXlCUGZkcUtzVXdGc3JUR0ZXVXVyRzBvcnptR3V0bU9sR24tVXZVcWlhU2gyOTN1UXdBVE5NS0ZUNk5jZ0l1bGFDeURkQ3ZFLW1DYVEtcHBPS1FnY2x5YUpDYzRvRU1STGs0ajBGVmNGdlNZNHZaVkpjNi05Um9HckN2UXZXZHJaRw?oc=5",
+      "published": "16.12.2026",
+      "published_iso": "2026-12-16T12:40:22+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Center Parcs helps boy connect with nature in latest campaign",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWt5VWs4Ul82UkF6THBtTTBYVFNTVUJUZVRQMHRGRHJhSkp0S1RnaGJzVzlNOHBRY1cwTDJMc09vak1YNmhnbUZQX3lUVXY5N0dQd3lVMjNod015bjNwVjJOT1U1WmtSTWI0SGduOGNfeWtOQnh6Q0FzVk9UZ0MtQ1J0UVhJTXNzVEJrMlZsbVBNbVptVHhqMlNDdzRJNUVVTmwzTVYzWEtXbmJFQVo4ekQzTDVjRTIwaWNYWHZwTDBwZEVncmc?oc=5",
+      "published": "16.12.2026",
+      "published_iso": "2026-12-16T06:35:14+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
     {
       "title": "The results are in: Meet this year's Meta Agency Awards winners",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFBwMm5mVWZzTWVBRmlJQ0lwT2R1UEI5TnRhdnVaanZ6WERfb29HRlNLN1lZX0c5b0tvTDhNZ3hnZFZrdko3WlhTeWdJblNBS1JiclpVUEI5UzNfeUxLUDJCeEYtOC0taUpRdmJPR1hUcHFfRVdMWWdqbGQ5STc2NGUyam1OVlQ5RWN1WFhPZ0tpNGh4WE45dFlYampiMkduTFVScDk4UExBNnhERzdYc2RjNnVYcVhwZW9hR196UE5OTVNBcXZz?oc=5",
       "published": "15.12.2026",
       "published_iso": "2026-12-15T15:29:06+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Brands need ‘separate agentic marketing plan’ like ‘hole in the head’, Mark Ritson warns",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS2RHZkRtSDF2Z21GMFpTN0JHVHpWdXdCakNnR2xfZURwdElXeGFWaFdPVW90aW54Z1VlRU5CUF9WUHJHUGR3dnUxV0p0ZVF4NjZqdTVpYUFVMjh0eWMtdjRpektkZjlMOWYyVXZMTUdXRWRZQlhXejQwUUZwc3NhYXRYQ2ZGLThKSHNhVDh4TzlvVVJEWGZyUndGVnVoX1JFeE1fVUg4NUJ3Z0M2WkpoUVljcHJHSHIxZXdSdm1qc0NwT3RsbS1pcUtxbWpDcVhsS3VTTGlXYVN1S0RNVlZxcVdBQQ?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T14:29:21+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -63,38 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVNVZm8yYzJPTk52UkdWSUpvWDE0YW13M2diYUlibEVNY19uTXNjQkFxeDFZT2hzTm9NT0UxN2haYWVDQ2xEcFU5QXd4UER4elVXVnVLQTE4TlJJT0tndmJFZ1Q0VWRzaW1PTURFWElkM0JBVlFyUEFHSENIakNsYTEwYzZ6Qk5ILWktZVFTZ0FkMldmTENPRXU2OTNjdS1ReTBqMVVKNjluckV1UDZlUG1sLW1ZVWJ0Q3psejJ1elFKM0U?oc=5",
       "published": "15.12.2026",
       "published_iso": "2026-12-15T05:57:21+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Purpose Awards: chairs of judges named, ‘early bird’ deadline nears",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMEp5TnFrb2dJSk5yV3NXdEMzRU1JN2JmT0piUFNvWXFJamNJdDdjTS1JeTFhSHh2MllYMnVVQlF4VXVXSHBwVlA4cDBjLWpqWEQ2TzlFb1hnT2dDX3F2Z0prei1Rc25nbUR3V0xPWE1xUE1DSmotWVB0Qkt1SlpRd25qXzdNTlJMR3FLQlFfckJyalFmeWE1bU9VRkxERldib2swRmdPWWVKT1BaVlQtVzJRa1ZQWmlsY09mbEpJc0Z6WjJpaExMdQ?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T15:45:09+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Edelman appoints global chief creative officer to replace Judy John",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjRJQ0lTekE3VWlsZjA3T21DVlI1ZWdkLXVuRXhPa3pUS2ZNZnB0NVBUekpqZi1RalB3SXp3Ujh6UFVQOUZtbUVyVWVidVJlVTZrUkRTc0tVOGpPcjNONTFmLXdHT2FHeUdnX1VjaXVBd0tnbkpodndxMkpnbkV5QmIxbUFleG9lbEJnczFreGdQRndHcVNhNXdtc09VN1I3Q1ZBcGJJRTJZM1dLbk44VlRFV2kzUkFpXzZqdV9sdHpRbTY3WkhrS0VfVTh1Zw?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T11:19:19+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Pret A Manger appoints the7stars to UK media account",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm9Ud1pGOFZuUnhfQWdVU1IwYXB6dm1mUFRuU2Jqb1hUSmN4U2NSQXRWYXZDZHdsM2VvazNCdzY0ZS04a1k2dFdwMk9fajJHVWNnWXJMTVNPUGZsTlAydldxUUtOelRTNmZIUDhMUTctMzRMU2xsdHNZZHFhSkZDeTZWVmJTM0ZkUWxkUjktWTltSk9HcUxRYy1zUUZfRi1CR0RSb09JYm9GdFJfd0FzcFpyVkVSaWp2THc?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T10:48:25+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Turkish Airlines embarks on creative agency review",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM1A0U0dOVW1wdUY5d3lHUmw1UmNmYWF4YWZfSE11VGNCYWtwVTNwY3llS1BfX3hXbjdFbi1RSExQLWdkNHRsaDNHamh3SXhoYW5pUWZydFdsU2lqeXdURkEzQUZBTXdFSDQ2LV9iR25DZFo4TjY4R1o1cENtU181bUlqYXgzNzlJaUpzZEZoWlhmcUJ2UFdwcVJXVjJrWWJrelh3b2plY0xwdWxnZWtyY2ZITWJLVEU?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T06:18:42+00:00",
       "description": "",
       "source": "Campaign UK"
     }
