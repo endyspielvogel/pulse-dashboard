@@ -1,7 +1,39 @@
 {
-  "fetched_at": "2026-12-17T06:03:08.614779+00:00",
+  "fetched_at": "2026-12-17T13:17:46.388172+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
+    {
+      "title": "On the Beach unveils first work since parting ways with Quiet Storm",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3NmT0dQRG40azdKWXN6WGxhd1NrdEczX0E5ZVZlOTVOOXBrZUNkRGJvRTRKRVcwcW5OVHA0Q2YyUFRaNHVPQnFjaGpVTTdUSmFaYWF3LVhDN2hYelVUSWl2VjlMMURKWjBiWEhib3VoRmRWb2YzNXNSX0M0UVd1ZVJfZHdZWWhRemo2ZnVKV1Q3dWRpTDRWVy0tUnNVQ3hXX0R4eC1yVTlPd0RlN09jRUZ0UllvaEVxdV94S0QzVVZlNV90WEFRaVhKdkk5QQ?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T12:04:24+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Mother names Joe Bruce as executive creative director",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQndhX0I2U2U5ZjVTQ2pGaUhHY0MxdEsxUy1RazJtMHIyMGtORmtBeHEtaDl0YzJqaE9TVjA0c2stS29Nd29oUEVlMlhJUy01Q3VsLU8zVGRLNHFSYmtEUW8wdGREZzFNOUN1QVotUkZpdjhwdG5uYmlMTDhCZlVyanJOajNHaVdZcmZzTkQwN0ZadEpFS3hNbW41dGt4WEw2a0x5OVFZb1U3R0d6MEtmQmdINHB4UXdvaHNN?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T11:47:26+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Final chance to enter Campaign Best Places to Work 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDVRcHB0RjVma1R2dkNaZFFwZElrS0dEaGhRTldXTHNqa3N1LThiODUxM0RZYWFzMXYxQU1zckdoRWJVY0RpU2EtaVg3YXdNaFJ5eGNWcTMzT3E0cXlKc29UUnpySlMyeUZNQnpCdldtM25OU1FTbm1ZXzVzME1ya3VkNThIdnJQaGpHYVl3RWVwRER5STExdlRKQ3lVc1k3aWpTZnJCYkU2dkltVlVjT3RJNVdtSERlYU5FS3ln?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T11:12:14+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Tefal-owner Groupe SEB appoints Initiative to £102m media account",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbGFJVmhtdkNpeUZWaF82WWFmb3U0QVVSa0RTTlhVUGwxUUl0bXF6NUxqUklvZ2oyVExjS0l3elkybjdnN3pES3ZOQWhjbnFETTI1cTJwSWJmRDg3Skhqc0o0YmJJY2E5N3k1ZEpXaVJPQ3h6TWozV3IwQmJfaG5FZGpoNEVfbVJWcE1raC1rUEt4YUxvMEt1UHNNUVR2el8taThyZEMzZ1htYm5NdW1UVDRJQkxlWWFqR0dock0tdHBFTGh4ZWhFRVJB?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T10:48:01+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
     {
       "title": "Philippe Krakowsky, architect of IPG sale, retires as Omnicom co-COO",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUZZMEJYN0U5QS12OVNfZmo5ZG9zMGpPMkxSbzZGejNmYnZwVUQ2V25XVHF6dWRobUtkUXhvZUFOby00NlVWcDR5SzBCUkYtcTlNV2FYc3lHUlRtYVNNcFdKQVlMN3FIUWZlMnZsQmozVjJ2NWdNRFJ4YVFfaldTYmY3OVJ2RDVvX0s4c3ptcm1NV3NOZkVfWXdxenpNakF3NFFrLUk5M0FaZ2djSUtfWVIzNTU3YkRfcDc4V0dUUUl6V1FGZVVhYy1mTHo?oc=5",
@@ -63,38 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORWt4Z3ZmajJLWXBOOExFZFNRMk1tU1RtR1JFYXhtSDFRWk1pN0dSRGdaMEVKa25rSHVYNEMzVDJrX3hFT1liTXR3N3RtMjRNdXpwU0trUE4tWUNGSW54SWJBbE9GRjUtYjAyTVNBaE91S3BnRUxQZUVScnIyMVkwcjFya0FRODg1b1M0b3ZBb2dOd21reERkVXBXWXlzM3N5SFA4MTJJMVZyTGktNTUxOUZjc29SVDdyZ1UtSV9Jb08yemRCMF9ZZjR5bjJMT0RNaEZrM2RURlJ4U29MSDhNQ1praUd5YUU?oc=5",
       "published": "15.12.2026",
       "published_iso": "2026-12-15T11:58:49+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 trailblazers",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmowR05kbkotSHB1blVGdVlLVXJQVE9FMlhzN3EyaFlYOE1rUTlrcHJweFJtenVnUlBPcEZ3TjFoZkR5TVhwOGJyd1VaLTFMY3lfMkFvalFDdlZ2bVZWZmdTMHNHSVFmNURKaGR4M25Xa21qSVVLWXN3U2V2U21iUDBkcmE1SE1SWmlpeDU4SU5EMWlKRkt3NUVuVUdvZHhLUmc?oc=5",
-      "published": "15.12.2026",
-      "published_iso": "2026-12-15T11:11:07+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Center Parcs helps a boy connect with nature in latest campaign",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbTBySmhab1VvMTVNNlR3RkFNUmRtdkZzVEM4OG5VVkhRczNZdkZuT2taWGZoelhhUm5HRTlEOGp5U2FHd0ExODF5cWVFNVBoWGZhd3BHbWlSYUk4RDFFTEpzSGRIdjZSZkpOVmdpdGpQUVpfZk1oOXIydHBudjlPQjI1NDJwcEdQSmNjcUdNSG4xZGhqejhVN1BYQWUycml1YVg3bnpFTDVDYWg0Mnc2WVROUW45TzNPNGxDMFdrZW1meUVFZ3BRMQ?oc=5",
-      "published": "15.12.2026",
-      "published_iso": "2026-12-15T10:58:14+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Everyone bought AI. Almost nobody changed the company.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzJQSlc2aUF5WW45aDhuRkVaWmJKYnRTck5oX090dENrRTJBd1g2bzZOQmZhd2Z6MlpjZGx2dFVtSFlvVkZtNTNqVFJZMk9UM1NPOWpzbGozd045VkJubUNYS0g4T0FUQ182VlptczV6dHdzU1NnYmdoRnB2VjJ5bldSM1VYelZjMUs4dm5CenVWX3Fnc1pJM1oyTnUtdGhlU2NaZXg5MVQ4VVhXRFRCMTJ3UHl6RV9SUlE?oc=5",
-      "published": "15.12.2026",
-      "published_iso": "2026-12-15T08:38:04+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Flagstone appoints Anomaly as creative agency",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVNCQlFLa0ZoNDZ5SllEWjRJQ2ZkQmZaQ2RKRktUcUhYQkJTbnp5NTNqSTNTdWlUOWZkWU9wSkhLdFpzZXlMOHE1OVhjS0pjNmVod2hVM28xTG1BRlZwX0d3TnY2TmV4MlA1ckVxT0pWS2tFWnlQSEVpcjB4a1JIT0UwekE1VGg0c0hVN3Y4SUZwZVY4R2xsWi10dHdRcFlfU2piSWNTRjV1QnRKUGZLeg?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T17:40:05+00:00",
       "description": "",
       "source": "Campaign UK"
     }
