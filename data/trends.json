@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-18T15:31:08.955569+00:00",
+  "fetched_at": "2026-12-18T23:39:31.993942+00:00",
   "countries": {
     "AT": [
       {
-        "title": "eva pölzl",
-        "volume": "200+"
-      },
-      {
-        "title": "deban bau gmbh",
-        "volume": "1000+"
-      },
-      {
-        "title": "julia scheib",
-        "volume": "2000+"
-      },
-      {
-        "title": "die bergretter",
-        "volume": "200+"
-      },
-      {
-        "title": "graz",
-        "volume": "1000+"
-      },
-      {
-        "title": "grenzkontrolle",
+        "title": "christina stürmer",
         "volume": "500+"
       },
       {
-        "title": "felix neureuther",
+        "title": "luigi mangione",
+        "volume": "200+"
+      },
+      {
+        "title": "pluto tv",
+        "volume": "200+"
+      },
+      {
+        "title": "michael van gerwen",
         "volume": "100+"
       },
       {
-        "title": "ukraine krieg",
+        "title": "yvonne catterfeld",
+        "volume": "500+"
+      },
+      {
+        "title": "romano schmid",
         "volume": "100+"
       },
       {
-        "title": "slowenien",
-        "volume": "1000+"
+        "title": "lecce - inter",
+        "volume": "200+"
       },
       {
-        "title": "harvey goldsmith",
-        "volume": "1000+"
+        "title": "fallon sherrock",
+        "volume": "200+"
+      },
+      {
+        "title": "sophia thomalla",
+        "volume": "500+"
+      },
+      {
+        "title": "mariandl",
+        "volume": "200+"
       }
     ],
     "US": [
       {
-        "title": "uconn vs fl atlantic",
+        "title": "is luka playing tonight",
+        "volume": "500+"
+      },
+      {
+        "title": "chip lindsey",
+        "volume": "200+"
+      },
+      {
+        "title": "knicks - wizards",
+        "volume": "200+"
+      },
+      {
+        "title": "warriors vs raptors",
+        "volume": "10000+"
+      },
+      {
+        "title": "thunder vs hornets",
         "volume": "5000+"
       },
       {
-        "title": "bb stock",
-        "volume": "200+"
-      },
-      {
-        "title": "basketball games",
-        "volume": "200+"
-      },
-      {
-        "title": "pltr",
-        "volume": "1000+"
-      },
-      {
-        "title": "egot",
-        "volume": "500+"
-      },
-      {
-        "title": "sydney sweeney",
-        "volume": "1000+"
-      },
-      {
-        "title": "30th celebration etb deal",
-        "volume": "500+"
-      },
-      {
-        "title": "richard allen",
+        "title": "red wings vs flyers",
         "volume": "2000+"
       },
       {
-        "title": "nick cannon",
+        "title": "predators vs rangers",
+        "volume": "2000+"
+      },
+      {
+        "title": "kraken vs penguins",
         "volume": "1000+"
       },
       {
-        "title": "apple settlement",
-        "volume": "500+"
+        "title": "high point basketball",
+        "volume": "200+"
+      },
+      {
+        "title": "knicks vs wizards",
+        "volume": "20000+"
       }
     ]
   }
