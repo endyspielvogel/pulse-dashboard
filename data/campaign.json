@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T19:08:12.676879+00:00",
+  "fetched_at": "2026-12-19T23:54:21.867363+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -67,14 +67,6 @@
       "source": "Campaign UK"
     },
     {
-      "title": "The Lists 2026: Top 10 brands",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjZXQmw3V0xFOWRVek9RY2gtbzVSYVZ4aTdHNUNIZlNUblM5azJacnZ2TmhYRVdMaEhFTUVfYVdDMTMzNDFKQlRxY2pzTHV6UHZIQllFdDYtVTNTcHNxOV9vSUVjdm50N2s4VzdWdVc5S1hTQnJ4azYzR016UEtVWXlWRUNUUHZyMWZsQUhuZlhQaWQ0Q0RzR0J3?oc=5",
-      "published": "15.12.2026",
-      "published_iso": "2026-12-15T13:26:19+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "How do you transform a business without disrupting the day job?",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
       "published": "11.12.2026",
@@ -95,6 +87,14 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
       "published": "08.12.2026",
       "published_iso": "2026-12-08T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 media buyers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUMwajR3Z1dJRE54UnJmSUhKbFdTVjZFUkYta0tpWDJHWElPNktaNTJtUktuamRSSGVpMHFyUWJVdkRkUjlQeVJPU0t3SFhGeFBrT0s0X1F4NkFKR1RqUTVSSVNPZHd6R1p4QnQ5anFKUzZTMFA5YXN0dEY0NWd0Wk5SdkhrUTZlV0dvQXpOWGpVX1FrUTU0ZFAxWWdNalozUmc?oc=5",
+      "published": "07.12.2026",
+      "published_iso": "2026-12-07T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
