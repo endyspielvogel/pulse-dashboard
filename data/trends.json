@@ -1,7 +1,15 @@
 {
-  "fetched_at": "2026-12-18T23:39:31.993942+00:00",
+  "fetched_at": "2026-12-19T02:39:30.595868+00:00",
   "countries": {
     "AT": [
+      {
+        "title": "wolfgang sobotka erwin wurm",
+        "volume": "2000+"
+      },
+      {
+        "title": "avengers secret wars",
+        "volume": "100+"
+      },
       {
         "title": "christina stürmer",
         "volume": "500+"
@@ -33,56 +41,48 @@
       {
         "title": "fallon sherrock",
         "volume": "200+"
-      },
-      {
-        "title": "sophia thomalla",
-        "volume": "500+"
-      },
-      {
-        "title": "mariandl",
-        "volume": "200+"
       }
     ],
     "US": [
       {
-        "title": "is luka playing tonight",
+        "title": "sylvester stallone",
+        "volume": "2000+"
+      },
+      {
+        "title": "knicks score",
+        "volume": "200+"
+      },
+      {
+        "title": "nocturne episodes",
         "volume": "500+"
       },
       {
-        "title": "chip lindsey",
+        "title": "hugh jackman",
+        "volume": "500+"
+      },
+      {
+        "title": "unaccustomed earth netflix",
         "volume": "200+"
       },
       {
-        "title": "knicks - wizards",
-        "volume": "200+"
-      },
-      {
-        "title": "warriors vs raptors",
-        "volume": "10000+"
-      },
-      {
-        "title": "thunder vs hornets",
-        "volume": "5000+"
-      },
-      {
-        "title": "red wings vs flyers",
-        "volume": "2000+"
-      },
-      {
-        "title": "predators vs rangers",
-        "volume": "2000+"
-      },
-      {
-        "title": "kraken vs penguins",
+        "title": "islanders vs golden knights",
         "volume": "1000+"
       },
       {
-        "title": "high point basketball",
+        "title": "lee beebe jr",
+        "volume": "1000+"
+      },
+      {
+        "title": "shai gilgeous-alexander",
+        "volume": "1000+"
+      },
+      {
+        "title": "carles gil",
         "volume": "200+"
       },
       {
-        "title": "knicks vs wizards",
-        "volume": "20000+"
+        "title": "landman season 3",
+        "volume": "1000+"
       }
     ]
   }
