@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-20T12:28:12.698749+00:00",
+  "fetched_at": "2026-12-20T19:22:18.245526+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
-      "title": "Pablo raids Iris for CEO as founders shift roles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDhCZmNOaXBOcHI3YkRZelk1SUlBZFdfdS1QX3hObFA5RjFMZV9UZlhoMVBJV3VXcE9rUGdEajRfaXFiU21hakZ1VmpiTVE0dXg4ODluQUloM25iS2t5TjdrYWg2MHJKaWFBRWpSbGYyZy05alVUaGI2UGQ3ejRVQjJwaDdhSTlBeHZ0aDVKWXhCZWVLbVVJM25mM0hrQU1nZWpTc0V5SUw1UERZdFJ4alJ6UTU?oc=5",
-      "published": "18.12.2026",
-      "published_iso": "2026-12-18T12:04:33+00:00",
+      "title": "Campaign UK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXdkQ0l2bjNhNU10QVVNd2NkZkc0RkhRRVNZM0lDRks2OTZHSE45b3hMNG9iMlBZS0RwU29rSHAzTlk4ZGRwM2xaWFZWVGQ3bWVoX2hzYnJjZzJwdVVsU2IwaktFUlV1QUUxYWVVanVXSzZtQU1tS29nZVktbXVDWTlYbl9oQWtKTFNoTkRVdw?oc=5",
+      "published": "20.12.2026",
+      "published_iso": "2026-12-20T12:54:07+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -35,10 +35,26 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Pitch Update: Unilever, Waitrose, NatWest, Nando's, Virgin Atlantic, On The Beach and more",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVDh4ZkJJakE0cG4yWFRoNVJkWENUaUFwUHNfVGFPZExjcG9TS2piUXh2aFdBSXJpbzJUZ3NNUUtldWJibDNINjQ1SVZlTTRsTUUzUkl6di1US0w1QjZpT21EVEpLODZYYlowMVNTYnN6MDV1ZW1yRlo4QThBTXBYUzhubHJ1dkdzRXBwd2JWXzNqNmNvelJDT3M3eUFDX1ZtV1F0eHRmb3pjZ05yR2VOUzZQY0tJWUZoUVFUdTBLdXB3Zzl3eDhTcVBmT2tOdlk4cWtCOW5scVJwS2RPN0lwNU5qQ2Y?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T16:04:13+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "On the Beach unveils first work since parting ways with Quiet Storm",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3NmT0dQRG40azdKWXN6WGxhd1NrdEczX0E5ZVZlOTVOOXBrZUNkRGJvRTRKRVcwcW5OVHA0Q2YyUFRaNHVPQnFjaGpVTTdUSmFaYWF3LVhDN2hYelVUSWl2VjlMMURKWjBiWEhib3VoRmRWb2YzNXNSX0M0UVd1ZVJfZHdZWWhRemo2ZnVKV1Q3dWRpTDRWVy0tUnNVQ3hXX0R4eC1yVTlPd0RlN09jRUZ0UllvaEVxdV94S0QzVVZlNV90WEFRaVhKdkk5QQ?oc=5",
       "published": "17.12.2026",
       "published_iso": "2026-12-17T12:17:30+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Mother names Joe Bruce as executive creative director",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQndhX0I2U2U5ZjVTQ2pGaUhHY0MxdEsxUy1RazJtMHIyMGtORmtBeHEtaDl0YzJqaE9TVjA0c2stS29Nd29oUEVlMlhJUy01Q3VsLU8zVGRLNHFSYmtEUW8wdGREZzFNOUN1QVotUkZpdjhwdG5uYmlMTDhCZlVyanJOajNHaVdZcmZzTkQwN0ZadEpFS3hNbW41dGt4WEw2a0x5OVFZb1U3R0d6MEtmQmdINHB4UXdvaHNN?oc=5",
+      "published": "17.12.2026",
+      "published_iso": "2026-12-17T11:47:26+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -79,22 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzJQSlc2aUF5WW45aDhuRkVaWmJKYnRTck5oX090dENrRTJBd1g2bzZOQmZhd2Z6MlpjZGx2dFVtSFlvVkZtNTNqVFJZMk9UM1NPOWpzbGozd045VkJubUNYS0g4T0FUQ182VlptczV6dHdzU1NnYmdoRnB2VjJ5bldSM1VYelZjMUs4dm5CenVWX3Fnc1pJM1oyTnUtdGhlU2NaZXg5MVQ4VVhXRFRCMTJ3UHl6RV9SUlE?oc=5",
       "published": "15.12.2026",
       "published_iso": "2026-12-15T08:38:04+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "How do you transform a business without disrupting the day job?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:22:46+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 outdoor ads",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
-      "published": "09.12.2026",
-      "published_iso": "2026-12-09T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
