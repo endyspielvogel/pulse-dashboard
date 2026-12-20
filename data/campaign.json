@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T05:11:29.574287+00:00",
+  "fetched_at": "2026-12-20T12:28:12.698749+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -35,26 +35,10 @@
       "source": "Campaign UK"
     },
     {
-      "title": "Campaign’s most-read Reviews of 2026",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjQ3TDZJVE5uYVFsblc5UExWbGZQV3ZfVEdETmZQYTlLSHBPRjlCUC1KTGhyLTNMb0Rsbk5jVE9WNUduTDRMQldOVUxCNTBCc3FaSDBwQUNUeEJTMGRlUGd6ejNSa2h2b015Z2xtRV8wSWtOUjE5bXBidlFpT2gzMnllUElBdTVnYVY2WGFFek1xTkV3ZHVyUWViWGMzdVBFY3g1RQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T13:39:35+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "On the Beach unveils first work since parting ways with Quiet Storm",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3NmT0dQRG40azdKWXN6WGxhd1NrdEczX0E5ZVZlOTVOOXBrZUNkRGJvRTRKRVcwcW5OVHA0Q2YyUFRaNHVPQnFjaGpVTTdUSmFaYWF3LVhDN2hYelVUSWl2VjlMMURKWjBiWEhib3VoRmRWb2YzNXNSX0M0UVd1ZVJfZHdZWWhRemo2ZnVKV1Q3dWRpTDRWVy0tUnNVQ3hXX0R4eC1yVTlPd0RlN09jRUZ0UllvaEVxdV94S0QzVVZlNV90WEFRaVhKdkk5QQ?oc=5",
       "published": "17.12.2026",
       "published_iso": "2026-12-17T12:17:30+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Final chance to enter Campaign Best Places to Work 2027",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDVRcHB0RjVma1R2dkNaZFFwZElrS0dEaGhRTldXTHNqa3N1LThiODUxM0RZYWFzMXYxQU1zckdoRWJVY0RpU2EtaVg3YXdNaFJ5eGNWcTMzT3E0cXlKc29UUnpySlMyeUZNQnpCdldtM25OU1FTbm1ZXzVzME1ya3VkNThIdnJQaGpHYVl3RWVwRER5STExdlRKQ3lVc1k3aWpTZnJCYkU2dkltVlVjT3RJNVdtSERlYU5FS3ln?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T11:12:14+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -75,6 +59,30 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Omnicom Advertising expands country model to US and UK",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlhPa2dxQ0V3RmhheGp5UnV1dnR1aU9VMEVmcWhTS2h5N3ZzRkp0MzZfVlZBVHFpVmdTWXlCUGZkcUtzVXdGc3JUR0ZXVXVyRzBvcnptR3V0bU9sR24tVXZVcWlhU2gyOTN1UXdBVE5NS0ZUNk5jZ0l1bGFDeURkQ3ZFLW1DYVEtcHBPS1FnY2x5YUpDYzRvRU1STGs0ajBGVmNGdlNZNHZaVkpjNi05Um9HckN2UXZXZHJaRw?oc=5",
+      "published": "16.12.2026",
+      "published_iso": "2026-12-16T12:40:22+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The results are in: Meet this year's Meta Agency Awards winners",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFBwMm5mVWZzTWVBRmlJQ0lwT2R1UEI5TnRhdnVaanZ6WERfb29HRlNLN1lZX0c5b0tvTDhNZ3hnZFZrdko3WlhTeWdJblNBS1JiclpVUEI5UzNfeUxLUDJCeEYtOC0taUpRdmJPR1hUcHFfRVdMWWdqbGQ5STc2NGUyam1OVlQ5RWN1WFhPZ0tpNGh4WE45dFlYampiMkduTFVScDk4UExBNnhERzdYc2RjNnVYcVhwZW9hR196UE5OTVNBcXZz?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T15:29:06+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Everyone bought AI. Almost nobody changed the company.",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzJQSlc2aUF5WW45aDhuRkVaWmJKYnRTck5oX090dENrRTJBd1g2bzZOQmZhd2Z6MlpjZGx2dFVtSFlvVkZtNTNqVFJZMk9UM1NPOWpzbGozd045VkJubUNYS0g4T0FUQ182VlptczV6dHdzU1NnYmdoRnB2VjJ5bldSM1VYelZjMUs4dm5CenVWX3Fnc1pJM1oyTnUtdGhlU2NaZXg5MVQ4VVhXRFRCMTJ3UHl6RV9SUlE?oc=5",
+      "published": "15.12.2026",
+      "published_iso": "2026-12-15T08:38:04+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "How do you transform a business without disrupting the day job?",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
       "published": "11.12.2026",
@@ -87,14 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
       "published": "09.12.2026",
       "published_iso": "2026-12-09T08:00:00+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 ad planners",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
-      "published": "08.12.2026",
-      "published_iso": "2026-12-08T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
