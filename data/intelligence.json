@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:19:39.320095+00:00",
+  "fetched_at": "2026-12-21T06:07:56.275092+00:00",
   "brands": {
     "McDonald’s": [
       {
@@ -11,6 +11,11 @@
         "title": "UVC McDonald's Ried siegt auch im letzten Spiel des Jahres - Tips.at",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHh0S0FnZFI1SjQtSlRZNUl1RjczOUtGTWJpRGw2U0M4R3ZfRUpqLW1MOHVWaWdsY3BCcDVlT082bmdadEtBbzlWSXlDUXVCQWJScUZwNmh1dVpxS3RtcncxVldwcUhSaVR2LVgtWEZiR1VjbVltUjhFendSU3pCQkJEN2dlSUdBTXVWaDVldkVQQTdWYUZpeVhFNVBfRGl4SWpTMWFsNUJJcTlR?oc=5",
         "published": "Sun, 20 Dec 2026 19:46:28 GMT"
+      },
+      {
+        "title": "McDonald's China steht zum Verkauf. - 36Kr",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jMExLb1ZwaHQxcjY2dk84RmRaY0d3c0NnQXgyaGRNVTR6U2phZkdkWnRSMFVCQ1pXRHFiNVA3TnRfYnBWaGhsZ3kwak9sNWdUaU1Z?oc=5",
+        "published": "Sun, 20 Dec 2026 16:22:00 GMT"
       },
       {
         "title": "Aufholjagd bleibt unbelohnt: Macs verlieren in Linz deutlich - e-steyr.com",
@@ -36,11 +41,6 @@
         "title": "McDonald's-Schock: Für dieses Wasser sollen Gäste fast drei Euro zahlen - Berliner Kurier",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaU9TZ0NqZk00WTh3YTVYQkxQU2VTUXdDTm15RVg1TjYtTm1kVGtUZXRTTkF0c3ZkZUFIMGg3VW8ydEZEWUM2VnRsSTNWdkNEN3pVUkdwTFppTElFRE5FVFB0ejc1NGxFeTNhQmtJZUJGakgxQWRCaDUxSENKNGVkWThuQUY4UUpPWGFINnN3WQ?oc=5",
         "published": "Sat, 19 Dec 2026 10:12:39 GMT"
-      },
-      {
-        "title": "McDonald’s-Fahrzeug in Meppen gestohlen: Polizei bittet um Hinweise - noz.de",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONjJqQkF0ZmRRalZCMUYyTmpSSlRWV2xwZ0ltQjdfWEU3bjFkVFMxQ0NrRV9kdjJidUdsZGNoeG1kOGMzazRHbWpnNi11REJhTkpUOWoweV94M1lKRnlVeFBxNkROYk9mVEVLSHhSQmpNaXhHMDFMRFNodExFUVJzbURvWGM3eThMbFVIX2hhN3hrYkprd0RTRXNfSFdYZldIbWtOdkVITVk3cjhaQ3RMWEFaM3FteGxBcmd3VXcwRVdDcVBh?oc=5",
-        "published": "Sun, 20 Dec 2026 09:16:00 GMT"
       }
     ],
     "Burger King": [
@@ -58,11 +58,6 @@
         "title": "BURGER KING France - King Charles's Coronation - Horizont",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUHZBdW5lSXVxcUc3Z3pXbmdXV2pIcDZrM1hzY2VtaWZkS2NzZTR0T1FFM0xmNllDNUhOUTUzdXNtdExvRWU0WWs4QTJJX0VoQmN4OWktWkpzSk9Ea2xRLWZIVXFzaDhYRHBydE1qdzR2ZGdWNjY3Q2xPWktQUHJzOXJ6OEVvS2ZCMUowSjdB?oc=5",
         "published": "Sat, 19 Dec 2026 22:13:50 GMT"
-      },
-      {
-        "title": "Burger King - WhoppHER - Horizont",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55dEdHb0F5MVRCd2M1S1U4Ul9qanRmMGhBNEl2NVh5eWhqRTExTTM3N09yWDBqa0pRY2R4d0duV2JXM3hoSkx6M0ZMYi1lNnUzVFQ4TExyTzNZdHAtUjRHWVZCWWl2RWdQY3hTUVRJQQ?oc=5",
-        "published": "Sat, 19 Dec 2026 02:13:50 GMT"
       },
       {
         "title": "Burger-King-Super-Cup des FC 07 Albstadt: ISA Schleifen gewinnt die Premiere des Firmen Cups - Schwarzwälder Bote",
@@ -83,6 +78,11 @@
         "title": "Ein kleines Boot verliert seinen Motor, wodurch Migranten drei Tage lang auf dem Meer treiben: Eine großangelegte Rettungsaktion wird eingeleitet. - L'Unione Sarda",
         "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPOV84WjlqdzNBUEpxN19rbXJHN3BmUGRreDFQZ1lfQWI0QlpOdFkwaS0tak4zNjZzbUNLRHhMblNfM0lYYkdfNWxGWXA3aTJUN3pTWWlaM2NGdlRRdmJ3R3g0eFNZNWpOcFUxd3VIWEVIZ3RRRl9rMVY1YTVrQzRZaUYyQUduTjVvZ29DTXA0cDJvR1JTcmhMYXo2ejZZS3hUSU5YYXF3YTU0MHFBNmoyLTVVdDFaT1RBMWlpM0tUbnFVSDlBanlWdXZsdktkZ0JRM1dxLTJiRTNDYnUySkNfNGZ3NEY5eTg2VktQd0hFMzl0TnVvZ1U0WTdvM1kwNkd0dVpCWDFPUk9DSXlkODUyd0VhRG5GYjNGd1RZYtIBpAJBVV95cUxOX3VNamt4NDVGSWI5bFFuRVhTX25jZDlMZmJIeFdkTHpqMEo2S2RLTXgtM1ZycF83c3RYUzFrLW9EaDNiQ3loX08wOVJUS1pqR0JlR0RJTUl6bGdQX1JweDNsbWtEOU9fNUpqWlg4cHhwb1I5UTE4ZFdwbE90RWlKMDFWSGhwYzJwbkZLQlZNQ2tCR25UVzdRNHZXVUhaQjA1TXFFMngwT1ZyXzd6bFdRaG1uSmNRVm9YbDFKVHpzWlVKSGc1cnRueHJkNEUwek9weWFoVEVQOVo3TkNnTkZxb3dVTU8zRnd1bXNBcHhxRVFJcTNtai1YV1h3VE04d0NaR3J1ZTNGTlFtS2Q4RllJSDF5Q1E1bVEzb2M3YVNWRWxEa05C?oc=5",
         "published": "Sun, 20 Dec 2026 19:01:31 GMT"
+      },
+      {
+        "title": "Dinamo verliert im Sprint in Turin mit 75:72 - L'Unione Sarda",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmxPcmpGV3lleDJxTnJRMlF6RjlkVVhXOGFfM2tIS09odWozbEtNWDliQ1A5RW5yb1NIZElSMnJQNzBvb2c0UDNKUHhFb0F0Wm1jZXNCdFRkUU54cFlidkFVSmlBYnlodDZaV1NVNzJyNURYcGwzcUtuV2h2aENjbEl6d3RBbjR6bVNR0gGTAUFVX3lxTE1PSVpEaGdwOWJpSlBOSzdXX0tIeEhkbl9pWFl1UHpCUy1MVllBZHFLVWdoZDdsZHh2X2Z2MjMwUmE4ekF3RUlhVVVuZUhZXzVYYWF2MVNmVVhISHdBdGFFUlA0dV9GelhZcmhvN3FpejZzWm5XbkFNRlI0bGx0aERiZ2lZampCR1ktUktlaTduSVYySQ?oc=5",
+        "published": "Sun, 20 Dec 2026 19:51:18 GMT"
       }
     ],
     "Omnicom": [
@@ -97,21 +97,31 @@
         "published": "Sat, 19 Dec 2026 17:43:08 GMT"
       },
       {
-        "title": "Age UK TV ad: Just Another Day (60 seconds) - Horizont",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkpTeVhyZzRCVnk5RGZPZXhHS29qUG1tblNsWi1WVFZVZ1JvaEVTYlBGWHBnSHhQSnI3UnZqdUhsMEZuSUljaWEzdVhwMnhMclBJWW5qRjZPeFhpNU9PM0h6RmY0VjZweGplN3RDLXo0TEkxLWNIVFRsRGtYX25jaHVUbkdGN3ZzOEE?oc=5",
-        "published": "Sat, 19 Dec 2026 03:42:20 GMT"
+        "title": "Lindt Home of Chocolate – Walk through Neu - Horizont",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZW9VQXpDWlpEZ2ZQVHd4Mk1nZmFaWEFHT0ZpYmx1S0lseTIwaG5mUnllcnAtdXhhRFViOExOS3dWNjdiWEdYU3ZmRVZjOVJzcU4zcXBVWjBqQ3hGTWpVc1B4cmtvZThPT2o4WWQyTElIUEhQWTRNUWI3dklqcUFMd2NmYjFZWjBZUGc?oc=5",
+        "published": "Sat, 19 Dec 2026 18:41:45 GMT"
       },
       {
-        "title": "Good Day \"Bumper Ad\" - Horizont",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWlB1OGVFYzkwZEh4LWprazhZbTdvYXo5WS14T0Jydk8tTWRvTUhxQ0YwNi1ocnJPUFJhcXhhVXdQWW9hOW1TQ3JPbkQ4SEloSXBDZUczQ3VZellxU0RKem5iTktyVUxsb3cwQQ?oc=5",
-        "published": "Sat, 19 Dec 2026 16:42:25 GMT"
+        "title": "OST Launch-Film 1 by iundf - Horizont",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iQ19nUHR4S29WM19kRkFpSy1IQ3pvSXdVNjJHenpmQXpOT2pjVzhFUld0NUs1VFpPTGNKRFhzcnR3R1F1TFJJMUtMQU9aQW51d3FDY1lmOFRsQnpCcXZhOERuaUFRVU9hWTNVdnlaSzJ2UUhObGpj?oc=5",
+        "published": "Sat, 19 Dec 2026 08:14:18 GMT"
       }
     ],
     "Mercedes-Benz": [
       {
+        "title": "Mercedes-Benz L 1113 Station Wagon Concept 2029: Heckflossen-Kombi in Candy Red - Tuningblog",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTnJLa2pILVpvZ3NpRktXVlNMeTcwVFM3UzU1cF9nTUxidW8xV0FGODl5REswbW1UM2g0NWw1dWVkZkF0NEhXRE9ybW9abHFvQ0ZOVGNVMndZeXI3cHhaTThvc09neTljZFlxTFBKS2dlUW80azNHdnpvM2E4OU42Nnl1OA?oc=5",
+        "published": "Mon, 21 Dec 2026 05:07:09 GMT"
+      },
+      {
         "title": "Mercedes-Einigung: Warum der Deal den Industriestandort Deutschland nicht rettet - FAZ",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlg0elRoOG1ZSFoxdDhGejNpaEZMVnpRRWhxeEhmbW91UktYMnpIb1BZSlBONVBfMWw1bGhaWU04SDZZTjNYclNORkh3bkpnejdJUW9xdjhuTkJaOVloWUdrN0NDWlBjTnUycGgtbjZSYWZMdjZuLUZlZ0R3MmQ5dklLUmh1Z2ZkM0s5MXFZTy1nLW14czFDT0tTUUJDWDEwX1RrWlhJVzhCQXoxRm9Pa1NxU1JjWS1pVDRnVC1CRkFMcVdYZWVQalhha0VOTlZtaWNsWTUtWXV2T0xaTDBF?oc=5",
         "published": "Sat, 19 Dec 2026 15:16:27 GMT"
+      },
+      {
+        "title": "Mercedes C 200 elektrisch: Das kann die günstigere C-Klasse - Nau.ch",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZHYkVQdUpweGpqRXl4S2lrLVBNMFR2bE0xTU1MZGZTUy1lNENobDFDUmFRMUl6VkhlY1p3SjVRR1VGcnlJYmluamp6SlpmcjV1al9BdGozZkNVMWpwNFh0dGhsMVVCa1hzNEJvTzJmUDAyZ3pFeTByaU5laEI4eW5sWXprZUtDRVZZeXdScTUyX2pwU29oQnpSQ2w1d1VpcnB3?oc=5",
+        "published": "Mon, 21 Dec 2026 05:10:33 GMT"
       },
       {
         "title": "Vergleich: Mercedes-Benz CLA Coupé vs BMW Serie 4 M Performance Coupé - Autohled.cz",
@@ -119,14 +129,14 @@
         "published": "Sun, 20 Dec 2026 15:45:35 GMT"
       },
       {
+        "title": "Mercedes-Benz & BMW Aktie: Wer hat mehr Wende-Potenzial? - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTVNpZDZvcHJvbGFwUE1XdUVsQXJPZ2tHTzd0eWZXQ2xvMDMyZmZQRjNSYm1mcDVtV3lCM25SazZMVklLQ2hyNGpodWZfQkVtRi0xTGpMZ2ZSODF6bGNLSWZGZnQ0ZnRlVTAyd0kwdGdlaU4waHVZaFdNMU52NFowcA?oc=5",
+        "published": "Sun, 20 Dec 2026 21:57:02 GMT"
+      },
+      {
         "title": "ROUNDUP/Gewerkschafterinnen: Metalltarifvertrag kann Jobs retten - finanzen.at",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGhBZ3I1dDRqZUw2cWZnOXNmRFN4NkxzVlluV2x0WEU5SW9zbjVSSmRRY0hVTlNwV20yVkxzcmVhZnFDamlEZU9tZlJUaUVyZzdSZjdLdl9KTWpkYTIzNTRWOWFCWndHMkVuWEJyMTNmaUQtQXdYblJkRWRSQ1poTkFmczhRNFVmam9ILVQtbzFfMDJScl9lbUJCX09FOWFtcXdWWW9aMWNvT1V6Z2YxeXl5bFFOVTA2?oc=5",
         "published": "Sun, 20 Dec 2026 10:40:17 GMT"
-      },
-      {
-        "title": "Fotostrecke: Impressionen des vollelektrischen Mercedes-AMG GLC 53 4Matic - Motorsport-Total.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMk9JU1p3QVlrV1BhZUdHRmF1aHc1TnRsV0k2OXFVMDdoQmFUYmM1RVZzTWdQcVNQY0wxT1B4TFBjWllKeUpYcTBLa0U2NFYzWGJWWE55XzZQSU9fOU1Jbm9JbUJyVl9WNW81ZHE2d0JFaVVFQkxCdmNjOVZTVTgtczZvTzVGcFBMNGs1dE1xemU1YlBJSk9RZVNZZFlXbGdkNUg5eXBfR2xLWnNEZWF0eUlmMUI3bHdKN3dHUHVBUEpyNWtGVWFCTTlR?oc=5",
-        "published": "Sun, 20 Dec 2026 06:07:03 GMT"
       },
       {
         "title": "In der Krise: So hoch ist das Weihnachtsgeld 2026 bei VW, Mercedes und BMW - CHIP",
@@ -134,22 +144,17 @@
         "published": "Sun, 20 Dec 2026 11:50:00 GMT"
       },
       {
-        "title": "Mercedes W 123 (1975–1985): Modelle, Motoren, Stückzahlen - MBpassion",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNelJfMW5ISXFCSkUtcC1fR1I5UWxkRGR1N2tPWE1oeVN2MXZOaURuQ1R1X0txUFN6a1RuWmxodURPZ09QSUlscnd4dmFmYmVNMDhJam90QzVTYnVvLV94ako1QUlHQlNjNXA3QjA1SF8yLVVENzAzNzlXREd6ZlVFT2lHaUJFU19pUGJSdkRTdi1vMmNNQzExeXhTR3JJMTV4?oc=5",
-        "published": "Sun, 20 Dec 2026 23:16:12 GMT"
-      },
-      {
-        "title": "Mercedes-Benz Aktie: China-Auslieferungen um 29 % abgesackt - Finanztrends",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYXg3clVMVkd3My0tb1hhM1dvVHBpQkxMOUMtNHZ3NWFIUkxEaXVIaUZablhEaXhpUTZMYXJYVjlWWGJZQm5YM1JMc1hDYWpVenhXR2ZHeUx0RDdRNkJNMVpNTy1TNUREX1poNHg4NnVrdkRldW9ldkdRaG1rTUgxYmpCZjVHT1kxb0s2RXA5Vkpscldu?oc=5",
-        "published": "Sun, 20 Dec 2026 13:43:04 GMT"
-      },
-      {
-        "title": "Elektrische Mercedes C-Klasse im Test: 510 km Reichweite im Winter - electrive.net",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORUtXWURLNzZfTjE1NkdKeXNzdHhER0x2UEthRW8yMjAta1hjTkdycXBfZnZlRG5EY3R3TjhCSjN3RzlkVjdORU1PTk9EYVVMWkx1LWF6SmV3ZGdrLWRVdGRzNWwxQmc3WS11eWdnQ0NITm1QX1hRVXQ0VkJtVk9lM1VhRWxPRkhGQnNqRWd3VndReGotUVJaTFJlTEs2TU1aSzV6d2Vn?oc=5",
-        "published": "Sun, 20 Dec 2026 10:00:00 GMT"
+        "title": "Fotostrecke: Impressionen des vollelektrischen Mercedes-AMG GLC 53 4Matic - Motorsport-Total.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMk9JU1p3QVlrV1BhZUdHRmF1aHc1TnRsV0k2OXFVMDdoQmFUYmM1RVZzTWdQcVNQY0wxT1B4TFBjWllKeUpYcTBLa0U2NFYzWGJWWE55XzZQSU9fOU1Jbm9JbUJyVl9WNW81ZHE2d0JFaVVFQkxCdmNjOVZTVTgtczZvTzVGcFBMNGs1dE1xemU1YlBJSk9RZVNZZFlXbGdkNUg5eXBfR2xLWnNEZWF0eUlmMUI3bHdKN3dHUHVBUEpyNWtGVWFCTTlR?oc=5",
+        "published": "Sun, 20 Dec 2026 06:07:03 GMT"
       }
     ],
     "Nvidia": [
+      {
+        "title": "Nvidia-Affäre: US-Senat will Chip-Exporte strenger kontrollieren - Der Standard",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUhZeElST0MtUzJtWklOOXp4SlV0M1NYQzVqRmc2NTl5YVlkdHhyRnJTWk9RcDVqMzFQMkJwN1RUY1VLRUtXNE1qUGRZSS0tNkktZEJWVmxMQU1MQVAzSE1BaENoNHpwMW1ueWZOSUR4TlNTbTRJeGxpcF9PbGpHZkNSUjQ1ZXZmZ2hBUHZkUmVMVDlWOEw0b1V3a1Fkei01LVpUNk1zSTFtUmdYMDBJb1Jn?oc=5",
+        "published": "Sun, 20 Dec 2026 19:13:00 GMT"
+      },
       {
         "title": "Nvidia stürzt ab, doch Experten setzen weiter auf Erholung - PC Games Hardware",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONndoTG10ZWtlMW15WldncHJ2YjY5a0M4R0o5dmUwZk1RZE5iUzNHc2RBMHE0VFJQSm1hejlCSjNnMG5jb1o0Y3lhODJvRlhOLVhVaERKZ05zUV9WZ0ZNdUhYeTVaTWFaMWhUZDNvOTlKY0VpNzNTc2dFRS1uNGM2UVRKS3k5V1EyUTYyeU1iX1Y4VGE4dWpWNkI0X2MzUUdMOWd6S0lxdjBQMm5OT1cyWGdXNFZvbHVkdzdpQXR1OHZvZw?oc=5",
@@ -159,11 +164,6 @@
         "title": "Nvidia-Aktie: Das größte Comeback aller Zeiten!? - Börse Express",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWktBRFc4VTZvNGM4WmpUV0cxOE1CQ2JwNFVKRmpFR09YRHhFUUs2dGNBekhCUkpUWE1pUGNXSXhOOXdXZlhtMV84T1p1UmpwN2xOdUVnWnZMdzNqeUVsRXAtWkFoVkRfdF9scHFkQVBNNGdmNjlkSG1PWmlyZUNGN05HejlqSjJUVktvV09xdmhoRnpGX3hMNHYta0hiMWVY?oc=5",
         "published": "Sun, 20 Dec 2026 16:45:06 GMT"
-      },
-      {
-        "title": "Nvidia-Affäre: US-Senat will Chip-Exporte strenger kontrollieren - Der Standard",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUhZeElST0MtUzJtWklOOXp4SlV0M1NYQzVqRmc2NTl5YVlkdHhyRnJTWk9RcDVqMzFQMkJwN1RUY1VLRUtXNE1qUGRZSS0tNkktZEJWVmxMQU1MQVAzSE1BaENoNHpwMW1ueWZOSUR4TlNTbTRJeGxpcF9PbGpHZkNSUjQ1ZXZmZ2hBUHZkUmVMVDlWOEw0b1V3a1Fkei01LVpUNk1zSTFtUmdYMDBJb1Jn?oc=5",
-        "published": "Sun, 20 Dec 2026 19:13:00 GMT"
       },
       {
         "title": "Chinas Methoden: Die Nvidia-Affäre sollte Deutschland eine Warnung sein - FAZ",
@@ -181,19 +181,24 @@
         "published": "Sun, 20 Dec 2026 18:51:04 GMT"
       },
       {
-        "title": "Nvidia-Chips: Mehrjahres-Mietpreise fallen laut Bericht um bis zu 40 Prozent - BornCity",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOXzNmV2lDMF9RTmZkS0VkUFdwQXVlMFJtREFjY3dzb2pzNi1qZE9yRDhZWk1WSWYwNzJXS05IaEhrekVpWjI1MUdMVm5iRWlOR1lwb0llV2RMUTVKZDFLOUZPdFlZMktIX3Y0ZkpCX0NILXkyRUlGcmlnTkN0cE1xbFdNdUJYSElVRkM4UzlENnVFX3U2elRMdjNyYXE5TVF4S195UA?oc=5",
-        "published": "Sun, 20 Dec 2026 21:20:07 GMT"
+        "title": "Nach Nvidia-Vorfall: US-Senat billigt strengere Exportregeln für KI-Chips - RND.de",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEdhX3EwT2xGV2ZHV1NZRDZiUXdYbzRrMkV2ME1JdHFUcjlyMHdsS1MtRGFmeDM4Yjd5UWVVbjd6QXBNdjlBaDcxamlYYjJkbU5UYlIwQWJSVFUxZkxLaVBzU1BrdW9JLWZaRmJNd0ZBTm1aUWNLZWh1YnplUUVVWGlFRlFJQWdqdTM3akJXT2JxRnlBYXg5TWwyYTBWV1Q0MGtpbk5TR1psUktzZFI5UDVaNzJ5NFdkbnEweFFQZXlzaG9kMzd3YUdyRUFkaGdj?oc=5",
+        "published": "Mon, 21 Dec 2026 02:22:14 GMT"
       },
       {
-        "title": "Experte zum KI-Zittern: \"Nvidia ist jetzt einfach viel zu billig\" - FinanzNachrichten.de",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbVdQMy1EY0VrMEJ6clpTVllLOERmVkZaVVh1OE9qcWhsakYzVExpVW1yeUMxTEhKMEdNbU9kNkU0OWI4YTZ5X0JZMGFpdUlfeWMxelpLaGFUeC1xaWxBaXg0Y19LZS1RTWVUNmEwOWxNRDFWZXRNbDNCOUdCX2d4Z19QOTZuMS1uY3BYRDRjOXFFVVhvNjY0M2RTN1MzWHZjM0tGZXRhOFpSMGVSd09WcE1TbHhiNDBUVGdfQ0hwblhDbU9NZC1XaVYydlM?oc=5",
-        "published": "Sun, 20 Dec 2026 08:23:00 GMT"
+        "title": "Foxconn-Werk entdeckt Diebstahl von fast 100 Nvidia-KI-Chips. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeVFRWHpXMFZJSEd6ODFJQWZRcWE0UmRiRWNmWHdKU0xfVThlTjZyZUdDTmVqNkVTcE5Ubnd3N0xhWlhMeERDLTN2Q3lhaXNTNGNBSnNaZExEaTYxblZrUTRQRll3TXlQYWR6alhpNTFSZENTbHR2N1ZpWk5qRXh0UF8td0sxbTQ4V2c?oc=5",
+        "published": "Mon, 21 Dec 2026 04:26:34 GMT"
       }
     ]
   },
   "topics": {
     "Wirtschaft": [
+      {
+        "title": "Eine Aktie mit mehr als 3.000 Prozent Gewinn in diesem Jahr - Kurier",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGprU2MwMDRBblg3azl0UHd6ZmYxY0M3bHp3VmhhMjVoQWktZDlCU2wyQVRkTEo5Zi1NLUh1dTRVY2E3QWh4aTJ0RlVDd2RQSHRvVVRFVXkzWXFmM05wSmJPWDlIVGVjX0JjQUdyMkpJZVdSMnRXMFJUMmlMcTVQUXFmeVEwUnlYSE12T3Jrd1hSVTVqRGtuQ2lBT2hJV2lP?oc=5",
+        "published": "Mon, 21 Dec 2026 04:30:00 GMT"
+      },
       {
         "title": "Wiener Börse trauert: Aufsichtsratspräsident Heimo Scheuch im Alter von 60 Jahren verstorben - MeinBezirk.at",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzJGZzBSLXJETDN4VkZFV2l0TlNRMmpDdmNaRVc0YlBmSjVMTmZsRXA2dnZxcG81OWFIbEFnZW13UVhFeXhOLVphMlE3ZFpubDZhV2FJOXJyYVlpcnFIMUNTaVRYZE9uWXQ4bTJGdUVUNmJYVTR6QkstV3p1NWNvYVpQRWtXZ1NlUWt2WC1uOWFwdWY3LTE3WVRuZE9Lb3RXVFAwVElUSkdhaGt3ek03aTB3NnJiVVpJOWJmbkhMNzVFdw?oc=5",
@@ -210,14 +215,14 @@
         "published": "Sat, 19 Dec 2026 18:10:00 GMT"
       },
       {
-        "title": "Das sind die Folgen ausländischer Firmenübernahmen - WEB.DE",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVRpZ2RTeDR0Mk1qOUdWOTJzVXFRSHlTdEVYTGhtLVNBZFdZd2VTYlh0SlVqV2hVUzljUkdoOGpKeFpUNUkxRXJLRWJVMkF5UExlM3pDT0ZaUkc3X2R3clNfcG1jOVE2anA5OVIzem9fRjJDNkxoQ1pzS3I5YU1USHMyYmlYaHVYNjFV?oc=5",
-        "published": "Sun, 20 Dec 2026 19:51:53 GMT"
+        "title": "Börsenblase 2026: Vier Kennzahlen schlagen das Jahr 2000 - AktienCheck.de",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlhhbWxhTjVfV3NDUHZveVAxXzI0ZVBjSGRKemtUaS1kbUNwNXFRdFBRbWh4QWVDdUdoek1USWZVNTBiQVUyRjdiMTF1T25JUHVJVm9XMUdkclZURDJabk43RXg3N21FYnhuc05DQVdSQ0hLZmg5NGNuNE5OcW1qNlVHM2dwOFIwZTItVw?oc=5",
+        "published": "Sun, 20 Dec 2026 23:10:00 GMT"
       },
       {
-        "title": "Anthropic blockiert KI-Forschung von Wettbewerbern – für sich selbst nicht - Wirtschaft - SZ.de - SZ.de",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGM3TFR4OGYyeGRYZDU4TW81M21TNk5Jb0lrX05ZX0NiN09GS2pFdWZTQWw2X2RsdWdHeW03NXMxMktVMFdYN1AzWjZRRHU4OGdkTWFfSENObFkwbDhiaUhtYTcxOUpLNWE4REdreGlRd05Bb2htRDZORDF4T1BmM2tXWDFRWWJPWXplNm0tX0NKa19PZ3Z5TGZfS1pUdWFsYU9qUDFfeXNvTlY1TmVmVXNn?oc=5",
-        "published": "Sun, 20 Dec 2026 13:59:32 GMT"
+        "title": "Frankreich und Deutschland teilen sich KNDS – der Börsengang bleibt offen - nachrichten.fr",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTMtZjZBaDFJYm5UOWRxa3c2dVJiNmJjVXNKN0lzQ2xXelE4RS1yMHFxcDk2OHpRbWIxWlVmZTB0dXNULUVKN3VxRnRvaEdBNEN5Tl9ubG05SlVUclZOU25LQXFyaEJtZk1aNDRsc1BIWTlIXzN1M1Eyb1BDamdFekJvOG91dWVEUWQ0MFh4dnRETXljcW9jTDhGbmQ?oc=5",
+        "published": "Mon, 21 Dec 2026 03:08:02 GMT"
       },
       {
         "title": "Langjähriger Wienerberger-Chef Heimo Scheuch im Alter von 60 Jahren gestorben - DiePresse.com",
@@ -225,17 +230,17 @@
         "published": "Sat, 19 Dec 2026 17:19:52 GMT"
       },
       {
-        "title": "DAX trotz schwacher Wirtschaft: Warum die Börse steigt - AktienCheck.de",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMkpDQ29iM1QxRzEzM0ZWNkhXRF9VcnEzMXJBQlhndXdNUklwNzl1eXA4a3JrVEpBeTNvc2FkZDJFd0dIeUNianFiWjFpcjNZaDcwMEdoSjg0TDJRNmxJZTdkakFrT0h6TDVOTVF2ZDJBMDVHMEhRY2s4V1RhVjl0bF83VXFVNy1J?oc=5",
-        "published": "Sun, 20 Dec 2026 06:35:46 GMT"
-      },
-      {
-        "title": "Ex-Wienerberger-Chef Heimo Scheuch im Alter von 60 Jahren gestorben - Kleine Zeitung",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFBDSVFUd1o1VDJuM0dUb2R0cWhDNzRsSFd5WUN4S1dvWjhIM3FiZk16c0xwZGRfRG1xaXdDek1CV1ZmYTI4ZkJKbWx2VlFCLWxleEVEY3oxbDlGNnJ5Q3M1T1JLVmdfNlhSMklKZW9WOWZyZHk0UU5RN3VGTmZlN1AzcUFyaFRKdUdYLThEUUU4Nk5aMjlsbGMxVTA?oc=5",
-        "published": "Sat, 19 Dec 2026 18:15:19 GMT"
+        "title": "Das sind die Folgen ausländischer Firmenübernahmen - WEB.DE",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVRpZ2RTeDR0Mk1qOUdWOTJzVXFRSHlTdEVYTGhtLVNBZFdZd2VTYlh0SlVqV2hVUzljUkdoOGpKeFpUNUkxRXJLRWJVMkF5UExlM3pDT0ZaUkc3X2R3clNfcG1jOVE2anA5OVIzem9fRjJDNkxoQ1pzS3I5YU1USHMyYmlYaHVYNjFV?oc=5",
+        "published": "Sun, 20 Dec 2026 19:51:53 GMT"
       }
     ],
     "Werbung & Marketing": [
+      {
+        "title": "Vorarlberg: Ländle Milch modernisiert Markenimage - horizont at",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY0F6Mjdmb1N3N1cxVVhoVnJNMkZOQXFwdll5MzFzNFppSmF3UEg4T1JmU1RkSHUwV2U5X2tQYXpBaGlvVXl5X3lGLWZRWUVQblBhaWFJNHRkeVpQMHc3TzlrUExMcEwwdzltaVlpM2N5WHZHVG1OMUN0QWNVZmtDTldYbVBVSE0tcjkwUlNna1UtWXRu?oc=5",
+        "published": "Mon, 21 Dec 2026 05:03:52 GMT"
+      },
       {
         "title": "Influencer- und Agenturverträge 2027: Was der Digital Fairness Act ändern könnte - Anwalt.de",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVlBvZHBERlBkM3REVDV6WHFvOWxnVUl2R2Y5LXppV19OUVFQZGVkOWdLRUM5WW81T3RWT2lObFJyek1jN3JtTHNDcGxaR1FnYnZLckUtMTd6a0FZcGFETXByTnhNY3pVWU54WEdmWmluS2w2UFg0dHkwWmx3QzZnZFdHNFk1cFJKZGxQV3RTQmFfLVJFcnY4eVJjaHFUT0lFbzg3R2N1REtNdEVsU1F3a3NsbFFBY01FNmtiX0lhclJqaGdOZ0E?oc=5",
@@ -254,9 +259,29 @@
     ],
     "Technologie & KI": [
       {
-        "title": "\"Es wird einiges schiefgehen, und die KI allein wird es nicht richten können\" - LEADERSNET.de",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVJyV0g1NzhsRlRtMC1ybHZmOUJMcUpCXzNBWnVEUXVHT05kSU1SdjVtNUxoX2tuaEJvbkc4Sm5jUklmWm05bldKUWpvcVRKZWN6amwwSVRiM0V3STJicEZLcTFnQ25MQk5BaW5xYS15MGcwZGw0NzBzbDFLeENoRFl4T3FKeW9zYUxEY3ptektRLWhiWWFhZ1N2TTNFMmRwU1ZKLQ?oc=5",
-        "published": "Sun, 20 Dec 2026 19:55:08 GMT"
+        "title": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern - Handelsblatt",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSE1UdHJxbk1ZSU5uUGVfOGlkQUtuOWw2Y00wWkFPNDI4OW9IS3JWeE9LMXlEWkd3Mncxbm1aUm9FS01BMHItREVQa0dkVl9QQkVqOWpzZzFjZ284MGcwX2x3YU9nWlVzcjdRdmNYTGdXeURKMEVQZ0lGak1DcnNpSjZ3c29CY2NUaWtYVmVhTTRnQnNLVkphcGplZGFuSVk1ejhrQVJOQTNfeWREZTFONGdwRkQ3UXVHenBNdHNRQzMzTnZyZ2NsZFFVYWg5czBKSFNYakhSdTFhUQ?oc=5",
+        "published": "Mon, 21 Dec 2026 04:36:32 GMT"
+      },
+      {
+        "title": "Zerstören Chinas offene KI-Modelle Anthropic und OpenAI ?! - stock3",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMERyTWpiSWpIZHlSYTI5UklwTXB6MGNidnZKamM4MnQwX0JZT0x2cy0ya21pclUyczRpaXRQZzNJV00ySW50QzNPdjRCS1pXYWd5SnFYWDRRSTB5c1lyR29HTHdfcmpaRVBkNGowMXZQcXBXUHBhel9zYk12bWdMZW1UcklCNlE3MFRVNnNtX2xGUlE?oc=5",
+        "published": "Sun, 20 Dec 2026 17:20:00 GMT"
+      },
+      {
+        "title": "Wie CISOs KI-Kompetenzlücken schließen - Computerwoche",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaE5USjNHUnkwQTlrbEJPWmFWZklTdGpRdUphOE5kZEY5SllsVVZhY0FuNjJfa01Fbk5iMmVxRWtndURVUjdlMzdEaHFxbDhacVpISVAxd1pxVk4tQXJMQ25GdFd3cWJkdU5WRHdMQWxpWndiQ1lfbHFDa3k1aVY2VDduZENPYWxBS2ZyYnVtcnFKdw?oc=5",
+        "published": "Mon, 21 Dec 2026 04:03:56 GMT"
+      },
+      {
+        "title": "Das Ministerium für Wissenschaft und Technologie veranstaltet im Rahmen des APEC 2027 ein Event zum Thema KI und Innovation. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWVBwMVhFYmt0YXBjeWlIc0Y4SUdxYnZHX0ZuS3Rxel94SEhMajVuQm9nenFDU3ZkUkVMVi1BUzR2OTVQaExiajllZUV5MlhjemRCV0hPZ1pDb3RpNlk0cHJkUG5aQ09Sa19lbnNOcllZMkxNc3ZKMVBRd1BJN2REZE94WmZOcHgwcy1aZ2o1MGp5d000RXJRclo0TV92c0FLZ1ltZW5CdUpEQQ?oc=5",
+        "published": "Mon, 21 Dec 2026 04:05:57 GMT"
+      },
+      {
+        "title": "Open AI schaltet KI-Modell nach ungewöhnlichem Verhalten ab - Wirtschaft - SZ.de - SZ.de",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnB5LThXZmlidXBERGFDZVQxdzNoM3NYZGxXa0hPbkZvTGpvMGViaXRfd0F0a0RkN0JTdkljNXhnMWhYOHU0YnRsSDgyVkNORE5sNXQwNjcxZVVnZnVvS2ctQW5OQ01Eb1ZTcklJZHZwdUZ5Znp4NnpxcmVSRmpHNXI3cy1YVkUzOXg3QThGdVNUQ0tWcUNyOHJHMUoxeE90ek5NdThxVGlBY1ZuRks1NA?oc=5",
+        "published": "Mon, 21 Dec 2026 03:17:35 GMT"
       },
       {
         "title": "„AI 2027“: Wo die düstere KI-Prognose bisher richtig lag – und was sie übersehen hat - t3n",
@@ -264,46 +289,26 @@
         "published": "Sun, 20 Dec 2026 15:10:00 GMT"
       },
       {
-        "title": "KI-Regulierung: Was der Waico-Start für Chinas KI-Ambitionen bedeutet - Table.Briefings",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTR0WHhwaGNpM2gxbzZNeFc0d0JRdlJRNVlMMVlTOHo3d2tkbzU0dDAxOGdhNDAwMVU3SzM2TmJmQ0c4WVJqZC1oUjhpTEJUb2I5a3hSSnYya2sycFl6NTJlZi1zMW91b1FWb0d0dVlYT0xpMGQ2Z21KMUlDbGY3S0psaURuRUhMbG5SMV9SRWVQdTUyU2Y5aXllMm44TUd1c24xVFdkWkdTM2p1NmtSWg?oc=5",
-        "published": "Sun, 20 Dec 2026 16:12:17 GMT"
-      },
-      {
-        "title": "Literatur und Kunst stehen vor der Welle der KI-Innovationen und müssen dabei ihre Identität bewahren. - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN2FVSGFuckcxRnEwNXdUSEpncmN5cGVHQ3FvbGpOSVR6RWpYTWJzNnQyWDNJV1pyMWxLbW5ZSTc3WW11WDRxVHdsR2tHWGxRMmhUQTQwWFlVZF8wT3hCZUx2ck0tTEF3X2J6QlBabnc2TUs4RVlMVHh1dDRoS3Y2d3dEZWtVWm13cHBsVkowbUFzekxPQ0dpZENjandwUQ?oc=5",
-        "published": "Sun, 20 Dec 2026 11:46:25 GMT"
-      },
-      {
         "title": "Eurostat: jeder dritte Betrieb in der EU nutzt KI, Dänemark und Niederlande führen - Euronews.com",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2tjYTdlODhmY2cxRjhwcExJSTJOUTZFcFhuWFVXQmRjSGxoVllpd05CNDZNSkNkbTdCM2FxSkRmZXdpMFRGQkt0UVFsam5MS2h2TWtBZDZTbXlRWW9yOHpJMXB6cGFXTjJtb1VnbXFEWmFfUE9oa3hMbkhSMWR6X1otOUJ3am1BR3dLVEw5WGVxRTVrTmVYMTZLYUFFMWVlTFNCY1ppU01RVEZQMkpqc2VVYnl4QQ?oc=5",
         "published": "Sat, 19 Dec 2026 07:00:09 GMT"
       },
       {
-        "title": "Anthropic blockiert KI-Forschung von Wettbewerbern – für sich selbst nicht - Wirtschaft - SZ.de - SZ.de",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGM3TFR4OGYyeGRYZDU4TW81M21TNk5Jb0lrX05ZX0NiN09GS2pFdWZTQWw2X2RsdWdHeW03NXMxMktVMFdYN1AzWjZRRHU4OGdkTWFfSENObFkwbDhiaUhtYTcxOUpLNWE4REdreGlRd05Bb2htRDZORDF4T1BmM2tXWDFRWWJPWXplNm0tX0NKa19PZ3Z5TGZfS1pUdWFsYU9qUDFfeXNvTlY1TmVmVXNn?oc=5",
-        "published": "Sun, 20 Dec 2026 13:59:32 GMT"
-      },
-      {
-        "title": "KI trifft ausgerechnet die Generation Z – ältere Arbeitnehmer haben einen entscheidenden Vorteil - Frankfurter Rundschau",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDRqeFlYSldQS3J4bTNleC1IT3ZQYk0wSkw2MFhQdTZMTktSZW9iMTNjNFREcmNUVDZUeXJZSnY1aXNibV9sTENHamgtU05femJpOVRFc0lYYXZlanhnMEZOeDMySk1EdUtibU44dl9aUGw0dW1OOXZXTkZhek12MF9kV2g2ODZpWS1GM0Q5SUpvM2pyOTlJV0N3RU9YUWtvM3VqNzBFY2U?oc=5",
-        "published": "Sun, 20 Dec 2026 05:23:48 GMT"
-      },
-      {
-        "title": "„Wenn man nicht mit KI arbeitet, hat man keine Chance mehr“ - WirtschaftsWoche",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFhGYmRfNE9lUlI0SDN6WTZwbzlxSkc1dm4tUVBOUndnUVlSdTRSb2ZqRVlmaFdJbG43cjBKX3oyai12MlhPQ1N2Ync0Rnl2eEdYRWNOdU9KWTB3bGlDSkU2ZEYyaVhYQ2paaWE5SWlrdk1WTk9mRjB0SElVclVCX0l4eXlIREs4Y3c1S0RkVVhhMlhhZEVJMnRtZ2ZscUxEREt3OURXenhoT19TcGg4Rm1YUmlrM2ttTFdGal9TUjV4NUMtQXc?oc=5",
-        "published": "Sun, 20 Dec 2026 14:04:08 GMT"
+        "title": "Marktgespräch HR Tech mit Hi Bob: \"Wir wollen ein AI-First-Unternehmen sein\" - Haufe. Intelligenz, die bewegt.",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZua3Ewbi10bERjczNkSTVXbHVmOFQ0Vm1CWGlVUy1lUWlWeUxjSjV3V0twLUZkMlhEQndfTi1JOThuZ2M0WXpveDhtdXJvaVhBZENCME9WdkUwLWdSUS1zWnU4QU42SkVGejdQWUlGemNMdGNwa3lkWHB1ZGVYa3VIbmVQWWlYYXFRLTg0ZHlURGc0Y3hWaGtWcDZSNjBqdE1BTlNEdXNESUYwSm1F?oc=5",
+        "published": "Sun, 20 Dec 2026 23:15:00 GMT"
       }
     ],
     "Meine Aktien": [
       {
-        "title": "Nvidia stürzt ab, doch Experten setzen weiter auf Erholung - PC Games Hardware",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONndoTG10ZWtlMW15WldncHJ2YjY5a0M4R0o5dmUwZk1RZE5iUzNHc2RBMHE0VFJQSm1hejlCSjNnMG5jb1o0Y3lhODJvRlhOLVhVaERKZ05zUV9WZ0ZNdUhYeTVaTWFaMWhUZDNvOTlKY0VpNzNTc2dFRS1uNGM2UVRKS3k5V1EyUTYyeU1iX1Y4VGE4dWpWNkI0X2MzUUdMOWd6S0lxdjBQMm5OT1cyWGdXNFZvbHVkdzdpQXR1OHZvZw?oc=5",
-        "published": "Sun, 20 Dec 2026 12:15:00 GMT"
-      },
-      {
         "title": "Nvidia-Affäre: US-Senat will Chip-Exporte strenger kontrollieren - Der Standard",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUhZeElST0MtUzJtWklOOXp4SlV0M1NYQzVqRmc2NTl5YVlkdHhyRnJTWk9RcDVqMzFQMkJwN1RUY1VLRUtXNE1qUGRZSS0tNkktZEJWVmxMQU1MQVAzSE1BaENoNHpwMW1ueWZOSUR4TlNTbTRJeGxpcF9PbGpHZkNSUjQ1ZXZmZ2hBUHZkUmVMVDlWOEw0b1V3a1Fkei01LVpUNk1zSTFtUmdYMDBJb1Jn?oc=5",
         "published": "Sun, 20 Dec 2026 19:13:00 GMT"
+      },
+      {
+        "title": "Nvidia stürzt ab, doch Experten setzen weiter auf Erholung - PC Games Hardware",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONndoTG10ZWtlMW15WldncHJ2YjY5a0M4R0o5dmUwZk1RZE5iUzNHc2RBMHE0VFJQSm1hejlCSjNnMG5jb1o0Y3lhODJvRlhOLVhVaERKZ05zUV9WZ0ZNdUhYeTVaTWFaMWhUZDNvOTlKY0VpNzNTc2dFRS1uNGM2UVRKS3k5V1EyUTYyeU1iX1Y4VGE4dWpWNkI0X2MzUUdMOWd6S0lxdjBQMm5OT1cyWGdXNFZvbHVkdzdpQXR1OHZvZw?oc=5",
+        "published": "Sun, 20 Dec 2026 12:15:00 GMT"
       },
       {
         "title": "Chinas Methoden: Die Nvidia-Affäre sollte Deutschland eine Warnung sein - FAZ",
@@ -311,14 +316,14 @@
         "published": "Sun, 20 Dec 2026 16:07:21 GMT"
       },
       {
-        "title": "Nvidia-Aktie: Das größte Comeback aller Zeiten!? - Börse Express",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWktBRFc4VTZvNGM4WmpUV0cxOE1CQ2JwNFVKRmpFR09YRHhFUUs2dGNBekhCUkpUWE1pUGNXSXhOOXdXZlhtMV84T1p1UmpwN2xOdUVnWnZMdzNqeUVsRXAtWkFoVkRfdF9scHFkQVBNNGdmNjlkSG1PWmlyZUNGN05HejlqSjJUVktvV09xdmhoRnpGX3hMNHYta0hiMWVY?oc=5",
-        "published": "Sun, 20 Dec 2026 16:45:06 GMT"
-      },
-      {
         "title": "Neue Chip-Hürden: Droht der NVIDIA-Aktie jetzt Gegenwind? - finanzen.at",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUEZRV1dsLXdkS1hUajZZeUoySjRWV1NnYkl4SEVidXh2MzBWR0RBWk5ray1ZZ0hiejVsN2F4akJULS1tQ1lNbnREZEE5YmFsaV9NR1VqZmxPSmo1MXZ2ZmhyTmtPQmprYVMtSHV6UURqRVpXQ21JbmsyeFVtMUtqN0lGMnppMGQwVlV4VU5vRFdBZ3A1ZF9kcFBwS0hHeDVRbHgwbTl1MWI2SUhjTFVr?oc=5",
         "published": "Sat, 19 Dec 2026 21:48:00 GMT"
+      },
+      {
+        "title": "Nvidia-Aktie: Das größte Comeback aller Zeiten!? - Börse Express",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWktBRFc4VTZvNGM4WmpUV0cxOE1CQ2JwNFVKRmpFR09YRHhFUUs2dGNBekhCUkpUWE1pUGNXSXhOOXdXZlhtMV84T1p1UmpwN2xOdUVnWnZMdzNqeUVsRXAtWkFoVkRfdF9scHFkQVBNNGdmNjlkSG1PWmlyZUNGN05HejlqSjJUVktvV09xdmhoRnpGX3hMNHYta0hiMWVY?oc=5",
+        "published": "Sun, 20 Dec 2026 16:45:06 GMT"
       },
       {
         "title": "Fotos der Wiedereröffnung - McDonald's Heiligenstadt machte McDrive zum Grätzltreffpunkt - Leadersnet",
@@ -331,9 +336,9 @@
         "published": "Sun, 20 Dec 2026 21:20:07 GMT"
       },
       {
-        "title": "UVC McDonald's Ried siegt auch im letzten Spiel des Jahres - Tips.at",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHh0S0FnZFI1SjQtSlRZNUl1RjczOUtGTWJpRGw2U0M4R3ZfRUpqLW1MOHVWaWdsY3BCcDVlT082bmdadEtBbzlWSXlDUXVCQWJScUZwNmh1dVpxS3RtcncxVldwcUhSaVR2LVgtWEZiR1VjbVltUjhFendSU3pCQkJEN2dlSUdBTXVWaDVldkVQQTdWYUZpeVhFNVBfRGl4SWpTMWFsNUJJcTlR?oc=5",
-        "published": "Sun, 20 Dec 2026 19:46:28 GMT"
+        "title": "Nach Nvidia-Vorfall: US-Senat billigt strengere Exportregeln für KI-Chips - RND.de",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEdhX3EwT2xGV2ZHV1NZRDZiUXdYbzRrMkV2ME1JdHFUcjlyMHdsS1MtRGFmeDM4Yjd5UWVVbjd6QXBNdjlBaDcxamlYYjJkbU5UYlIwQWJSVFUxZkxLaVBzU1BrdW9JLWZaRmJNd0ZBTm1aUWNLZWh1YnplUUVVWGlFRlFJQWdqdTM3akJXT2JxRnlBYXg5TWwyYTBWV1Q0MGtpbk5TR1psUktzZFI5UDVaNzJ5NFdkbnEweFFQZXlzaG9kMzd3YUdyRUFkaGdj?oc=5",
+        "published": "Mon, 21 Dec 2026 02:22:14 GMT"
       }
     ]
   }
