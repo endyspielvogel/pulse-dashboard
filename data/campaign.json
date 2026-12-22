@@ -1,7 +1,47 @@
 {
-  "fetched_at": "2026-12-22T10:23:05.677269+00:00",
+  "fetched_at": "2026-12-22T19:24:09.663321+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
+    {
+      "title": "The Lists 2026: Top 10 production companies",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVNrN0w2WWdJR3lRV2Yzb2NJT1pzNXB2OTkzeVV1bGdCMGRsT3NuMmhJWG94ellKNndPVldDLVczcHNRYkN1LVhUWlB6ZmNNSkJwVWdtOHNIV2RrQ3NpdE9OWldxV0doRlVwc1hkbVI4SnRMZlpnamFmRnQzMjlRaUVIeUxOaHk0LW5HZ3I1X3g3MkFES25iV1pDajlKM1ZqWkpuVkFOZzFwVHVa?oc=5",
+      "published": "22.12.2026",
+      "published_iso": "2026-12-22T11:43:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "‘I see scale as a disadvantage’: Peter Reid on how MSQ competes with the holdcos",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMG9kNC14VjVpV3ZuT1M0akdTeGVqbG9PUGd2RFFPdGNsZ0ptSURxazkwV3FzcG9DaXVhRjB2VkJDR2pRd0FNcFdRZ1p4UTNFTXpOZE5yN2I2cjAyamVzLURWMHRHamotUFdpYUhOWnhYMVBHQ243ZEdDUGdDcVVYTW1Sd0pZOW56Ym1CMmF6Mkx0TlpTQUdVaGRSc3N5UF8wREpPcWpWNzdJY0I1ZHBhNk8xTGRUVmNRVS1kR2llWEladVlucnJQbjhyc09BY0U3djFWRWR3TkQ1SFk?oc=5",
+      "published": "22.12.2026",
+      "published_iso": "2026-12-22T11:32:14+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "'Intelligent, intuitive, incredibly likeable': former The Kite Factory CEO James Smith dies",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU05ncThGTFhVM2g4cktTN0duWjRtbFNBRlBadU0zTTdFeXp5V0pYaE5Ia1h3ajltTlZ3VDdYWHI4WENtd0lfY0VOeldhYjdsX2dscFVVTDZCSkFpbnpYRTNyQnVXY1VlQ01FWTNNbHJnM2t5YlZvMXJrbGF2LUlHUEhHREZZUDUtTFR1bWJkZmRTTmRmdU1SdlpPZkJ0ZndvN0EweGZZelhaYlJRaTF5ZEtpT3VyV202andHb0VsVGVrUzhnRExDaV91Y0d2S3hLaUtKZGtqQmhuUUl0OFEwWktBQTVINlk?oc=5",
+      "published": "22.12.2026",
+      "published_iso": "2026-12-22T11:02:14+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Cindy Rose recruits former Dentsu CFO to be WPP finance chief",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObTVsLXN1QjZhNTlFaDVqTEZTd2lYUDlTU3BDWUZkMUpQQ0lvR2RBMzNlTDRyeDBZamtyVlVjcUFpM0ZVWDRwbjMyMkRLMlVJSW56TGUzYklxdUFYc1I3RFRzOWVNSDFPTm56ZklxanhDMExEZHFSWVVvZzdFWmw3cVB3UGZwSlFDZUV1NzFSV19Da0FNb1IyellMY1dkSkNQUTBYdVFKM2JtM0loMUhOV1BnR2xpOUgzZjg5aHNtZ2haSktnOXc?oc=5",
+      "published": "22.12.2026",
+      "published_iso": "2026-12-22T10:32:13+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top six campaigns",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEJlYlB6cDNfblJ0TFJWcERidXBMaHlvR2l4YVIwdGh1VjBJUVhaY0E2V0RRU2tLdFZtLWI4UkQyd2ZNUU1kM04zRDZtQVB4bnlCRTR1Zmo5SzJQSUo5NFpVVFRUYzNpdDlKU0xsbWZWNTU1Q0RPMXlCcVBWMlc1RXUyTmctRzk5YUVKMk1zLVdFQmd3VC1uaGctX2YzTDg?oc=5",
+      "published": "22.12.2026",
+      "published_iso": "2026-12-22T10:06:10+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
     {
       "title": "Royal Mail clarifies agency relationships",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFBraFctNmpwdXdINWhWRW1sWVpsY1JpRGU5blZKT0Q5aThaMjdqQ2h3aVVxaFkzZFdPdE5pZ0oxY1hrbjAwbllZenhrdDFEWEtCOWZWRi1JQUc4TGRYSVhnVHVSVjJGYnlSY1RyYW9xbGN4UEdFN3lUWndDWGxmOThMTi1aelh3QzllYnB1bUxjem00ZVN6OFNUT1ZYTkl4U3N1ZmpDTmRiWjQ?oc=5",
@@ -35,66 +75,26 @@
       "source": "Campaign UK"
     },
     {
+      "title": "Campaign UK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXdkQ0l2bjNhNU10QVVNd2NkZkc0RkhRRVNZM0lDRks2OTZHSE45b3hMNG9iMlBZS0RwU29rSHAzTlk4ZGRwM2xaWFZWVGQ3bWVoX2hzYnJjZzJwdVVsU2IwaktFUlV1QUUxYWVVanVXSzZtQU1tS29nZVktbXVDWTlYbl9oQWtKTFNoTkRVdw?oc=5",
+      "published": "20.12.2026",
+      "published_iso": "2026-12-20T12:54:07+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Pablo raids Iris for CEO as founders shift roles",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDhCZmNOaXBOcHI3YkRZelk1SUlBZFdfdS1QX3hObFA5RjFMZV9UZlhoMVBJV3VXcE9rUGdEajRfaXFiU21hakZ1VmpiTVE0dXg4ODluQUloM25iS2t5TjdrYWg2MHJKaWFBRWpSbGYyZy05alVUaGI2UGQ3ejRVQjJwaDdhSTlBeHZ0aDVKWXhCZWVLbVVJM25mM0hrQU1nZWpTc0V5SUw1UERZdFJ4alJ6UTU?oc=5",
+      "published": "18.12.2026",
+      "published_iso": "2026-12-18T12:04:33+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "Aldi appoints Saatchi & Saatchi to UK creative as Publicis beats WPP in global review",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
       "published": "18.12.2026",
       "published_iso": "2026-12-18T09:55:47+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Kotex appoints WPP to global creative account",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3BSeC1QV0NvR3dBV2d4ZTdDMUhPN2F6T21URGQtNDdNS2Z3Tk5Ha0VlX1VxZXVBOVdHTXJ2LUJtbE5wZVpMN3ZUWDZ5cE5uMTZHUFI2dG03Wl9zek5kTkpjR2dSYlZicjRta2E2Y2s4VXBubk5EQ3JQdWROd1VHZzdBeG1TU1pHY3BzT19QSExhVGxfT09Nd2NRMFF2TUlmQlB2dWNDVXo4WVZDbVpxYQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T16:41:57+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "On the Beach unveils first work since parting ways with Quiet Storm",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3NmT0dQRG40azdKWXN6WGxhd1NrdEczX0E5ZVZlOTVOOXBrZUNkRGJvRTRKRVcwcW5OVHA0Q2YyUFRaNHVPQnFjaGpVTTdUSmFaYWF3LVhDN2hYelVUSWl2VjlMMURKWjBiWEhib3VoRmRWb2YzNXNSX0M0UVd1ZVJfZHdZWWhRemo2ZnVKV1Q3dWRpTDRWVy0tUnNVQ3hXX0R4eC1yVTlPd0RlN09jRUZ0UllvaEVxdV94S0QzVVZlNV90WEFRaVhKdkk5QQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T12:17:30+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Snapchat \"The real Christmas by Snapchat\" by Beef",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3lFS2xDMTgzWFRjZTNUUWRUbkhrNFJiRjJVMjVJN0NqWWVsSUpSMzJvZ3R0Q3ozWXN3Uzk4SFVLcVMtMW9MOThXaTFYSVR3WFV5Yk9ISFY5bVlmTkR6bHhCY1I1c3MwSll6bzNDb05mcjVIelBiWkJIdm1iVHltTV9RQ1ZOSjhJUTFLd25Ja3U0UUZOSGRWeXpZZFVnNWNKOVRmZk9ZU3djekpwV1BxT21MSQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T10:38:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Omnicom Advertising expands country model to US and UK",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdlhPa2dxQ0V3RmhheGp5UnV1dnR1aU9VMEVmcWhTS2h5N3ZzRkp0MzZfVlZBVHFpVmdTWXlCUGZkcUtzVXdGc3JUR0ZXVXVyRzBvcnptR3V0bU9sR24tVXZVcWlhU2gyOTN1UXdBVE5NS0ZUNk5jZ0l1bGFDeURkQ3ZFLW1DYVEtcHBPS1FnY2x5YUpDYzRvRU1STGs0ajBGVmNGdlNZNHZaVkpjNi05Um9HckN2UXZXZHJaRw?oc=5",
-      "published": "16.12.2026",
-      "published_iso": "2026-12-16T12:40:22+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "How do you transform a business without disrupting the day job?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:22:46+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 marketers",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUNiUHFjVngxVjBOMzFxSjN3TWgxNWFsbXA5VW1SUF9VWjk1Vi1KakJIZXNnVXc0WFBXTVBBNnZqcFFveXZkMFd0RTNXc2lNc3d1SWxhVDJkZk5wUDdLZ0Y2RXhmNERMcWJYNmZRVjNwTDZWNmIxX3d2bFVfblhCNHRHVVpoVlg3MjRzVDNsSXl5bjFmLWNQeURLOG5KQQ?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:00:00+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 outdoor ads",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
-      "published": "09.12.2026",
-      "published_iso": "2026-12-09T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
