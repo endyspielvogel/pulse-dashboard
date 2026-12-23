@@ -1,10 +1,26 @@
 {
-  "fetched_at": "2026-12-23T10:15:53.996293+00:00",
+  "fetched_at": "2026-12-23T19:04:20.935859+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
+      "title": "Campaign’s most-listened-to podcast episodes of 2026",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczNtQmJTSlNPQnEwX3NiLVU5dUpPYktMSjgxSGJmMXdYWVJfMjhQS05aSTU4MUpVTVJGY1FWOXNndjJHZXJzbXNOSW12VVd0S2hFNWVacUZuX3lHUUxUeFpSbXRXaE8tSklEcmZqRlQ1YlpuVzhZME5xU3RNZVdQWGVzaFJXOEYyM0RoQWQ4TmJLWTZkRDBwaFI5TFpmand5YXhGVmVOWWR2NldnX0p5dnJ5X2RhWkl3WUE?oc=5",
+      "published": "23.12.2026",
+      "published_iso": "2026-12-23T15:10:44+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
       "title": "The Lists 2026: Top four agencies",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVklGTGhIeG1OYjVMc2hOU0JRdjNCTnEtcEN1dFZXMklWLXkybnJCc0JmYThfLVgteUVCZGxOaW05OUlfMEhVU1V2Vm4td3pBZGJLem9faVFMNU1GVTV2LUZ4NHVlZmdvS004N1B5ZEgyVEE0Wmt6dnJ3OHJ5Y21sYThNSGFfa2dkc3ByVzk4OERFZ0ZSRHh2WWFZX0NYbXM?oc=5",
+      "published": "23.12.2026",
+      "published_iso": "2026-12-23T09:45:42+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top seven advertisers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVRUOE9Ha0tBUEhDdWptRnR6WXVrT1FrbHZ2M3YzRUMzNFlKcVk0UWxMNHoxSnFtVFhScHZyTlhWYU9FQ2Q5akpsM1Fzbm5BQjFfYTNOMzRtNHZLOFFqaVZNRTRHQU51SnlLSVlkWDdxbDBUV29HUlRRZ0xEQ2JMMmZ2aWphMWdZN3FxLUhjd19jT0hRb3hOSlBDZXRZb3NFSzNOVg?oc=5",
       "published": "23.12.2026",
       "published_iso": "2026-12-23T09:45:42+00:00",
       "description": "",
@@ -67,14 +83,6 @@
       "source": "Campaign UK"
     },
     {
-      "title": "The Lists 2026: Top five media new-business chiefs",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc0s5RGNNdHFHYmhaSTJOYk96VUU4TGJmeUE1ZUJaYlFkYVFocnZzYmh6dXJzaTVUTEFYVFhyMWNKX1lpUGE0REZGRHdac3AtNFNXNGZIZ2FCU3N2MElLcks1bi12WUdMLUtlOUVvMFlxSlhyQUw4YWxsNXVuc1BzMHBtNGh2eHRfX3FwS3ExTHdsazhZemRSVUhXU1BGYnlHWHNvaFlRbkZuVGxMLU1GVy1qQ2Rpdw?oc=5",
-      "published": "21.12.2026",
-      "published_iso": "2026-12-21T09:42:44+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "The Lists 2026: Top 10 media planners",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOG5rdldESXBCRlpCaHoyVlU1UC00c0VBX0RCMTNsYzlGMVJZcWRtQzZvdXphUmltd1BWbEE3RnlPTmZKRDNMVnBiZGpBZlIzUkVET3pGM2JpTmZiTloweGh3cDVOeFlrWEFFMFpkYS1uV1FadV8xa0taTEhtX01iX2RBS1UtTEZmVkFXSUZTQ0ZnUVlHU2FDTWJsc0FDX2V0WWJ4Zg?oc=5",
       "published": "21.12.2026",
@@ -87,14 +95,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDgyZ01lSzMxMlc5NXFISTFhdXVuSFBXTVRjdzJEU1FieF9GNjFBdXM4QVc0T2xrNmNCQmdITkxKSW1Rd0RybjE3U25rU3FpWGRnZkdHUE95V3REVXFSWTRWVGNURC1vaXZLc3FlLThnZldlalRoOUkxd3hrY3pvemdFa0NZZVZYLVA5QjZxU1pkcWNQNUNVb0djeFU?oc=5",
       "published": "21.12.2026",
       "published_iso": "2026-12-21T09:20:29+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Campaign UK",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXdkQ0l2bjNhNU10QVVNd2NkZkc0RkhRRVNZM0lDRks2OTZHSE45b3hMNG9iMlBZS0RwU29rSHAzTlk4ZGRwM2xaWFZWVGQ3bWVoX2hzYnJjZzJwdVVsU2IwaktFUlV1QUUxYWVVanVXSzZtQU1tS29nZVktbXVDWTlYbl9oQWtKTFNoTkRVdw?oc=5",
-      "published": "20.12.2026",
-      "published_iso": "2026-12-20T12:54:07+00:00",
       "description": "",
       "source": "Campaign UK"
     }
