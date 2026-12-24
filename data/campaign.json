@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T01:30:39.305549+00:00",
+  "fetched_at": "2026-12-24T10:31:56.836468+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -67,14 +67,6 @@
       "source": "Campaign UK"
     },
     {
-      "title": "Royal Mail clarifies agency relationships",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFBraFctNmpwdXdINWhWRW1sWVpsY1JpRGU5blZKT0Q5aThaMjdqQ2h3aVVxaFkzZFdPdE5pZ0oxY1hrbjAwbllZenhrdDFEWEtCOWZWRi1JQUc4TGRYSVhnVHVSVjJGYnlSY1RyYW9xbGN4UEdFN3lUWndDWGxmOThMTi1aelh3QzllYnB1bUxjem00ZVN6OFNUT1ZYTkl4U3N1ZmpDTmRiWjQ?oc=5",
-      "published": "21.12.2026",
-      "published_iso": "2026-12-21T11:51:36+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
       "title": "The Work: the 15 most-read campaigns of 2026",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelB1c1FZZUlNalQ0WUl5THpmcXpiakZUcFJseEx3TDZ4TDloeGl3V2tJc1F4LXN1Yl9GOWhrY1RXcjJtT2RkWGs5ZXVyaWM1UUE4TmNPejBNUkxNeGFaODhVbE02NmxUc0V5dmVmVDdVY2kxSWMwQ3YtT04wVDlFQ0lMcl9sTmFFSzRiMnlvQ0xDTnNLQTRYUkpVODdFMVJiSThDcU0zM1YyTW5tVnc?oc=5",
       "published": "21.12.2026",
@@ -95,6 +87,14 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDgyZ01lSzMxMlc5NXFISTFhdXVuSFBXTVRjdzJEU1FieF9GNjFBdXM4QVc0T2xrNmNCQmdITkxKSW1Rd0RybjE3U25rU3FpWGRnZkdHUE95V3REVXFSWTRWVGNURC1vaXZLc3FlLThnZldlalRoOUkxd3hrY3pvemdFa0NZZVZYLVA5QjZxU1pkcWNQNUNVb0djeFU?oc=5",
       "published": "21.12.2026",
       "published_iso": "2026-12-21T09:20:29+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Campaign UK",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXdkQ0l2bjNhNU10QVVNd2NkZkc0RkhRRVNZM0lDRks2OTZHSE45b3hMNG9iMlBZS0RwU29rSHAzTlk4ZGRwM2xaWFZWVGQ3bWVoX2hzYnJjZzJwdVVsU2IwaktFUlV1QUUxYWVVanVXSzZtQU1tS29nZVktbXVDWTlYbl9oQWtKTFNoTkRVdw?oc=5",
+      "published": "20.12.2026",
+      "published_iso": "2026-12-20T12:54:07+00:00",
       "description": "",
       "source": "Campaign UK"
     }
