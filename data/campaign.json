@@ -1,23 +1,7 @@
 {
-  "fetched_at": "2026-12-26T10:10:54.534372+00:00",
+  "fetched_at": "2026-12-26T17:42:44.356329+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
-    {
-      "title": "The Lists 2026: Top seven advertisers",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVRUOE9Ha0tBUEhDdWptRnR6WXVrT1FrbHZ2M3YzRUMzNFlKcVk0UWxMNHoxSnFtVFhScHZyTlhWYU9FQ2Q5akpsM1Fzbm5BQjFfYTNOMzRtNHZLOFFqaVZNRTRHQU51SnlLSVlkWDdxbDBUV29HUlRRZ0xEQ2JMMmZ2aWphMWdZN3FxLUhjd19jT0hRb3hOSlBDZXRZb3NFSzNOVg?oc=5",
-      "published": "23.12.2026",
-      "published_iso": "2026-12-23T09:45:42+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top four agencies",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVklGTGhIeG1OYjVMc2hOU0JRdjNCTnEtcEN1dFZXMklWLXkybnJCc0JmYThfLVgteUVCZGxOaW05OUlfMEhVU1V2Vm4td3pBZGJLem9faVFMNU1GVTV2LUZ4NHVlZmdvS004N1B5ZEgyVEE0Wmt6dnJ3OHJ5Y21sYThNSGFfa2dkc3ByVzk4OERFZ0ZSRHh2WWFZX0NYbXM?oc=5",
-      "published": "23.12.2026",
-      "published_iso": "2026-12-23T09:45:42+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
     {
       "title": "Alton Towers owner Merlin hires former M&C Saatchi UK CEO",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmRXUWtPdmk2U2piZFFxaGFkT3gyaFdXYXo1d3drTVhOWHB6RFpQVklrdGVEZGJJSjMzZ2R2THlBdlM3UEhnbE1HM0ZVbVdJaWdGTWw0cHZmVTR1OXQ2NUVPMks3MnJ3enZGYkFLQXg5TEs3R2ZMSWdFRzQ0bHdCeWtHOFlQWHFwb3J5eDJXeXgyODhQeWxYX0dkRDJzX2hvLW52Z0psQmlVVERBQmFreW4wVGJScmdETWp2TjFVZXk?oc=5",
@@ -95,6 +79,22 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
       "published": "11.12.2026",
       "published_iso": "2026-12-11T08:22:46+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 marketers",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUNiUHFjVngxVjBOMzFxSjN3TWgxNWFsbXA5VW1SUF9VWjk1Vi1KakJIZXNnVXc0WFBXTVBBNnZqcFFveXZkMFd0RTNXc2lNc3d1SWxhVDJkZk5wUDdLZ0Y2RXhmNERMcWJYNmZRVjNwTDZWNmIxX3d2bFVfblhCNHRHVVpoVlg3MjRzVDNsSXl5bjFmLWNQeURLOG5KQQ?oc=5",
+      "published": "11.12.2026",
+      "published_iso": "2026-12-11T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 outdoor ads",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
+      "published": "09.12.2026",
+      "published_iso": "2026-12-09T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
