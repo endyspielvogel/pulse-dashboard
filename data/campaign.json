@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-26T21:57:02.719708+00:00",
+  "fetched_at": "2026-12-27T05:54:02.972310+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
-    {
-      "title": "Alton Towers owner Merlin hires former M&C Saatchi UK CEO",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmRXUWtPdmk2U2piZFFxaGFkT3gyaFdXYXo1d3drTVhOWHB6RFpQVklrdGVEZGJJSjMzZ2R2THlBdlM3UEhnbE1HM0ZVbVdJaWdGTWw0cHZmVTR1OXQ2NUVPMks3MnJ3enZGYkFLQXg5TEs3R2ZMSWdFRzQ0bHdCeWtHOFlQWHFwb3J5eDJXeXgyODhQeWxYX0dkRDJzX2hvLW52Z0psQmlVVERBQmFreW4wVGJScmdETWp2TjFVZXk?oc=5",
-      "published": "22.12.2026",
-      "published_iso": "2026-12-22T13:32:19+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
     {
       "title": "The Lists 2026: Top six campaigns",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEJlYlB6cDNfblJ0TFJWcERidXBMaHlvR2l4YVIwdGh1VjBJUVhaY0E2V0RRU2tLdFZtLWI4UkQyd2ZNUU1kM04zRDZtQVB4bnlCRTR1Zmo5SzJQSUo5NFpVVFRUYzNpdDlKU0xsbWZWNTU1Q0RPMXlCcVBWMlc1RXUyTmctRzk5YUVKMk1zLVdFQmd3VC1uaGctX2YzTDg?oc=5",
@@ -95,6 +87,14 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
       "published": "08.12.2026",
       "published_iso": "2026-12-08T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 media buyers",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUMwajR3Z1dJRE54UnJmSUhKbFdTVjZFUkYta0tpWDJHWElPNktaNTJtUktuamRSSGVpMHFyUWJVdkRkUjlQeVJPU0t3SFhGeFBrT0s0X1F4NkFKR1RqUTVSSVNPZHd6R1p4QnQ5anFKUzZTMFA5YXN0dEY0NWd0Wk5SdkhrUTZlV0dvQXpOWGpVX1FrUTU0ZFAxWWdNalozUmc?oc=5",
+      "published": "07.12.2026",
+      "published_iso": "2026-12-07T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
