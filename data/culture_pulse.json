@@ -1,12 +1,20 @@
 {
-  "fetched_at": "2026-12-27T11:44:52.114084+00:00",
-  "date": "2026-12-27",
+  "fetched_at": "2026-12-28T14:08:55.924514+00:00",
+  "date": "2026-12-28",
   "social": [
     {
       "platform": "YOUTUBE SHORTS",
       "title": "YouTube Short",
-      "url": "https://www.youtube.com/shorts/AH8aGLQKaYw",
-      "image": "https://i.ytimg.com/vi/AH8aGLQKaYw/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/bXDoDd_sJso",
+      "image": "https://i.ytimg.com/vi/bXDoDd_sJso/hqdefault.jpg",
+      "link_type": "original",
+      "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
+    },
+    {
+      "platform": "YOUTUBE SHORTS",
+      "title": "YouTube Short",
+      "url": "https://www.youtube.com/shorts/0vX1iUAvjiI",
+      "image": "https://i.ytimg.com/vi/0vX1iUAvjiI/hqdefault.jpg",
       "link_type": "original",
       "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
     },
@@ -15,14 +23,6 @@
       "title": "YouTube Short",
       "url": "https://www.youtube.com/shorts/kMAoBGDzAG8",
       "image": "https://i.ytimg.com/vi/kMAoBGDzAG8/hqdefault.jpg",
-      "link_type": "original",
-      "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
-    },
-    {
-      "platform": "YOUTUBE SHORTS",
-      "title": "YouTube Short",
-      "url": "https://www.youtube.com/shorts/htKc9wzJQl0",
-      "image": "https://i.ytimg.com/vi/htKc9wzJQl0/hqdefault.jpg",
       "link_type": "original",
       "note": "Öffentlich auffindbarer Short · Viralität nicht unabhängig bestätigt"
     }
