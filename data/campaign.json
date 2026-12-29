@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T07:16:59.527191+00:00",
+  "fetched_at": "2026-12-29T17:20:32.368855+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -23,14 +23,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDgyZ01lSzMxMlc5NXFISTFhdXVuSFBXTVRjdzJEU1FieF9GNjFBdXM4QVc0T2xrNmNCQmdITkxKSW1Rd0RybjE3U25rU3FpWGRnZkdHUE95V3REVXFSWTRWVGNURC1vaXZLc3FlLThnZldlalRoOUkxd3hrY3pvemdFa0NZZVZYLVA5QjZxU1pkcWNQNUNVb0djeFU?oc=5",
       "published": "21.12.2026",
       "published_iso": "2026-12-21T09:20:29+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Work: New Campaigns - The world",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzJtVlhMY1BDYmZMczNicDktZ3dFODVkN00zWjE4ZjZMa3NxLUNPZ24wdTlyRXV4N2ptWUJyYnBqa1JqZk5mSFJ1Vkk1RTI4WnpPc1Rkckw0X0JaeXFWOG5SVkllWXgzY3VBRlhEYVAzaU96X2dsNDlZYUJxMjhmMXJEaE4wUUFnSVQxRHlhNlFBXzExUzlFM0Q3VTNXTE0?oc=5",
-      "published": "20.12.2026",
-      "published_iso": "2026-12-20T13:17:56+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -95,6 +87,14 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
       "published": "09.12.2026",
       "published_iso": "2026-12-09T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 ad planners",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnpvYlRpV1gwb25QVFduekNFVGtPLU1rRlVqbDJJamhxMDJKaFFJdGxGaFlTYkgzcUtPczBvbGVxOW91QjB5WkQ2cUFMbXJKcnR2cHJ6WHlCVWFnUUtnNDdNenAxSE1yZ2otU3RKV0NZVEV5TFNOenFkaEpWMnZsNFlrc2dMbVV0Sk1zM3h6aDhSME5xa2xSVnV3ekRCSEVa?oc=5",
+      "published": "08.12.2026",
+      "published_iso": "2026-12-08T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
