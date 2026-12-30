@@ -1,15 +1,7 @@
 {
-  "fetched_at": "2026-12-29T23:44:01.894977+00:00",
+  "fetched_at": "2026-12-30T06:40:29.180087+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
-    {
-      "title": "The 2027 creator partnership playbook",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYXpGdVc2cmNacUN6Tk0zaFdNQkNQdmlyc25pMy1IbEFPcmRFN2Q0Y2g3SjU3OTI5eFVjMHA4VnZLWDkxOWplWS1RbnJFX21JU284azBHV000THczMjdkbVBBU0RPbzdVcVdHS2phVU10TWpDajJkdmExRlpaNTA5UURiVnFTQzB1czJrcWl0RndjdGJGTzhSYTJ1a3RUcUQxaGlLTXVn?oc=5",
-      "published": "23.12.2026",
-      "published_iso": "2026-12-23T16:36:36+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
     {
       "title": "The Lists 2026: Top six campaigns",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEJlYlB6cDNfblJ0TFJWcERidXBMaHlvR2l4YVIwdGh1VjBJUVhaY0E2V0RRU2tLdFZtLWI4UkQyd2ZNUU1kM04zRDZtQVB4bnlCRTR1Zmo5SzJQSUo5NFpVVFRUYzNpdDlKU0xsbWZWNTU1Q0RPMXlCcVBWMlc1RXUyTmctRzk5YUVKMk1zLVdFQmd3VC1uaGctX2YzTDg?oc=5",
@@ -63,6 +55,14 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTU1rSlZxcWhINWhtd1ZTRllNUjZKOWlXcnJNMEZDcEhzNTVRRUdkaWZUeUUySFEyclIwWnl4V0pYOHBKS2JXbmZONXdqSE1EdjEwbkRUNXB2OC1OV2VXQ3ZDWW00bVJBdnlNQS1TOTY4ZTlhZENKcEh5LUxYYWJ3NzdHa2hTSjgyZDhBWUphdTZ5Y054LXlubmFxRm8wZ3U3dGNvUWp1SmZ5TFY4M2pVNkVGc2dnRGh5Z3JDdDdR?oc=5",
       "published": "14.12.2026",
       "published_iso": "2026-12-14T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Daniele Schmidt-Fischer",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1X180dFRIZ3d3OU1temFUbU44bV9BVVY3clNMSzZMa29BOXZLWUZ4eEhlWFRVem9Dak9LWXRFcFBhMkxhenlhN0dEbGtJWUdjZVA0UVFDWldBby1GM1RaejRYd2NRNmlqUVU1TE1OdmRoUQ?oc=5",
+      "published": "14.12.2026",
+      "published_iso": "2026-12-14T06:35:07+00:00",
       "description": "",
       "source": "Campaign UK"
     },
