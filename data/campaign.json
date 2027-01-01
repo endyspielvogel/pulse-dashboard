@@ -1,63 +1,7 @@
 {
-  "fetched_at": "2027-01-01T07:04:33.458265+00:00",
+  "fetched_at": "2027-01-01T17:31:14.639790+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
-    {
-      "title": "The Lists 2026: Top six campaigns",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEJlYlB6cDNfblJ0TFJWcERidXBMaHlvR2l4YVIwdGh1VjBJUVhaY0E2V0RRU2tLdFZtLWI4UkQyd2ZNUU1kM04zRDZtQVB4bnlCRTR1Zmo5SzJQSUo5NFpVVFRUYzNpdDlKU0xsbWZWNTU1Q0RPMXlCcVBWMlc1RXUyTmctRzk5YUVKMk1zLVdFQmd3VC1uaGctX2YzTDg?oc=5",
-      "published": "22.12.2026",
-      "published_iso": "2026-12-22T10:06:10+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Work: the 15 most-read campaigns of 2026",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNelB1c1FZZUlNalQ0WUl5THpmcXpiakZUcFJseEx3TDZ4TDloeGl3V2tJc1F4LXN1Yl9GOWhrY1RXcjJtT2RkWGs5ZXVyaWM1UUE4TmNPejBNUkxNeGFaODhVbE02NmxUc0V5dmVmVDdVY2kxSWMwQ3YtT04wVDlFQ0lMcl9sTmFFSzRiMnlvQ0xDTnNLQTRYUkpVODdFMVJiSThDcU0zM1YyTW5tVnc?oc=5",
-      "published": "21.12.2026",
-      "published_iso": "2026-12-21T10:42:51+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Aldi appoints Saatchi & Saatchi to UK creative as Publicis beats WPP in global review",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
-      "published": "18.12.2026",
-      "published_iso": "2026-12-18T08:00:00+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "On the Beach unveils first work since parting ways with Quiet Storm",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3NmT0dQRG40azdKWXN6WGxhd1NrdEczX0E5ZVZlOTVOOXBrZUNkRGJvRTRKRVcwcW5OVHA0Q2YyUFRaNHVPQnFjaGpVTTdUSmFaYWF3LVhDN2hYelVUSWl2VjlMMURKWjBiWEhib3VoRmRWb2YzNXNSX0M0UVd1ZVJfZHdZWWhRemo2ZnVKV1Q3dWRpTDRWVy0tUnNVQ3hXX0R4eC1yVTlPd0RlN09jRUZ0UllvaEVxdV94S0QzVVZlNV90WEFRaVhKdkk5QQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T12:17:30+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Snapchat \"The real Christmas by Snapchat\" by Beef",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3lFS2xDMTgzWFRjZTNUUWRUbkhrNFJiRjJVMjVJN0NqWWVsSUpSMzJvZ3R0Q3ozWXN3Uzk4SFVLcVMtMW9MOThXaTFYSVR3WFV5Yk9ISFY5bVlmTkR6bHhCY1I1c3MwSll6bzNDb05mcjVIelBiWkJIdm1iVHltTV9RQ1ZOSjhJUTFLd25Ja3U0UUZOSGRWeXpZZFVnNWNKOVRmZk9ZU3djekpwV1BxT21MSQ?oc=5",
-      "published": "17.12.2026",
-      "published_iso": "2026-12-17T10:38:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Everyone bought AI. Almost nobody changed the company.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUzJQSlc2aUF5WW45aDhuRkVaWmJKYnRTck5oX090dENrRTJBd1g2bzZOQmZhd2Z6MlpjZGx2dFVtSFlvVkZtNTNqVFJZMk9UM1NPOWpzbGozd045VkJubUNYS0g4T0FUQ182VlptczV6dHdzU1NnYmdoRnB2VjJ5bldSM1VYelZjMUs4dm5CenVWX3Fnc1pJM1oyTnUtdGhlU2NaZXg5MVQ4VVhXRFRCMTJ3UHl6RV9SUlE?oc=5",
-      "published": "15.12.2026",
-      "published_iso": "2026-12-15T08:38:04+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "Campaign UK Agency of the Year Awards: deadline extended",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTU1rSlZxcWhINWhtd1ZTRllNUjZKOWlXcnJNMEZDcEhzNTVRRUdkaWZUeUUySFEyclIwWnl4V0pYOHBKS2JXbmZONXdqSE1EdjEwbkRUNXB2OC1OV2VXQ3ZDWW00bVJBdnlNQS1TOTY4ZTlhZENKcEh5LUxYYWJ3NzdHa2hTSjgyZDhBWUphdTZ5Y054LXlubmFxRm8wZ3U3dGNvUWp1SmZ5TFY4M2pVNkVGc2dnRGh5Z3JDdDdR?oc=5",
-      "published": "14.12.2026",
-      "published_iso": "2026-12-14T08:00:00+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
     {
       "title": "Daniele Schmidt-Fischer",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1X180dFRIZ3d3OU1temFUbU44bV9BVVY3clNMSzZMa29BOXZLWUZ4eEhlWFRVem9Dak9LWXRFcFBhMkxhenlhN0dEbGtJWUdjZVA0UVFDWldBby1GM1RaejRYd2NRNmlqUVU1TE1OdmRoUQ?oc=5",
@@ -67,34 +11,90 @@
       "source": "Campaign UK"
     },
     {
-      "title": "How do you transform a business without disrupting the day job?",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZ4eEdZLWJNWnNMLTNWRFlxYk8zbDlpYjFiS1dJNHhTWEpWZ0N2cmpUMUxXV2hDUjc5RUxzVW5LTGluREZabUJTTGRsTU9HYk44Z3NSMnlUQmxSUVU2OW16dWdHcTdSS2dBaWE1ekp4eWQxRW92TVBlSS0tT2J1Vk1CUk5Qcm9EdlFhTkV6eHZZYXBlWTFYX1NFSGVtTDZLaXBHamtyZ0RTeUVFaUZXT3E3clRDUzdScTN4LWhkaFMya2ZkMkZF?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:22:46+00:00",
+      "title": "Pablo",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZGJsZS1qMlNzdmZOTjV0cjVTSkNNdDRVNFluOTc1eC1CYmVBUi10RVpZcW5uYnBjZ3JOQVRlU1NzVmd2cGdtdkwzRE5Ob0dUSlVoMDFWQ0xhVms?oc=5",
+      "published": "10.11.2026",
+      "published_iso": "2026-11-10T06:22:17+00:00",
       "description": "",
       "source": "Campaign UK"
     },
     {
-      "title": "The Lists 2026: Top 10 marketers",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUUNiUHFjVngxVjBOMzFxSjN3TWgxNWFsbXA5VW1SUF9VWjk1Vi1KakJIZXNnVXc0WFBXTVBBNnZqcFFveXZkMFd0RTNXc2lNc3d1SWxhVDJkZk5wUDdLZ0Y2RXhmNERMcWJYNmZRVjNwTDZWNmIxX3d2bFVfblhCNHRHVVpoVlg3MjRzVDNsSXl5bjFmLWNQeURLOG5KQQ?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:00:00+00:00",
+      "title": "Publicis London",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6b3o2RnRudzFRX29odlVkT3dXeXJ6ZWlRaHpDUW9aS0xxUXRzOVczbTUwbm5iQ09oS0VkZWZLVGZkZ1QtWk41b2JyY0RqZUZwRG5FMVp5N09TVFF2RWV5N1Q0OHNLbDVM?oc=5",
+      "published": "09.11.2026",
+      "published_iso": "2026-11-09T19:02:54+00:00",
       "description": "",
       "source": "Campaign UK"
     },
     {
-      "title": "The Lists 2026: Top 10 social campaigns",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalQ3QzBidDBFSUFoYVEzV1dmX0R0TnlEZ0FPNk9ZR3c4M0FDdmN2akxaanlmQlNRSHdyNXNDMVJwRUQwQi1Cd0dGTjMxRnhwZHNjME1IVXBSOVhmeHRjMGdVZDNCUk95blUyRHA5dkp0U3p3cUNFSklfQjByalJFRXdnSkl3SWFfc3V5UU1sU2VVWU9ET21mclYwQ3RvNER5bUlzVzFLOA?oc=5",
-      "published": "11.12.2026",
-      "published_iso": "2026-12-11T08:00:00+00:00",
+      "title": "Jen Jones",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95STdyS0pDVWhqbnFNNENEZlVvUFZSd0dWVTQ1dDdiNGtNU1VDR1F2VXg5Qmtwdm9ZeUJRUFJlXzZjSXg4QmY5ZnVKRTRQUUdDNms0MG5TNXZqLTg?oc=5",
+      "published": "06.11.2026",
+      "published_iso": "2026-11-06T07:24:46+00:00",
       "description": "",
       "source": "Campaign UK"
     },
     {
-      "title": "The Lists 2026: Top 10 outdoor ads",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
-      "published": "09.12.2026",
-      "published_iso": "2026-12-09T08:00:00+00:00",
+      "title": "Lucky Generals",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xc21Dckozd0VOTDZEaGRGcWNZbWRTQVN5VzdNZHZoWVBzZGtQUnRjM0pFWHZ1eVJMS3RjWUxRR2xOOHVMdS1KcGM3UG8zLTNpN1c2X0NhcHdyYUhfY0VpbHowbmtTQjA?oc=5",
+      "published": "23.10.2026",
+      "published_iso": "2026-10-23T17:30:59+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "AMV BBDO",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ucHlya2NOU29tb3Z5TlZUV2NVRi15LVhTWjdkMHNFa2IyQ0dOd0RsbkdwR3p0RkVVTVB1VUJfcEZuM1o5bXdtbWZzMThKT0JsRk9NRWxwWEpsOTY2VkdJ?oc=5",
+      "published": "20.10.2026",
+      "published_iso": "2026-10-20T11:49:46+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Bauer duo take fight for ‘real-world media’ to Playground",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWdOdFlZbmlDc0ZWYjN4a1dMWTd2OVpLY2c1MlZabERzRjc1aUJjWTIyQm1ZM0ZOeUlUU1A4YlA0MGtlazBqUEJxck02N19hUlpJY3REOTRIb0tqRllEbGJ1Y0puVm5JdmxGVnRkQzJwVGVIMVhsclhlVGxKT3BlY0FmLUVQWmFXc25KVkJ3SEExeEtCQ2pMOGh3UGVOZUdOUXpTNlBJX09Mcm1OUWs3b2E3dkYyN05FSHBvSnFB?oc=5",
+      "published": "05.10.2026",
+      "published_iso": "2026-10-05T07:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Amazon Alexa \"Pompeii\" by Droga5 London",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUxRYkEzREY0ck1MTkJtVG9VOGZRb0lwNG11M2F3Q0xsU2FfWGtocWFjUmNxREw4cHBMclhkTGs3ZzNBRkF1SkFTV0RQZ2RrTUJ6a3Y4UXlLeEJ4QVVWRjR0MEZQYTNwbnVaSlhVVHlOZnRsMExCakJHR01ONW42amNqQVZ2aTI4cUtWNllSZllyUkJyZmlaa2xQS0xEcUI0Yk1wWXJR?oc=5",
+      "published": "25.09.2026",
+      "published_iso": "2026-09-25T05:11:04+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Wonderhood Studios",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zNFp3YzUtcFdIVndoUm4yQUtYRG5QS1JUV2g5OVJlTmpBdWFLOWVGcTJtaWUtYzNqUTZWZEJmY2JOUjNzV292ZlZuU2F4cUlRdHAyM3NKb1NxYWQwT3ZNODJKNnd4Z0otYi16bA?oc=5",
+      "published": "22.09.2026",
+      "published_iso": "2026-09-22T05:06:55+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Mother",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lelllZnVwVDZaZDdZZ1ptQ01PWmV1Ym1raEVsaU1kb1pCaFF0d2syUEU2T0NWeXo1cW5hdUR6X0M4OUJpZy1HYmdsREkzQklodnVzbV9nRTg5RWdX?oc=5",
+      "published": "22.09.2026",
+      "published_iso": "2026-09-22T02:28:20+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Macmillan returns creative account to VCCP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1VSNXBoVUlWVGN4eGNRM09xQjRSTTZjc3JmTkFnb0paOU1VSVBmdGZqbUllZTNGVGdJdk13c0g2RzFVRGU0RmZwOWxLRTJmM3ExbjJ6Y3IyTW91NHZud0pid2VwaXNqNmsyaXFfM2dOUkNhSGp3MEpHUDF0eXh2T2U5dUpYUUFsNjYyd1E2aU1tQTRKUzBYV2FtMmV0YUsyYTYtajNDZEM0Q2tJ?oc=5",
+      "published": "21.09.2026",
+      "published_iso": "2026-09-21T07:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "Job description: Traffic manager",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQm5JQlNmQm04aEhrRWUtUy1MMW9qQWVXT1VMSEVIcmw2UF95bjIxb09POXB2V2d3RGlVal91dUhYeDBya2tpRGtiV1UyalIxc3ZiWlNQNld4SVRzbHppRF9rc1MxeHdqTkdwNnktV01zQy03cmRXel9qRnVxYkZWcGJiVTRmeGZzeUxzV2VoR1pzUUlibGJ1S0k1NkVBQQ?oc=5",
+      "published": "14.09.2026",
+      "published_iso": "2026-09-14T23:37:49+00:00",
       "description": "",
       "source": "Campaign UK"
     }
