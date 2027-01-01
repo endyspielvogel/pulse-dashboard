@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T17:16:31.217294+00:00",
+  "fetched_at": "2027-01-01T07:04:33.458265+00:00",
   "source": "Google News RSS, Campaign UK",
   "articles": [
     {
@@ -39,14 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3lFS2xDMTgzWFRjZTNUUWRUbkhrNFJiRjJVMjVJN0NqWWVsSUpSMzJvZ3R0Q3ozWXN3Uzk4SFVLcVMtMW9MOThXaTFYSVR3WFV5Yk9ISFY5bVlmTkR6bHhCY1I1c3MwSll6bzNDb05mcjVIelBiWkJIdm1iVHltTV9RQ1ZOSjhJUTFLd25Ja3U0UUZOSGRWeXpZZFVnNWNKOVRmZk9ZU3djekpwV1BxT21MSQ?oc=5",
       "published": "17.12.2026",
       "published_iso": "2026-12-17T10:38:41+00:00",
-      "description": "",
-      "source": "Campaign UK"
-    },
-    {
-      "title": "The Lists 2026: Top 10 directors",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVktN0trTlpzaFo4VnlDYW9VamQzbW5wTUlONUlzY2NmMkFqbEdtMWRhOGZUb3VpMmMzSUVaMmRVNWRYdmtWTFhPRGhrWURtUkdVQnBjWFl5aFpYTEg5V3JUWUswWE1hY29waC1tODNrVk9NVnJjZHlodVlXY3Q3dkNHVmhNZW5iMThQXzFDS0M4aFc5Zm91ZmJSODlfdw?oc=5",
-      "published": "16.12.2026",
-      "published_iso": "2026-12-16T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     },
@@ -95,6 +87,14 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalQ3QzBidDBFSUFoYVEzV1dmX0R0TnlEZ0FPNk9ZR3c4M0FDdmN2akxaanlmQlNRSHdyNXNDMVJwRUQwQi1Cd0dGTjMxRnhwZHNjME1IVXBSOVhmeHRjMGdVZDNCUk95blUyRHA5dkp0U3p3cUNFSklfQjByalJFRXdnSkl3SWFfc3V5UU1sU2VVWU9ET21mclYwQ3RvNER5bUlzVzFLOA?oc=5",
       "published": "11.12.2026",
       "published_iso": "2026-12-11T08:00:00+00:00",
+      "description": "",
+      "source": "Campaign UK"
+    },
+    {
+      "title": "The Lists 2026: Top 10 outdoor ads",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlVBS3ZyQ1hubk5WN213LW1VdkI2c2lmQ1pKb0FXakpZLWt5T3BjTGZsYlY3UU1PY3o2TGVkWFRheDBPZmF6NlF3WVhEZ1h4MUxLV25kaVdqQm9nVGliNzUzY25VSnhLY2N4eDA1dkhhWmJ0MElrczNRQWswcnBFM2hDaE5mdnUyeEJGUXVuY1lUZExGWkZIQi00V1M0TlhT?oc=5",
+      "published": "09.12.2026",
+      "published_iso": "2026-12-09T08:00:00+00:00",
       "description": "",
       "source": "Campaign UK"
     }
